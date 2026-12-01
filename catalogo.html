@@ -177,7 +177,7 @@
   $("nav-marca").textContent = D.cliente || "";
   $("tope-h").textContent = plata(C.tope); $("tope-p").textContent = plata(C.tope);
   [].forEach.call(document.querySelectorAll(".tope-s"), function (e) { e.textContent = plata(C.tope); });
-  $("nota").textContent = "Precios de " + C.lugar + " al " + C.preciosAl + ", con el descuento de ese día. Pueden cambiar.";
+  $("nota").textContent = "Precio público sugerido de la lista oficial de Framingham (vigente desde el " + C.preciosAl + "). Pueden cambiar.";
 
   var P = {}; C.productos.forEach(function (p) { P[p.id] = p; });
   var foto = function (id) { return "catalogo/fotos/" + id + ".jpg"; };
