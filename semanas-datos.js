@@ -273,7 +273,7 @@ window.SEMANAS = [
 "tipo": "Video",
 "cod": "V5",
 "et": "mega",
-"sub": false,
+"sub": true,
 "desc": "¿Cansancio todos los días?\nEl Dr. Gabriel Lapman habla de Vitamet en Todo Cocinado.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
 "com": "¿A qué hora te baja la energía?",
