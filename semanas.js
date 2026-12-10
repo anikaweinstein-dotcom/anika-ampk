@@ -40,6 +40,7 @@
       'En TikTok, música viral y cosas sencillas.',
     ]],
     ['Por cuenta', [
+      'Se publica de lunes a viernes. Los fines de semana no se sube nada.',
       'Farmaland: cuando un video anda, dejarlo correr.',
       'Nutrisuple Instagram: 2 videos y 1 foto de producto por día; que el feed muestre que ahí se consiguen los productos.',
       'Nutrisuple TikTok: los videos de Nutrisuple Instagram, una semana después.',
