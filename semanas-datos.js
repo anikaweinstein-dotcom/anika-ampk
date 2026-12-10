@@ -625,7 +625,7 @@ window.SEMANAS = [
 "Cierre: el frasco al lado del vaso."
 ],
 "pantalla": "TODOS LOS BENEFICIOS DE LA CREATINA, EN UNA CÁPSULA",
-"desc": "Todos los beneficios de la creatina, en una cápsula.\nAMPK Creatina HCL ayuda a la fuerza, la recuperación, la energía y la memoria.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Consultá a tu médico o nutricionista.",
+"desc": "Todos los beneficios de la creatina, en una cápsula.\nAMPK Creatina HCL ayuda a la fuerza, la recuperación, la energía y la memoria.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple"
 },
 {
@@ -643,7 +643,7 @@ window.SEMANAS = [
 "Sirve en vaso con hielo (como el reel de referencia)."
 ],
 "pantalla": "PROTEÍNA VEGANA: 17 G POR PORCIÓN",
-"desc": "AMPK Protein: proteína de arveja, 17 g por porción y 0 g de azúcar.\nUn scoop, el shaker y listo.\nConseguilo en Nutrisuple.\nSuplemento dietario. Consultá a tu médico o nutricionista.",
+"desc": "AMPK Protein: proteína de arveja, 17 g por porción y 0 g de azúcar.\nUn scoop, el shaker y listo.\nConseguilo en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple"
 },
 {
@@ -658,7 +658,7 @@ window.SEMANAS = [
 "Mano abierta con 1 cápsula de HCL, frasco desenfocado atrás, sobre fondo liso claro (pared o cartulina), como el reel de referencia."
 ],
 "pantalla": "",
-"desc": "Una cápsula, todos los beneficios de la creatina.\nAMPK Creatina HCL.\nNo genera retención de líquidos ni malestar estomacal.\nConseguilo en Nutrisuple.\nSuplemento dietario. Consultá a tu médico o nutricionista.",
+"desc": "Una cápsula, todos los beneficios de la creatina.\nAMPK Creatina HCL.\nNo genera retención de líquidos ni malestar estomacal.\nConseguilo en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple"
 }
 ]
