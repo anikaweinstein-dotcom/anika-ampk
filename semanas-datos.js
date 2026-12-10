@@ -285,7 +285,7 @@ window.SEMANAS = [
 "tipo": "Video",
 "cod": "V6",
 "et": "mega",
-"sub": false,
+"sub": true,
 "desc": "¿Llegás a la tarde con la panza hinchada?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
 "com": "¿A qué hora sentís más hinchada la panza?",
