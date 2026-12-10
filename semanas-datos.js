@@ -341,7 +341,7 @@ window.SEMANAS = [
 "tipo": "Video",
 "cod": "V7",
 "et": "mega",
-"sub": false,
+"sub": true,
 "desc": "¿Te cuesta bajar de peso aunque comés bien?\nEl Dr. Gabriel Lapman habla de Metasitol RI en Desayuno Americano.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué te cuesta más: comer bien o moverte?",
