@@ -25,8 +25,10 @@ window.DATOS = {
 
   // ======= CRM DE INFLUENCERS (página "Influencers") =======
   moneda: "ARS",
+  // Las dos cuentas que manejamos. Framingham Pharma y AMPK son submarcas: no van acá.
   marcas: [
-    { id: "ampk", nombre: "AMPK", color: "#035CB8" }
+    { id: "farmaland", nombre: "Farmaland", color: "#D4383D" },
+    { id: "nutrisuple", nombre: "Nutrisuple", color: "#1F8A4C" }
   ],
 
   // estado: "por-contactar" | "contactado" | "acepto" (dijo que sí) | "entregado" | "publico" | "no"
@@ -35,7 +37,7 @@ window.DATOS = {
   influencers: [
     // {
     //   usuario: "usuario_de_instagram", nombre: "Nombre", seguidores: 12500, ciudad: "CABA", nicho: "Fitness",
-    //   marcas: ["ampk"], estado: "contactado", contactado: "2026-11-20", via: "DM",
+    //   marcas: ["farmaland"], estado: "contactado", contactado: "2026-11-20", via: "DM",
     //   acuerdo: "canje-pago", entrega: "delivery", fechaEntrega: "2026-11-22", enviado: ["AMPK x 60"], valorProducto: 59500,
     //   pagos: [ { fecha: "2026-11-22", monto: 50000, detalle: "1 reel + 3 historias" } ],
     //   publicaciones: [ { fecha: "2026-11-25", tipo: "Reel", link: "https://www.instagram.com/reel/...", vistas: 18000 } ],
