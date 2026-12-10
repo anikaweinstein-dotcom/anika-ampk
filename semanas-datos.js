@@ -226,7 +226,7 @@ window.SEMANAS = [
 "tipo": "Video",
 "cod": "N9",
 "et": "propio",
-"sub": false,
+"sub": true,
 "desc": "¿Equipo polvo o equipo cápsulas?\nSi preparar el polvo te resulta incómodo, también hay creatina en cápsulas.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
 "com": "¿Polvo o cápsulas?",
@@ -239,7 +239,7 @@ window.SEMANAS = [
 "tipo": "Video",
 "cod": "N10",
 "et": "propio",
-"sub": false,
+"sub": true,
 "desc": "¿Sabías que al músculo lo llaman el órgano de la longevidad?\nEl Dr. Gabriel Lapman explica por qué conviene cuidarlo.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
 "com": "¿Cuántas veces por semana entrenás?",
@@ -374,7 +374,6 @@ window.SEMANAS = [
 "desc": "AMPK Protein: así la toma César, 15 minutos antes de entrenar.\nEs proteína vegana de arveja: 17 g de proteína por porción y 0 g de azúcar.\nConseguí AMPK Protein en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
 "com": "¿Cuál es tu sabor favorito?",
-"vid": "semanas/A3.mp4",
 "img": "semanas/A3.jpg"
 },
 {
@@ -406,7 +405,6 @@ window.SEMANAS = [
 "desc": "La molécula de la juventud ya está en farmacias de Argentina: Telomerina NMN.\nGraciela Alfano y Moria cuentan que la toman todos los días.\nTelomerina NMN aporta NMN, el precursor que el cuerpo usa para fabricar NAD+, la molécula de energía de las células que baja con los años. Ayuda a la energía y a un envejecimiento saludable, junto con actividad física y buenos hábitos.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
 "com": "¿Ya conocías el NMN?",
-"vid": "semanas/A5.mp4",
 "img": "semanas/A5.jpg"
 },
 {
@@ -419,7 +417,6 @@ window.SEMANAS = [
 "desc": "¿En la menopausia te cuesta bajar la panza o tenés más antojos?\nCon los cambios hormonales puede aparecer resistencia a la insulina.\nMetasitol RI combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa. Ayuda a tu cuerpo a responder mejor a la insulina.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Te pasa más desde la menopausia?",
-"vid": "semanas/S1.mp4",
 "img": "semanas/S1.jpg"
 }
 ],
@@ -434,7 +431,6 @@ window.SEMANAS = [
 "desc": "La molécula de la juventud ya está en farmacias de Argentina: Telomerina NMN.\nGraciela Alfano y Moria cuentan que la toman todos los días.\nTelomerina NMN aporta NMN, el precursor que el cuerpo usa para fabricar NAD+, la molécula de energía de las células que baja con los años. Ayuda a la energía y a un envejecimiento saludable, junto con actividad física y buenos hábitos.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
 "com": "¿Ya conocías el NMN?",
-"vid": "semanas/A5.mp4",
 "img": "semanas/A5.jpg"
 },
 {
@@ -447,7 +443,6 @@ window.SEMANAS = [
 "desc": "¿En la menopausia te cuesta bajar la panza o tenés más antojos?\nCon los cambios hormonales puede aparecer resistencia a la insulina.\nMetasitol RI combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa. Ayuda a tu cuerpo a responder mejor a la insulina.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Te pasa más desde la menopausia?",
-"vid": "semanas/S1.mp4",
 "img": "semanas/S1.jpg"
 }
 ],
@@ -462,7 +457,6 @@ window.SEMANAS = [
 "desc": "¿La creatina es solo para el gym?\nEl Dr. Gabriel Lapman explica por qué también se estudia para la fuerza, la energía y la memoria con los años.\nAMPK Creatina HCL es creatina clorhidrato en cápsulas de 750 mg: concentrada y sin fase de carga.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
 "com": "¿La tomás para entrenar o para el día a día?",
-"vid": "semanas/S9.mp4",
 "img": "semanas/S9.jpg"
 },
 {
@@ -489,7 +483,6 @@ window.SEMANAS = [
 "desc": "Telomerina NMN, la que toman Moria y Graciela Alfano. Telomerina NMN aporta NMN, el precursor que el cuerpo usa para fabricar NAD+, la molécula de energía de las células. Ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #nutrisuple",
 "com": "¿Vos también te cuidás con suplementos?",
-"vid": "semanas/A6.mp4",
 "img": "semanas/A6.jpg"
 },
 {
@@ -520,7 +513,6 @@ window.SEMANAS = [
 "desc": "Telomerina: más energía y vitalidad, todos los días.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
 "com": "¿Ya conocías Telomerina?",
-"vid": "semanas/A2.mp4",
 "img": "semanas/A2.jpg"
 },
 {
@@ -533,7 +525,6 @@ window.SEMANAS = [
 "desc": "¿Conocés el omega 3 del krill?\nEl Dr. Gabriel Lapman explica qué tiene de distinto.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nConseguí Capskrill en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#capskrill #omega3 #krill #corazon #farmaland",
 "com": "¿Ya conocías el krill?",
-"vid": "semanas/S2.mp4",
 "img": "semanas/S2.jpg"
 }
 ],
@@ -548,7 +539,6 @@ window.SEMANAS = [
 "desc": "Telomerina: más energía y vitalidad, todos los días.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
 "com": "¿Ya conocías Telomerina?",
-"vid": "semanas/A2.mp4",
 "img": "semanas/A2.jpg"
 },
 {
@@ -561,7 +551,6 @@ window.SEMANAS = [
 "desc": "¿Conocés el omega 3 del krill?\nEl Dr. Gabriel Lapman explica qué tiene de distinto.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#capskrill #omega3 #krill #corazon #farmaland",
 "com": "¿Ya conocías el krill?",
-"vid": "semanas/S2.mp4",
 "img": "semanas/S2.jpg"
 }
 ],
@@ -576,7 +565,6 @@ window.SEMANAS = [
 "desc": "La alternativa natural a las inyecciones GLP-1 y su efecto rebote.\nEl Dr. Gabriel Lapman explica qué suplementos te pueden acompañar, siempre junto con alimentación, ejercicio y descanso:\n• Floragut B420: probiótico de uso diario que ayuda a la saciedad y a cuidar tu microbiota.\n• Metasitol RI: myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa. Ayuda a tu cuerpo a responder mejor a la insulina. Se toma 1 cápsula antes del almuerzo y otra antes de la cena.\nNo dejes ni cambies ningún tratamiento sin hablar con tu médico.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
 "com": "¿Qué te gustaría saber de Floragut B420 o Metasitol RI?",
-"vid": "semanas/N11.mp4",
 "img": "semanas/N11.jpg"
 },
 {
@@ -589,7 +577,6 @@ window.SEMANAS = [
 "desc": "¿Migraña después del vino, el chocolate o los quesos?\nEl Dr. Gabriel Lapman habla de la histamina.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos. Se toma 15 minutos antes de la comida.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#daozima #histamina #dao #bienestar #nutrisuple",
 "com": "¿Qué alimento te cae peor?",
-"vid": "semanas/S10.mp4",
 "img": "semanas/S10.jpg"
 }
 ],
