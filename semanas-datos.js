@@ -158,7 +158,7 @@ window.SEMANAS = [
 "tipo": "Video",
 "cod": "N7",
 "et": "propio",
-"sub": false,
+"sub": true,
 "desc": "¿Te duele la cabeza? El Dr. Gabriel Lapman habla de la histamina.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#daozima #histamina #dao #bienestar #nutrisuple",
 "com": "¿Qué alimento te cae peor?",
