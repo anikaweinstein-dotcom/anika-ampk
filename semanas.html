@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan semanal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="semanas.css">
+<script src="semanas-datos.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <nav class="hero-nav"><a href="index.html">Avances</a><a href="semanas.html" class="on" aria-current="page">Plan semanal</a><a href="influencers.html">Influencers</a><a href="catalogo.html">Catálogo</a></nav>
+    <p class="kicker">Farmaland y Nutrisuple</p>
+    <h1>Plan de contenido</h1>
+    <p class="sub">Qué se publica cada día en las 4 cuentas. Se comparte semana a semana.</p>
+    <div class="weeks" id="weeks" role="tablist" aria-label="Semanas"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="resumen" id="resumen" aria-label="Resumen de la semana"></section>
+
+  <div class="filtros" id="filtros" role="group" aria-label="Cuenta"></div>
+  <section id="dias"></section>
+
+  <section id="grabar-sec">
+    <h2>Para grabar esta semana</h2>
+    <p class="nota">Solo manos, sin persona. Producto real, nada hecho con IA.</p>
+    <div id="grabar"></div>
+  </section>
+
+  <section>
+    <h2>Lo que me pediste</h2>
+    <p class="nota">Todas tus indicaciones, juntas. Las sigo en cada pieza.</p>
+    <div class="reglas" id="reglas"></div>
+  </section>
+</main>
+
+<dialog id="ver" aria-label="Vista previa"><button id="ver-x" aria-label="Cerrar">✕</button><div id="ver-caja"></div><p>Vista previa. Es solo para revisar, no para publicar.</p></dialog>
+
+<footer class="wrap pie">Plan y edición: Anika Weinstein. Se comparte una semana a la vez.</footer>
+<script src="semanas.js"></script>
+</body>
+</html>
