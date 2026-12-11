@@ -2,7 +2,7 @@
 // Esto es lo único que se cambia. Lo demás arma la página solo.
 window.DATOS = {
   cliente: "AMPK · Framingham Pharma",
-  yo: "Anika Weinstein",
+  yo: "",  // sin nombre: Anika no quiere que aparezca (11-12-2026)
   titulo: "Contenido para redes",
   resumen: "Videos auténticos para TikTok e Instagram con mi experiencia real usando AMPK.",
   actualizado: "2026-11-23",

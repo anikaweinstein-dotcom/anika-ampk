@@ -245,7 +245,7 @@
   function lista() {
     var L = visibles();
     if (!INF.length) {
-      $("ilist").innerHTML = '<li class="empty"><b>Todavía no hay influencers cargados</b>Cuando Anika sume los Instagram, aparecen acá con su foto y seguidores.</li>';
+      $("ilist").innerHTML = '<li class="empty"><b>Todavía no hay influencers cargados</b>Cuando se sumen los Instagram, aparecen acá con su foto y seguidores.</li>';
     } else if (!L.length) {
       $("ilist").innerHTML = '<li class="empty"><b>No hay resultados</b>Probá con otro filtro o búsqueda.</li>';
     } else {
@@ -330,6 +330,6 @@
   var mf = parse(d.actualizado);
   $("crm-sub").textContent = "Quiénes contactamos, qué se mandó, cuánto se invirtió y qué publicaron." +
     (mf ? " Actualizado el " + mf.getDate() + " de " + MESL[mf.getMonth()] + "." : "");
-  $("pie").textContent = "Gestión de influencers: " + (d.yo || "Anika");
+  $("pie").textContent = d.yo ? "Gestión de influencers: " + d.yo : "";
   todo();
 })();

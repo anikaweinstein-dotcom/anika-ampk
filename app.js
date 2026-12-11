@@ -30,8 +30,8 @@
     r.setProperty("--fuente", "'" + d.fuente + "', system-ui, sans-serif");
   }
 
-  document.title = (d.cliente || "Cliente") + " · Avances con " + (d.yo || "Anika");
-  $("kicker").textContent = (d.cliente || "") + " × " + (d.yo || "Anika");
+  document.title = (d.cliente || "Cliente") + " · Avances";
+  $("kicker").textContent = (d.cliente || "") + (d.yo ? " × " + d.yo : "");
   $("titulo").textContent = d.titulo || "Avances del proyecto";
   $("sub").textContent = d.resumen || "";
   $("meta").textContent = d.actualizado ? "Actualizado el " + fecha(d.actualizado) : "";
@@ -64,6 +64,6 @@
     return "<li>" + esc(x) + "</li>";
   }).join("");
 
-  $("pie").innerHTML = "Edición y contenido: " + esc(d.yo || "Anika") +
+  $("pie").innerHTML = (d.yo ? "Edición y contenido: " + esc(d.yo) : "") +
     (d.contacto ? ' · <a href="' + esc(d.contacto) + '" target="_blank" rel="noopener">Contacto</a>' : "");
 })();
