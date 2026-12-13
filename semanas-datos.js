@@ -9,6 +9,18 @@ window.SEMANAS = [
 "nombre": "Miércoles 1 de diciembre",
 "fl-ig": [
 {
+"t": "Se repite con otro título: ¿Una comida te cayó pesada? — Gabriel Lapman · Bondi",
+"p": "Digecaps",
+"tipo": "Video",
+"cod": "M152-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: ¿Una comida te cayó pesada?\nEl Dr. Gabriel Lapman habla de Digecaps en Bondi.\nCon enzimas digestivas: una ayuda para tu digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
+"com": "¿Ya conocías las enzimas digestivas?",
+"img": "semanas/M152-R1.jpg"
+},
+{
 "t": "Se repite con otro título: Cómo cuidar tu corazón después de los 40 — Gabriel Lapman",
 "p": "Menacor",
 "tipo": "Video",
@@ -19,21 +31,21 @@ window.SEMANAS = [
 "tags": "#menacor #omega3 #corazon #bienestar #farmaland",
 "com": "¿Qué hábito hacés por tu corazón?",
 "img": "semanas/M566-R1.jpg"
-},
-{
-"t": "Se repite con otro título: El secreto de la energía después de los 40 — Gabriel Lapman · Cocina Rebelde",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "M172-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina en Cocina Rebelde.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Ya conocías el NAD+?",
-"img": "semanas/M172-R1.jpg"
 }
 ],
 "fl-tt": [
+{
+"t": "Se repite con otro título: ¿Una comida te cayó pesada? — Gabriel Lapman · Bondi",
+"p": "Digecaps",
+"tipo": "Video",
+"cod": "M152-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: ¿Una comida te cayó pesada?\nEl Dr. Gabriel Lapman habla de Digecaps en Bondi.\nCon enzimas digestivas: una ayuda para tu digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
+"com": "¿Ya conocías las enzimas digestivas?",
+"img": "semanas/M152-R1.jpg"
+},
 {
 "t": "Se repite con otro título: Cómo cuidar tu corazón después de los 40 — Gabriel Lapman",
 "p": "Menacor",
@@ -45,18 +57,6 @@ window.SEMANAS = [
 "tags": "#menacor #omega3 #corazon #bienestar #farmaland",
 "com": "¿Qué hábito hacés por tu corazón?",
 "img": "semanas/M566-R1.jpg"
-},
-{
-"t": "Se repite con otro título: El secreto de la energía después de los 40 — Gabriel Lapman · Cocina Rebelde",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "M172-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina en Cocina Rebelde.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Ya conocías el NAD+?",
-"img": "semanas/M172-R1.jpg"
 }
 ],
 "ns-ig": [
@@ -113,54 +113,54 @@ window.SEMANAS = [
 "nombre": "Jueves 2 de diciembre",
 "fl-ig": [
 {
+"t": "Se repite con otro título: El secreto de la energía después de los 40 — Gabriel Lapman · Cocina Rebelde",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "M172-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina en Cocina Rebelde.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Qué hábito te ayuda a tener más energía?",
+"img": "semanas/M172-R1.jpg"
+},
+{
 "t": "Se repite con otro título: El colágeno que toman las famosas — Karina Ramírez · Implacables",
 "p": "Goodskin",
 "tipo": "Video",
 "cod": "M397-R1",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: El colágeno que toman las famosas\nKarina Ramírez habla de Goodskin en Implacables.\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Se repite con otro título: El colágeno que toman las famosas\nKarina Ramírez habla de Goodskin en Implacables.\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Qué cuidás más: piel, pelo o uñas?",
+"com": "¿Vos ya tomás colágeno?",
 "img": "semanas/M397-R1.jpg"
-},
-{
-"t": "Se repite con otro título: Cómo cuidar tus defensas todo el año — Mercedes Fiuza · Iluminadas",
-"p": "Vitamina C (Nutri100)",
-"tipo": "Video",
-"cod": "M157-R2",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: Cómo cuidar tus defensas todo el año\nMercedes Fiuza habla de Nutri100 Vitamina C en Iluminadas.\nEs antioxidante y ayuda a la formación del colágeno.\nConseguí Nutri100 Vitamina C en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitaminac #nutri100 #defensas #antioxidante #farmaland",
-"com": "¿Cuál es tu fruta favorita con vitamina C?",
-"img": "semanas/M157-R2.jpg"
 }
 ],
 "fl-tt": [
 {
+"t": "Se repite con otro título: El secreto de la energía después de los 40 — Gabriel Lapman · Cocina Rebelde",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "M172-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina en Cocina Rebelde.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Qué hábito te ayuda a tener más energía?",
+"img": "semanas/M172-R1.jpg"
+},
+{
 "t": "Se repite con otro título: El colágeno que toman las famosas — Karina Ramírez · Implacables",
 "p": "Goodskin",
 "tipo": "Video",
 "cod": "M397-R1",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: El colágeno que toman las famosas\nKarina Ramírez habla de Goodskin en Implacables.\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Se repite con otro título: El colágeno que toman las famosas\nKarina Ramírez habla de Goodskin en Implacables.\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Qué cuidás más: piel, pelo o uñas?",
+"com": "¿Vos ya tomás colágeno?",
 "img": "semanas/M397-R1.jpg"
-},
-{
-"t": "Se repite con otro título: Cómo cuidar tus defensas todo el año — Mercedes Fiuza · Iluminadas",
-"p": "Vitamina C (Nutri100)",
-"tipo": "Video",
-"cod": "M157-R2",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: Cómo cuidar tus defensas todo el año\nMercedes Fiuza habla de Nutri100 Vitamina C en Iluminadas.\nEs antioxidante y ayuda a la formación del colágeno.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitaminac #nutri100 #defensas #antioxidante #farmaland",
-"com": "¿Cuál es tu fruta favorita con vitamina C?",
-"img": "semanas/M157-R2.jpg"
 }
 ],
 "ns-ig": [
@@ -217,6 +217,18 @@ window.SEMANAS = [
 "nombre": "Viernes 3 de diciembre",
 "fl-ig": [
 {
+"t": "Se repite con otro título: Cómo cuidar tus defensas todo el año — Mercedes Fiuza · Iluminadas",
+"p": "Vitamina C (Nutri100)",
+"tipo": "Video",
+"cod": "M157-R2",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: Cómo cuidar tus defensas todo el año\nMercedes Fiuza habla de Nutri100 Vitamina C en Iluminadas.\nEs antioxidante y ayuda a la formación del colágeno.\nConseguí Nutri100 Vitamina C en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitaminac #nutri100 #defensas #antioxidante #farmaland",
+"com": "¿Cuál es tu fruta favorita con vitamina C?",
+"img": "semanas/M157-R2.jpg"
+},
+{
 "t": "Se repite con otro título: ¿Harinas a la noche? — Satial Con Subs",
 "p": "Satial",
 "tipo": "Video",
@@ -227,21 +239,21 @@ window.SEMANAS = [
 "tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
 "com": "¿Dulce o salado?",
 "img": "semanas/M648-R1.jpg"
-},
-{
-"t": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30 — Gabriel Lapman · Primicias Ya",
-"p": "Metasitol Mujer",
-"tipo": "Video",
-"cod": "M807-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30\nEl Dr. Gabriel Lapman habla de Metasitol Mujer en Primicias Ya.\nMetasitol Mujer combina myo-inositol y D-chiro inositol 40:1 con ácido fólico. Ayuda a equilibrar tus hormonas.\nConseguí Metasitol Mujer en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#metasitol #metasitolmujer #saludfemenina #hormonas #farmaland",
-"com": "¿Qué tema de salud de la mujer querés que expliquemos?",
-"img": "semanas/M807-R1.jpg"
 }
 ],
 "fl-tt": [
+{
+"t": "Se repite con otro título: Cómo cuidar tus defensas todo el año — Mercedes Fiuza · Iluminadas",
+"p": "Vitamina C (Nutri100)",
+"tipo": "Video",
+"cod": "M157-R2",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: Cómo cuidar tus defensas todo el año\nMercedes Fiuza habla de Nutri100 Vitamina C en Iluminadas.\nEs antioxidante y ayuda a la formación del colágeno.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitaminac #nutri100 #defensas #antioxidante #farmaland",
+"com": "¿Cuál es tu fruta favorita con vitamina C?",
+"img": "semanas/M157-R2.jpg"
+},
 {
 "t": "Se repite con otro título: ¿Harinas a la noche? — Satial Con Subs",
 "p": "Satial",
@@ -253,18 +265,6 @@ window.SEMANAS = [
 "tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
 "com": "¿Dulce o salado?",
 "img": "semanas/M648-R1.jpg"
-},
-{
-"t": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30 — Gabriel Lapman · Primicias Ya",
-"p": "Metasitol Mujer",
-"tipo": "Video",
-"cod": "M807-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30\nEl Dr. Gabriel Lapman habla de Metasitol Mujer en Primicias Ya.\nMetasitol Mujer combina myo-inositol y D-chiro inositol 40:1 con ácido fólico. Ayuda a equilibrar tus hormonas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#metasitol #metasitolmujer #saludfemenina #hormonas #farmaland",
-"com": "¿Qué tema de salud de la mujer querés que expliquemos?",
-"img": "semanas/M807-R1.jpg"
 }
 ],
 "ns-ig": [
@@ -416,6 +416,18 @@ window.SEMANAS = [
 "nombre": "Lunes 6 de diciembre",
 "fl-ig": [
 {
+"t": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30 — Gabriel Lapman · Primicias Ya",
+"p": "Metasitol Mujer",
+"tipo": "Video",
+"cod": "M807-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30\nEl Dr. Gabriel Lapman habla de Metasitol Mujer en Primicias Ya.\nMetasitol Mujer combina myo-inositol y D-chiro inositol 40:1 con ácido fólico. Ayuda a equilibrar tus hormonas.\nConseguí Metasitol Mujer en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metasitolmujer #saludfemenina #hormonas #farmaland",
+"com": "¿Qué tema de salud de la mujer querés que expliquemos?",
+"img": "semanas/M807-R1.jpg"
+},
+{
 "t": "Se repite con otro título: ¿Te cuesta descansar? — Evangelina Cueto · Iluminadas",
 "p": "Activament",
 "tipo": "Video",
@@ -426,21 +438,21 @@ window.SEMANAS = [
 "tags": "#activament #5htp #serotonina #bienestar #farmaland",
 "com": "¿A qué hora te baja el ánimo?",
 "img": "semanas/M499-R1.jpg"
-},
-{
-"t": "Se repite con otro título: 3 señales de que tu tiroides te avisa — Evangelina Cueto · Iluminadas",
-"p": "Sele200",
-"tipo": "Video",
-"cod": "M250-R2",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: 3 señales de que tu tiroides te avisa\nEvangelina Cueto habla de Sele200 en Iluminadas.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nConseguí Sele200 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
-"com": "¿Qué querés saber de este mineral?",
-"img": "semanas/M250-R2.jpg"
 }
 ],
 "fl-tt": [
+{
+"t": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30 — Gabriel Lapman · Primicias Ya",
+"p": "Metasitol Mujer",
+"tipo": "Video",
+"cod": "M807-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30\nEl Dr. Gabriel Lapman habla de Metasitol Mujer en Primicias Ya.\nMetasitol Mujer combina myo-inositol y D-chiro inositol 40:1 con ácido fólico. Ayuda a equilibrar tus hormonas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metasitolmujer #saludfemenina #hormonas #farmaland",
+"com": "¿Qué tema de salud de la mujer querés que expliquemos?",
+"img": "semanas/M807-R1.jpg"
+},
 {
 "t": "Se repite con otro título: ¿Te cuesta descansar? — Evangelina Cueto · Iluminadas",
 "p": "Activament",
@@ -452,18 +464,6 @@ window.SEMANAS = [
 "tags": "#activament #5htp #serotonina #bienestar #farmaland",
 "com": "¿A qué hora te baja el ánimo?",
 "img": "semanas/M499-R1.jpg"
-},
-{
-"t": "Se repite con otro título: 3 señales de que tu tiroides te avisa — Evangelina Cueto · Iluminadas",
-"p": "Sele200",
-"tipo": "Video",
-"cod": "M250-R2",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: 3 señales de que tu tiroides te avisa\nEvangelina Cueto habla de Sele200 en Iluminadas.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
-"com": "¿Qué querés saber de este mineral?",
-"img": "semanas/M250-R2.jpg"
 }
 ],
 "ns-ig": [
@@ -526,6 +526,18 @@ window.SEMANAS = [
 "nombre": "Martes 7 de diciembre",
 "fl-ig": [
 {
+"t": "Se repite con otro título: 3 señales de que tu tiroides te avisa — Evangelina Cueto · Iluminadas",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "M250-R2",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: 3 señales de que tu tiroides te avisa\nEvangelina Cueto habla de Sele200 en Iluminadas.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nConseguí Sele200 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
+"com": "¿Qué querés saber de este mineral?",
+"img": "semanas/M250-R2.jpg"
+},
+{
 "t": "Se repite con otro título: 3 señales de resistencia a la insulina — Gabriel Lapman · Primicias Ya",
 "p": "Metasitol RI",
 "tipo": "Video",
@@ -536,21 +548,21 @@ window.SEMANAS = [
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué querés saber de Metasitol RI?",
 "img": "semanas/M394-R1.jpg"
-},
-{
-"t": "Se repite con otro título: ¿Colágeno en polvo o bebible? — SQP",
-"p": "Goodskin",
-"tipo": "Video",
-"cod": "M427-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: ¿Colágeno en polvo o bebible?\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Vos ya tomás colágeno?",
-"img": "semanas/M427-R1.jpg"
 }
 ],
 "fl-tt": [
+{
+"t": "Se repite con otro título: 3 señales de que tu tiroides te avisa — Evangelina Cueto · Iluminadas",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "M250-R2",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: 3 señales de que tu tiroides te avisa\nEvangelina Cueto habla de Sele200 en Iluminadas.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
+"com": "¿Qué querés saber de este mineral?",
+"img": "semanas/M250-R2.jpg"
+},
 {
 "t": "Se repite con otro título: 3 señales de resistencia a la insulina — Gabriel Lapman · Primicias Ya",
 "p": "Metasitol RI",
@@ -562,18 +574,6 @@ window.SEMANAS = [
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué querés saber de Metasitol RI?",
 "img": "semanas/M394-R1.jpg"
-},
-{
-"t": "Se repite con otro título: ¿Colágeno en polvo o bebible? — SQP",
-"p": "Goodskin",
-"tipo": "Video",
-"cod": "M427-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: ¿Colágeno en polvo o bebible?\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Vos ya tomás colágeno?",
-"img": "semanas/M427-R1.jpg"
 }
 ],
 "ns-ig": [
@@ -630,54 +630,54 @@ window.SEMANAS = [
 "nombre": "Miércoles 8 de diciembre",
 "fl-ig": [
 {
+"t": "Se repite con otro título: ¿Colágeno en polvo o bebible? — SQP",
+"p": "Goodskin",
+"tipo": "Video",
+"cod": "M427-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: ¿Colágeno en polvo o bebible?\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
+"com": "¿Cuál es tu paso favorito de la rutina de piel?",
+"img": "semanas/M427-R1.jpg"
+},
+{
 "t": "Se repite con otro título: ¿Qué son las enzimas digestivas? — Iluminadas",
 "p": "Digecaps",
 "tipo": "Video",
 "cod": "M653-R1",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Qué son las enzimas digestivas?\nCon enzimas digestivas: una ayuda para tu digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Se repite con otro título: ¿Qué son las enzimas digestivas?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
 "com": "¿Te pasa más al mediodía o a la noche?",
 "img": "semanas/M653-R1.jpg"
-},
-{
-"t": "Se repite con otro título: 3 razones para sumar omega 3 — Gabriel Lapman · TL9",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "M160-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: 3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en TL9.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Ya tomás omega 3?",
-"img": "semanas/M160-R1.jpg"
 }
 ],
 "fl-tt": [
 {
+"t": "Se repite con otro título: ¿Colágeno en polvo o bebible? — SQP",
+"p": "Goodskin",
+"tipo": "Video",
+"cod": "M427-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: ¿Colágeno en polvo o bebible?\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
+"com": "¿Cuál es tu paso favorito de la rutina de piel?",
+"img": "semanas/M427-R1.jpg"
+},
+{
 "t": "Se repite con otro título: ¿Qué son las enzimas digestivas? — Iluminadas",
 "p": "Digecaps",
 "tipo": "Video",
 "cod": "M653-R1",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Qué son las enzimas digestivas?\nCon enzimas digestivas: una ayuda para tu digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Se repite con otro título: ¿Qué son las enzimas digestivas?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
 "com": "¿Te pasa más al mediodía o a la noche?",
 "img": "semanas/M653-R1.jpg"
-},
-{
-"t": "Se repite con otro título: 3 razones para sumar omega 3 — Gabriel Lapman · TL9",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "M160-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: 3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en TL9.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Ya tomás omega 3?",
-"img": "semanas/M160-R1.jpg"
 }
 ],
 "ns-ig": [
@@ -699,9 +699,9 @@ window.SEMANAS = [
 "cod": "M409-R1",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Por qué después de los 30 la piel cambia?\nLa nutricionista Andrea Purita habla de Goodskin en Con Carmen.\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nConseguí Goodskin en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Se repite con otro título: ¿Por qué después de los 30 la piel cambia?\nLa nutricionista Andrea Purita habla de Goodskin en Con Carmen.\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nConseguí Goodskin en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #nutrisuple",
-"com": "¿Cuál es tu paso favorito de la rutina de piel?",
+"com": "¿Qué cuidás más: piel, pelo o uñas?",
 "img": "semanas/M409-R1.jpg"
 }
 ],
@@ -735,6 +735,18 @@ window.SEMANAS = [
 "nombre": "Jueves 9 de diciembre",
 "fl-ig": [
 {
+"t": "Se repite con otro título: 3 razones para sumar omega 3 — Gabriel Lapman · TL9",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "M160-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: 3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en TL9.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Ya tomás omega 3?",
+"img": "semanas/M160-R1.jpg"
+},
+{
 "t": "Se repite con otro título: ¿Se puede envejecer mejor? — Iluminadas",
 "p": "Telomerina",
 "tipo": "Video",
@@ -744,21 +756,21 @@ window.SEMANAS = [
 "desc": "Se repite con otro título: ¿Se puede envejecer mejor?\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
 "com": "¿Qué querés saber de Telomerina?"
-},
-{
-"t": "Se repite con otro título: ¿El colágeno sirve de verdad? — SQP",
-"p": "Goodskin",
-"tipo": "Video",
-"cod": "M454-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: ¿El colágeno sirve de verdad?\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Qué cuidás más: piel, pelo o uñas?",
-"img": "semanas/M454-R1.jpg"
 }
 ],
 "fl-tt": [
+{
+"t": "Se repite con otro título: 3 razones para sumar omega 3 — Gabriel Lapman · TL9",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "M160-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: 3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en TL9.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Ya tomás omega 3?",
+"img": "semanas/M160-R1.jpg"
+},
 {
 "t": "Se repite con otro título: ¿Se puede envejecer mejor? — Iluminadas",
 "p": "Telomerina",
@@ -769,18 +781,6 @@ window.SEMANAS = [
 "desc": "Se repite con otro título: ¿Se puede envejecer mejor?\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
 "com": "¿Qué querés saber de Telomerina?"
-},
-{
-"t": "Se repite con otro título: ¿El colágeno sirve de verdad? — SQP",
-"p": "Goodskin",
-"tipo": "Video",
-"cod": "M454-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: ¿El colágeno sirve de verdad?\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Qué cuidás más: piel, pelo o uñas?",
-"img": "semanas/M454-R1.jpg"
 }
 ],
 "ns-ig": [
@@ -838,30 +838,30 @@ window.SEMANAS = [
 "nombre": "Viernes 10 de diciembre",
 "fl-ig": [
 {
-"t": "Se repite con otro título: ¿Te enfermás seguido? — Evangelina Cueto · Iluminadas",
-"p": "Vitamina C (Nutri100)",
+"t": "Se repite con otro título: ¿El colágeno sirve de verdad? — SQP",
+"p": "Goodskin",
 "tipo": "Video",
-"cod": "M205-R2",
+"cod": "M454-R1",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Te enfermás seguido?\nEvangelina Cueto habla de Nutri100 Vitamina C en Iluminadas.\nEs antioxidante y ayuda a la formación del colágeno.\nConseguí Nutri100 Vitamina C en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitaminac #nutri100 #defensas #antioxidante #farmaland",
-"com": "¿Tomás vitamina C todo el año?",
-"img": "semanas/M205-R2.jpg"
+"desc": "Se repite con otro título: ¿El colágeno sirve de verdad?\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
+"com": "¿Lo tomarías a la mañana o a la noche?",
+"img": "semanas/M454-R1.jpg"
 }
 ],
 "fl-tt": [
 {
-"t": "Se repite con otro título: ¿Te enfermás seguido? — Evangelina Cueto · Iluminadas",
-"p": "Vitamina C (Nutri100)",
+"t": "Se repite con otro título: ¿El colágeno sirve de verdad? — SQP",
+"p": "Goodskin",
 "tipo": "Video",
-"cod": "M205-R2",
+"cod": "M454-R1",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Te enfermás seguido?\nEvangelina Cueto habla de Nutri100 Vitamina C en Iluminadas.\nEs antioxidante y ayuda a la formación del colágeno.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitaminac #nutri100 #defensas #antioxidante #farmaland",
-"com": "¿Tomás vitamina C todo el año?",
-"img": "semanas/M205-R2.jpg"
+"desc": "Se repite con otro título: ¿El colágeno sirve de verdad?\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
+"com": "¿Lo tomarías a la mañana o a la noche?",
+"img": "semanas/M454-R1.jpg"
 }
 ],
 "ns-ig": [
@@ -883,9 +883,9 @@ window.SEMANAS = [
 "cod": "M439-R1",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: 3 cosas que tu piel necesita después de los 40\nKarina Ramírez habla de Goodskin en Iluminadas.\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nConseguí Goodskin en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Se repite con otro título: 3 cosas que tu piel necesita después de los 40\nKarina Ramírez habla de Goodskin en Iluminadas.\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nConseguí Goodskin en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #nutrisuple",
-"com": "¿Lo tomarías a la mañana o a la noche?",
+"com": "¿Cuál es tu paso favorito de la rutina de piel?",
 "img": "semanas/M439-R1.jpg"
 }
 ],
@@ -1043,6 +1043,86 @@ window.SEMANAS = [
 "tags": "#metasitol #metabolismo #insulina #bienestar #nutrisuple",
 "com": "¿Qué hábito sumaste este año?",
 "img": "semanas/V2.jpg"
+}
+]
+},
+{
+"fecha": "2026-12-13",
+"nombre": "Lunes 13 de diciembre",
+"fl-ig": [
+{
+"t": "Se repite con otro título: Cómo cuidar tu piel después de los 40 — Goodskin- Delfi ZImerman en Flor de la V",
+"p": "Goodskin",
+"tipo": "Video",
+"cod": "V35-R1",
+"et": "mega",
+"sub": false,
+"desc": "Se repite con otro título: Cómo cuidar tu piel después de los 40\nDelfina Zimerman habla de Goodskin.\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
+"com": "¿Qué cuidás más: piel, pelo o uñas?",
+"img": "semanas/V35-R1.jpg"
+},
+{
+"t": "Se repite con otro título: Cómo disfrutar la sobremesa sin pesadez — Iluminadas",
+"p": "Digecaps",
+"tipo": "Video",
+"cod": "M629-R1",
+"et": "drive",
+"sub": false,
+"desc": "Se repite con otro título: Cómo disfrutar la sobremesa sin pesadez\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
+"com": "¿Te pasa más al mediodía o a la noche?",
+"img": "semanas/M629-R1.jpg"
+}
+],
+"fl-tt": [],
+"ns-ig": [
+{
+"t": "¿Dolor en las rodillas o las manos? — PNT - 21.07 - SERRAPEP",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M971",
+"et": "drive",
+"sub": false,
+"desc": "¿Dolor en las rodillas o las manos?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
+"com": "Dejanos tu pregunta y te respondemos."
+},
+{
+"t": "Se repite con otro título: ¿Comés pescado 2 veces por semana? — Lapman&Menacor&CocinaRebelde",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "V11-R1",
+"et": "mega",
+"sub": false,
+"desc": "Se repite con otro título: ¿Comés pescado 2 veces por semana?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #nutrisuple",
+"com": "¿Ya tomás omega 3?",
+"img": "semanas/V11-R1.jpg"
+}
+],
+"ns-tt": [
+{
+"t": "¿Qué es Serrapep y cómo actúa? — PNT de Julio - 06 07- serrapep",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M964",
+"et": "drive",
+"sub": false,
+"desc": "¿Qué es Serrapep y cómo actúa?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
+"com": "Dejanos tu pregunta y te respondemos."
+},
+{
+"t": "3 señales de que te faltan vitaminas B — Milton - Vitamet",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "M965",
+"et": "drive",
+"sub": false,
+"desc": "3 señales de que te faltan vitaminas B\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Ya tomás complejo B?"
 }
 ]
 }
