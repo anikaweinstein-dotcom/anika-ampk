@@ -9,54 +9,262 @@ window.SEMANAS = [
 "nombre": "Miércoles 1 de diciembre",
 "fl-ig": [
 {
-"t": "Se repite con otro título: ¿Una comida te cayó pesada? — Gabriel Lapman · Bondi",
+"t": "¿Te inflamás cuando comés algo rico? — Iluminadas",
 "p": "Digecaps",
 "tipo": "Video",
-"cod": "M152-R1",
+"cod": "M811",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Una comida te cayó pesada?\nEl Dr. Gabriel Lapman habla de Digecaps en Bondi.\nCon enzimas digestivas: una ayuda para tu digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Te inflamás cuando comés algo rico?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
 "com": "¿Qué comida te cae más pesada?",
-"img": "semanas/M152-R1.jpg"
+"img": "semanas/M811.jpg"
 },
 {
-"t": "Se repite con otro título: Cómo cuidar tu corazón después de los 40 — Gabriel Lapman",
+"t": "3 razones para sumar omega 3 — Gabriel Lapman · Con Carmen",
 "p": "Menacor",
 "tipo": "Video",
-"cod": "M566-R1",
+"cod": "M812",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: Cómo cuidar tu corazón después de los 40\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Con Carmen.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Qué hábito hacés por tu corazón?",
-"img": "semanas/M566-R1.jpg"
+"com": "¿Cuántas veces por semana comés pescado?",
+"img": "semanas/M812.jpg"
 }
 ],
 "fl-tt": [
 {
-"t": "Se repite con otro título: ¿Qué es el selenio? — Evangelina Cueto · Iluminadas",
-"p": "Sele200",
+"t": "¿Te tentás con lo dulce? — PNT - Satial - 09.07",
+"p": "Satial",
 "tipo": "Video",
-"cod": "M59-R2",
+"cod": "M804",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Qué es el selenio?\nEvangelina Cueto habla de Sele200 en Iluminadas.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
-"com": "¿Ya conocías el selenio?",
-"img": "semanas/M59-R2.jpg"
+"desc": "¿Te tentás con lo dulce?\nLa línea Satial va en polvo, sobre la comida: Food para pastas, pizzas y harinas (faseolamina de poroto blanco) y Total para lo que tiene azúcar (con L-arabinosa).\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
+"com": "¿Qué comida no puede faltar en tu fin de semana?",
+"img": "semanas/M804.jpg"
 },
 {
-"t": "Se repite con otro título: ¿Por qué después de los 40 cuesta más bajar de peso? — Gabriel Lapman · Moria",
-"p": "Metasitol RI",
+"t": "Cómo cuidar tus hormonas después de los 30 — Gabriel Lapman · Primicias Ya",
+"p": "Metasitol Mujer",
 "tipo": "Video",
-"cod": "M408-R1",
+"cod": "M807",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Por qué después de los 40 cuesta más bajar de peso?\nEl Dr. Gabriel Lapman habla de Metasitol RI en Moria.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Cómo cuidar tus hormonas después de los 30\nEl Dr. Gabriel Lapman habla de Metasitol Mujer en Primicias Ya.\nMetasitol Mujer combina myo-inositol y D-chiro inositol 40:1 con ácido fólico. Ayuda a equilibrar tus hormonas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metasitolmujer #saludfemenina #hormonas #farmaland",
+"com": "¿Qué tema de salud de la mujer querés que expliquemos?",
+"img": "semanas/M807.jpg"
+}
+],
+"ns-ig": [
+{
+"t": "¿Te cuesta concentrarte después de los 40? — Karina Ramírez · Flor de la V",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "M951",
+"et": "drive",
+"sub": false,
+"desc": "¿Te cuesta concentrarte después de los 40?\nKarina Ramírez habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿A qué hora te baja la energía?"
+},
+{
+"t": "¿Qué es Serrapep y cómo actúa? — PNTs Famosos - TV - Dario Lopilato - SerrapepV2",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M952",
+"et": "drive",
+"sub": false,
+"desc": "¿Qué es Serrapep y cómo actúa?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
+"com": "Dejanos tu pregunta y te respondemos."
+}
+],
+"ns-tt": [
+{
+"t": "¿Inflamación todos los días? — Iluminadas",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M947",
+"et": "drive",
+"sub": false,
+"desc": "¿Inflamación todos los días?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
+"com": "Dejanos tu pregunta y te respondemos."
+},
+{
+"t": "¿Algo te cae mal y no sabés qué es? — Delfina Zimerman",
+"p": "Daozima",
+"tipo": "Video",
+"cod": "M948",
+"et": "drive",
+"sub": false,
+"desc": "¿Algo te cae mal y no sabés qué es?\nDelfina Zimerman habla de Daozima.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
+"com": "¿Qué querés saber de la enzima DAO?"
+}
+]
+},
+{
+"fecha": "2026-12-02",
+"nombre": "Jueves 2 de diciembre",
+"fl-ig": [
+{
+"t": "El secreto de la energía después de los 40 — Gabriel Lapman",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "M815",
+"et": "drive",
+"sub": false,
+"desc": "El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina.\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿En qué momento del día te quedás sin energía?",
+"img": "semanas/M815.jpg"
+},
+{
+"t": "¿Fin de semana de pastas? Mirá esto — PNT - 13.07 - SATIAL-",
+"p": "Satial",
+"tipo": "Video",
+"cod": "M816",
+"et": "drive",
+"sub": false,
+"desc": "¿Fin de semana de pastas? Mirá esto\nSatial Food: faseolamina del poroto blanco + proteína vegetal, en polvo, sobre tus harinas.\nSatial Total suma Neutralasa (L-arabinosa), pensada para lo dulce.\nConseguí Satial en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
+"com": "¿Pizza o pasta? Elegí una.",
+"img": "semanas/M816.jpg"
+}
+],
+"fl-tt": [
+{
+"t": "¿La panza no baja con nada? — Gabriel Lapman · Nada que ver",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "M808",
+"et": "drive",
+"sub": false,
+"desc": "¿La panza no baja con nada?\nEl Dr. Gabriel Lapman habla de Metasitol RI.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
+"com": "¿Qué hábito sumaste este año?",
+"img": "semanas/M808.jpg"
+},
+{
+"t": "¿Te inflamás cuando comés algo rico? — Iluminadas",
+"p": "Digecaps",
+"tipo": "Video",
+"cod": "M811",
+"et": "drive",
+"sub": false,
+"desc": "¿Te inflamás cuando comés algo rico?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
+"com": "¿Qué comida te cae más pesada?",
+"img": "semanas/M811.jpg"
+}
+],
+"ns-ig": [
+{
+"t": "3 señales de que te faltan vitaminas B — Micaela Olivares · Desayuno Americano",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "M953",
+"et": "drive",
+"sub": false,
+"desc": "3 señales de que te faltan vitaminas B\nMicaela Olivares habla de Vitamet en Desayuno Americano.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Café o vitaminas?"
+},
+{
+"t": "Inflamación: lo que tenés que saber después de los 40 — PNTs Famosos - TV - Dario Lopilato - SerrapepV3",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M954",
+"et": "drive",
+"sub": false,
+"desc": "Inflamación: lo que tenés que saber después de los 40\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
+"com": "Dejanos tu pregunta y te respondemos."
+}
+],
+"ns-tt": [
+{
+"t": "Cómo tener más energía sin tanto café — Evangelina Cueto · Iluminadas",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "M949",
+"et": "drive",
+"sub": false,
+"desc": "Cómo tener más energía sin tanto café\nEvangelina Cueto habla de Vitamet en Iluminadas.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Ya tomás complejo B?"
+},
+{
+"t": "¿Dolor en las rodillas o las manos? — PNT - 04.09.26 - Serrapep - Pame",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M950",
+"et": "drive",
+"sub": false,
+"desc": "¿Dolor en las rodillas o las manos?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
+"com": "Dejanos tu pregunta y te respondemos."
+}
+]
+},
+{
+"fecha": "2026-12-03",
+"nombre": "Viernes 3 de diciembre",
+"fl-ig": [
+{
+"t": "¿La panza no baja con nada? — Gabriel Lapman · TL9",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "M819",
+"et": "drive",
+"sub": false,
+"desc": "¿La panza no baja con nada?\nEl Dr. Gabriel Lapman habla de Metasitol RI en TL9.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué te cuesta más: comer bien o moverte?",
-"img": "semanas/M408-R1.jpg"
+"img": "semanas/M819.jpg"
+},
+{
+"t": "¿Pesadez después de comer? — Iluminadas",
+"p": "Digecaps",
+"tipo": "Video",
+"cod": "M820",
+"et": "drive",
+"sub": false,
+"desc": "¿Pesadez después de comer?\nCon enzimas digestivas: una ayuda para tu digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
+"com": "¿Qué comida te cae más pesada?",
+"img": "semanas/M820.jpg"
+}
+],
+"fl-tt": [
+{
+"t": "3 razones para sumar omega 3 — Gabriel Lapman · Con Carmen",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "M812",
+"et": "drive",
+"sub": false,
+"desc": "3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Con Carmen.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Cuántas veces por semana comés pescado?",
+"img": "semanas/M812.jpg"
+},
+{
+"t": "El secreto de la energía después de los 40 — Gabriel Lapman",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "M815",
+"et": "drive",
+"sub": false,
+"desc": "El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina.\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿En qué momento del día te quedás sin energía?",
+"img": "semanas/M815.jpg"
 }
 ],
 "ns-ig": [
@@ -78,217 +286,9 @@ window.SEMANAS = [
 "cod": "M956",
 "et": "drive",
 "sub": false,
-"desc": "3 señales de que tu cuerpo está inflamado\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "3 señales de que tu cuerpo está inflamado\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
-}
-],
-"ns-tt": [
-{
-"t": "¿Inflamación todos los días? — Iluminadas",
-"p": "Serrapep",
-"tipo": "Video",
-"cod": "M947",
-"et": "drive",
-"sub": false,
-"desc": "¿Inflamación todos los días?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Qué querés saber de Serrapep?"
-},
-{
-"t": "¿Algo te cae mal y no sabés qué es? — Delfina Zimerman",
-"p": "Daozima",
-"tipo": "Video",
-"cod": "M948",
-"et": "drive",
-"sub": false,
-"desc": "¿Algo te cae mal y no sabés qué es?\nDelfina Zimerman habla de Daozima.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
-"com": "¿Qué alimento te cae peor?"
-}
-]
-},
-{
-"fecha": "2026-12-02",
-"nombre": "Jueves 2 de diciembre",
-"fl-ig": [
-{
-"t": "Se repite con otro título: El secreto de la energía después de los 40 — Gabriel Lapman · Cocina Rebelde",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "M172-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina en Cocina Rebelde.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué hábito te ayuda a tener más energía?",
-"img": "semanas/M172-R1.jpg"
-},
-{
-"t": "Se repite con otro título: El colágeno que toman las famosas — Karina Ramírez · Implacables",
-"p": "Goodskin",
-"tipo": "Video",
-"cod": "M397-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: El colágeno que toman las famosas\nKarina Ramírez habla de Goodskin en Implacables.\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Qué cuidás más: piel, pelo o uñas?",
-"img": "semanas/M397-R1.jpg"
-}
-],
-"fl-tt": [
-{
-"t": "Se repite con otro título: ¿Uñas que se quiebran? — Andrea Purita · Iluminadas",
-"p": "Goodskin",
-"tipo": "Video",
-"cod": "M379-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: ¿Uñas que se quiebran?\nLa nutricionista Andrea Purita habla de Goodskin en Iluminadas.\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Cuál es tu paso favorito de la rutina de piel?",
-"img": "semanas/M379-R1.jpg"
-},
-{
-"t": "Se repite con otro título: ¿Una comida te cayó pesada? — Gabriel Lapman · Bondi",
-"p": "Digecaps",
-"tipo": "Video",
-"cod": "M152-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: ¿Una comida te cayó pesada?\nEl Dr. Gabriel Lapman habla de Digecaps en Bondi.\nCon enzimas digestivas: una ayuda para tu digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Qué comida te cae más pesada?",
-"img": "semanas/M152-R1.jpg"
-}
-],
-"ns-ig": [
-{
-"t": "¿Niebla mental? Esto te interesa — Delfina Zimerman · Lape Club",
-"p": "Vitamet",
-"tipo": "Video",
-"cod": "M957",
-"et": "drive",
-"sub": false,
-"desc": "¿Niebla mental? Esto te interesa\nDelfina Zimerman habla de Vitamet en Lape Club.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Ya tomás complejo B?"
-},
-{
-"t": "¿Por qué te duelen las articulaciones? — PNT - Serrapep - 30.06",
-"p": "Serrapep",
-"tipo": "Video",
-"cod": "M958",
-"et": "drive",
-"sub": false,
-"desc": "¿Por qué te duelen las articulaciones?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
-}
-],
-"ns-tt": [
-{
-"t": "Cómo tener más energía sin tanto café — Evangelina Cueto · Iluminadas",
-"p": "Vitamet",
-"tipo": "Video",
-"cod": "M949",
-"et": "drive",
-"sub": false,
-"desc": "Cómo tener más energía sin tanto café\nEvangelina Cueto habla de Vitamet en Iluminadas.\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Ya tomás complejo B?"
-},
-{
-"t": "¿Dolor en las rodillas o las manos? — PNT - 04.09.26 - Serrapep - Pame",
-"p": "Serrapep",
-"tipo": "Video",
-"cod": "M950",
-"et": "drive",
-"sub": false,
-"desc": "¿Dolor en las rodillas o las manos?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Qué querés saber de Serrapep?"
-}
-]
-},
-{
-"fecha": "2026-12-03",
-"nombre": "Viernes 3 de diciembre",
-"fl-ig": [
-{
-"t": "Se repite con otro título: Cómo cuidar tus defensas todo el año — Mercedes Fiuza · Iluminadas",
-"p": "Vitamina C (Nutri100)",
-"tipo": "Video",
-"cod": "M157-R2",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: Cómo cuidar tus defensas todo el año\nMercedes Fiuza habla de Nutri100 Vitamina C en Iluminadas.\nEs antioxidante y ayuda a la formación del colágeno.\nConseguí Nutri100 Vitamina C en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitaminac #nutri100 #defensas #antioxidante #farmaland",
-"com": "¿Cuál es tu fruta favorita con vitamina C?",
-"img": "semanas/M157-R2.jpg"
-},
-{
-"t": "Se repite con otro título: ¿Harinas a la noche? — Satial Con Subs",
-"p": "Satial",
-"tipo": "Video",
-"cod": "M648-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: ¿Harinas a la noche?\n¿Qué es Satial? Un polvo que se espolvorea sobre la comida. Satial Food tiene faseolamina (extracto de poroto blanco) y proteína vegetal: ayuda a disminuir la absorción de los carbohidratos del almidón.\nConseguí Satial en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
-"com": "¿Dulce o salado?",
-"img": "semanas/M648-R1.jpg"
-}
-],
-"fl-tt": [
-{
-"t": "Se repite con otro título: Cómo cuidar tu corazón después de los 40 — Gabriel Lapman",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "M566-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: Cómo cuidar tu corazón después de los 40\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Qué hábito hacés por tu corazón?",
-"img": "semanas/M566-R1.jpg"
-},
-{
-"t": "Se repite con otro título: El secreto de la energía después de los 40 — Gabriel Lapman · Cocina Rebelde",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "M172-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina en Cocina Rebelde.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué hábito te ayuda a tener más energía?",
-"img": "semanas/M172-R1.jpg"
-}
-],
-"ns-ig": [
-{
-"t": "¿Cansancio todo el día? — PNT Famosos - Vitamet 01 09 26 Arriba America (9-16)",
-"p": "Vitamet",
-"tipo": "Video",
-"cod": "M959",
-"et": "drive",
-"sub": false,
-"desc": "¿Cansancio todo el día?\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿A qué hora te baja la energía?"
-},
-{
-"t": "¿Inflamación todos los días? — pnt 01 de julio- serrapep",
-"p": "Serrapep",
-"tipo": "Video",
-"cod": "M960",
-"et": "drive",
-"sub": false,
-"desc": "¿Inflamación todos los días?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Dónde sentís más la inflamación?"
 }
 ],
 "ns-tt": [
@@ -299,9 +299,9 @@ window.SEMANAS = [
 "cod": "M951",
 "et": "drive",
 "sub": false,
-"desc": "¿Te cuesta concentrarte después de los 40?\nKarina Ramírez habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Te cuesta concentrarte después de los 40?\nKarina Ramírez habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Café o vitaminas?"
+"com": "¿A qué hora te baja la energía?"
 },
 {
 "t": "¿Qué es Serrapep y cómo actúa? — PNTs Famosos - TV - Dario Lopilato - SerrapepV2",
@@ -310,9 +310,9 @@ window.SEMANAS = [
 "cod": "M952",
 "et": "drive",
 "sub": false,
-"desc": "¿Qué es Serrapep y cómo actúa?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Qué es Serrapep y cómo actúa?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Qué querés saber de Serrapep?"
+"com": "Dejanos tu pregunta y te respondemos."
 }
 ]
 },
@@ -349,13 +349,13 @@ window.SEMANAS = [
 "img": "semanas/N3.jpg"
 },
 {
-"t": "Purita - Jimena - Metasitol RI",
+"t": "¿Por qué no bajás de peso después de los 40? — Metasitol RI · Lic. Andrea Purita",
 "p": "Metasitol RI",
 "tipo": "Video",
 "cod": "V2",
 "et": "mega",
 "sub": true,
-"desc": "¿Cómo está tu metabolismo?\nLa nutricionista Andrea Purita habla de Metasitol RI.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nConseguí Metasitol RI en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Por qué no bajás de peso después de los 40?\nLa nutricionista Andrea Purita habla de Metasitol RI.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nConseguí Metasitol RI en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #nutrisuple",
 "com": "¿Qué hábito sumaste este año?",
 "img": "semanas/V2.jpg"
@@ -397,13 +397,13 @@ window.SEMANAS = [
 "img": "semanas/N5.jpg"
 },
 {
-"t": "Gabriel Lapman · Bondi",
+"t": "¿Te duele la cabeza después de comer? — Daozima · Dr. Gabriel Lapman",
 "p": "Daozima",
 "tipo": "Video",
 "cod": "V3",
 "et": "mega",
 "sub": true,
-"desc": "¿Escuchaste hablar de la histamina?\nEl Dr. Gabriel Lapman habla de Daozima en Bondi.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#daozima #histamina #dao #bienestar #nutrisuple",
 "com": "¿Qué alimento te cae peor?",
 "img": "semanas/V3.jpg"
@@ -416,78 +416,78 @@ window.SEMANAS = [
 "nombre": "Lunes 6 de diciembre",
 "fl-ig": [
 {
-"t": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30 — Gabriel Lapman · Primicias Ya",
-"p": "Metasitol Mujer",
+"t": "¿Memoria que falla? Mirá esto — Gabriel Lapman · Andino",
+"p": "Menacor",
 "tipo": "Video",
-"cod": "M807-R1",
+"cod": "M823",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30\nEl Dr. Gabriel Lapman habla de Metasitol Mujer en Primicias Ya.\nMetasitol Mujer combina myo-inositol y D-chiro inositol 40:1 con ácido fólico. Ayuda a equilibrar tus hormonas.\nConseguí Metasitol Mujer en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#metasitol #metasitolmujer #saludfemenina #hormonas #farmaland",
-"com": "¿Qué tema de salud de la mujer querés que expliquemos?",
-"img": "semanas/M807-R1.jpg"
+"desc": "¿Memoria que falla? Mirá esto\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Andino.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Ya tomás omega 3?",
+"img": "semanas/M823.jpg"
 },
 {
-"t": "Se repite con otro título: ¿Te cuesta descansar? — Evangelina Cueto · Iluminadas",
-"p": "Activament",
+"t": "¿Antojos de dulce a la tarde? — Gabriel Lapman · Qué Mañana",
+"p": "Metasitol RI",
 "tipo": "Video",
-"cod": "M499-R1",
+"cod": "M824",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Te cuesta descansar?\nEvangelina Cueto habla de Activament 5-HTP en Iluminadas.\n¿Qué es Activament? Aporta 5-HTP (L-5-hidroxitriptófano), el precursor de la serotonina, la molécula que tu cuerpo usa para el ánimo y el descanso.\nConseguí Activament 5-HTP en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#activament #5htp #serotonina #bienestar #farmaland",
-"com": "¿A qué hora te baja el ánimo?",
-"img": "semanas/M499-R1.jpg"
+"desc": "¿Antojos de dulce a la tarde?\nEl Dr. Gabriel Lapman habla de Metasitol RI en Qué Mañana.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
+"com": "¿Qué querés saber de Metasitol RI?",
+"img": "semanas/M824.jpg"
 }
 ],
 "fl-tt": [
 {
-"t": "Se repite con otro título: El colágeno que toman las famosas — Karina Ramírez · Implacables",
-"p": "Goodskin",
+"t": "¿Fin de semana de pastas? Mirá esto — PNT - 13.07 - SATIAL-",
+"p": "Satial",
 "tipo": "Video",
-"cod": "M397-R1",
+"cod": "M816",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: El colágeno que toman las famosas\nKarina Ramírez habla de Goodskin en Implacables.\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Qué cuidás más: piel, pelo o uñas?",
-"img": "semanas/M397-R1.jpg"
+"desc": "¿Fin de semana de pastas? Mirá esto\nSatial Food: faseolamina del poroto blanco + proteína vegetal, en polvo, sobre tus harinas.\nSatial Total suma Neutralasa (L-arabinosa), pensada para lo dulce.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
+"com": "¿Pizza o pasta? Elegí una.",
+"img": "semanas/M816.jpg"
 },
 {
-"t": "Se repite con otro título: Cómo cuidar tus defensas todo el año — Mercedes Fiuza · Iluminadas",
-"p": "Vitamina C (Nutri100)",
+"t": "¿La panza no baja con nada? — Gabriel Lapman · TL9",
+"p": "Metasitol RI",
 "tipo": "Video",
-"cod": "M157-R2",
+"cod": "M819",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: Cómo cuidar tus defensas todo el año\nMercedes Fiuza habla de Nutri100 Vitamina C en Iluminadas.\nEs antioxidante y ayuda a la formación del colágeno.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitaminac #nutri100 #defensas #antioxidante #farmaland",
-"com": "¿Cuál es tu fruta favorita con vitamina C?",
-"img": "semanas/M157-R2.jpg"
+"desc": "¿La panza no baja con nada?\nEl Dr. Gabriel Lapman habla de Metasitol RI en TL9.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
+"com": "¿Qué te cuesta más: comer bien o moverte?",
+"img": "semanas/M819.jpg"
 }
 ],
 "ns-ig": [
 {
-"t": "Cómo tener más energía sin tanto café — PNT Famosos - PEA Vitamet 01 09 (9-16)",
+"t": "¿Niebla mental? Esto te interesa — Delfina Zimerman · Lape Club",
 "p": "Vitamet",
 "tipo": "Video",
-"cod": "M961",
+"cod": "M957",
 "et": "drive",
 "sub": false,
-"desc": "Cómo tener más energía sin tanto café\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Niebla mental? Esto te interesa\nDelfina Zimerman habla de Vitamet en Lape Club.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
 "com": "¿Café o vitaminas?"
 },
 {
-"t": "¿Dolor en las rodillas o las manos? — pnt 25 de junio-serrapep-",
+"t": "¿Por qué te duelen las articulaciones? — PNT - Serrapep - 30.06",
 "p": "Serrapep",
 "tipo": "Video",
-"cod": "M962",
+"cod": "M958",
 "et": "drive",
 "sub": false,
-"desc": "¿Dolor en las rodillas o las manos?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Por qué te duelen las articulaciones?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Dónde sentís más la inflamación?"
 }
 ],
 "ns-tt": [
@@ -498,9 +498,9 @@ window.SEMANAS = [
 "cod": "M953",
 "et": "drive",
 "sub": false,
-"desc": "3 señales de que te faltan vitaminas B\nMicaela Olivares habla de Vitamet en Desayuno Americano.\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "3 señales de que te faltan vitaminas B\nMicaela Olivares habla de Vitamet en Desayuno Americano.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Ya tomás complejo B?"
+"com": "¿Café o vitaminas?"
 },
 {
 "t": "Inflamación: lo que tenés que saber después de los 40 — PNTs Famosos - TV - Dario Lopilato - SerrapepV3",
@@ -509,9 +509,9 @@ window.SEMANAS = [
 "cod": "M954",
 "et": "drive",
 "sub": false,
-"desc": "Inflamación: lo que tenés que saber después de los 40\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Inflamación: lo que tenés que saber después de los 40\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Qué querés saber de Serrapep?"
+"com": "Dejanos tu pregunta y te respondemos."
 }
 ]
 }
@@ -526,78 +526,78 @@ window.SEMANAS = [
 "nombre": "Martes 7 de diciembre",
 "fl-ig": [
 {
-"t": "Se repite con otro título: 3 señales de que tu tiroides te avisa — Evangelina Cueto · Iluminadas",
-"p": "Sele200",
+"t": "¿Te duelen las articulaciones? — Gabriel Lapman · Flor de la V",
+"p": "Menacor",
 "tipo": "Video",
-"cod": "M250-R2",
+"cod": "M827",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: 3 señales de que tu tiroides te avisa\nEvangelina Cueto habla de Sele200 en Iluminadas.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nConseguí Sele200 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
-"com": "¿Ya conocías el selenio?",
-"img": "semanas/M250-R2.jpg"
+"desc": "¿Te duelen las articulaciones?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Cuántas veces por semana comés pescado?",
+"img": "semanas/M827.jpg"
 },
 {
-"t": "Se repite con otro título: 3 señales de resistencia a la insulina — Gabriel Lapman · Primicias Ya",
+"t": "Metabolismo lento: ¿mito o realidad? — Mercedes Fiuza · Iluminadas",
 "p": "Metasitol RI",
 "tipo": "Video",
-"cod": "M394-R1",
+"cod": "M828",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: 3 señales de resistencia a la insulina\nEl Dr. Gabriel Lapman habla de Metasitol RI en Primicias Ya.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Metabolismo lento: ¿mito o realidad?\nMercedes Fiuza habla de Metasitol RI en Iluminadas.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
-"com": "¿Qué hábito sumaste este año?",
-"img": "semanas/M394-R1.jpg"
+"com": "¿Qué te cuesta más: comer bien o moverte?",
+"img": "semanas/M828.jpg"
 }
 ],
 "fl-tt": [
 {
-"t": "Se repite con otro título: ¿Harinas a la noche? — Satial Con Subs",
-"p": "Satial",
+"t": "¿Pesadez después de comer? — Iluminadas",
+"p": "Digecaps",
 "tipo": "Video",
-"cod": "M648-R1",
+"cod": "M820",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Harinas a la noche?\n¿Qué es Satial? Un polvo que se espolvorea sobre la comida. Satial Food tiene faseolamina (extracto de poroto blanco) y proteína vegetal: ayuda a disminuir la absorción de los carbohidratos del almidón.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
-"com": "¿Dulce o salado?",
-"img": "semanas/M648-R1.jpg"
+"desc": "¿Pesadez después de comer?\nCon enzimas digestivas: una ayuda para tu digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
+"com": "¿Qué comida te cae más pesada?",
+"img": "semanas/M820.jpg"
 },
 {
-"t": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30 — Gabriel Lapman · Primicias Ya",
-"p": "Metasitol Mujer",
+"t": "¿Memoria que falla? Mirá esto — Gabriel Lapman · Andino",
+"p": "Menacor",
 "tipo": "Video",
-"cod": "M807-R1",
+"cod": "M823",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: Cómo cuidar tus hormonas después de los 30\nEl Dr. Gabriel Lapman habla de Metasitol Mujer en Primicias Ya.\nMetasitol Mujer combina myo-inositol y D-chiro inositol 40:1 con ácido fólico. Ayuda a equilibrar tus hormonas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#metasitol #metasitolmujer #saludfemenina #hormonas #farmaland",
-"com": "¿Qué tema de salud de la mujer querés que expliquemos?",
-"img": "semanas/M807-R1.jpg"
+"desc": "¿Memoria que falla? Mirá esto\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Andino.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Ya tomás omega 3?",
+"img": "semanas/M823.jpg"
 }
 ],
 "ns-ig": [
 {
-"t": "¿Te cuesta concentrarte después de los 40? — Evangelina Cueto",
+"t": "¿Cansancio todo el día? — PNT Famosos - Vitamet 01 09 26 Arriba America (9-16)",
 "p": "Vitamet",
 "tipo": "Video",
-"cod": "M963",
+"cod": "M959",
 "et": "drive",
 "sub": false,
-"desc": "¿Te cuesta concentrarte después de los 40?\nEvangelina Cueto habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cansancio todo el día?\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿A qué hora te baja la energía?"
+"com": "¿Ya tomás complejo B?"
 },
 {
-"t": "¿Qué es Serrapep y cómo actúa? — PNT de Julio - 06 07- serrapep",
+"t": "¿Inflamación todos los días? — pnt 01 de julio- serrapep",
 "p": "Serrapep",
 "tipo": "Video",
-"cod": "M964",
+"cod": "M960",
 "et": "drive",
 "sub": false,
-"desc": "¿Qué es Serrapep y cómo actúa?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Inflamación todos los días?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Dónde sentís más la inflamación?"
 }
 ],
 "ns-tt": [
@@ -619,9 +619,9 @@ window.SEMANAS = [
 "cod": "M956",
 "et": "drive",
 "sub": false,
-"desc": "3 señales de que tu cuerpo está inflamado\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "3 señales de que tu cuerpo está inflamado\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Dónde sentís más la inflamación?"
 }
 ]
 },
@@ -630,78 +630,78 @@ window.SEMANAS = [
 "nombre": "Miércoles 8 de diciembre",
 "fl-ig": [
 {
-"t": "Se repite con otro título: ¿Colágeno en polvo o bebible? — SQP",
-"p": "Goodskin",
+"t": "¿Comés pescado 2 veces por semana? — Micaela Olivares · Iluminadas",
+"p": "Menacor",
 "tipo": "Video",
-"cod": "M427-R1",
+"cod": "M831",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Colágeno en polvo o bebible?\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Lo tomarías a la mañana o a la noche?",
-"img": "semanas/M427-R1.jpg"
+"desc": "¿Comés pescado 2 veces por semana?\nMicaela Olivares habla de Menacor Omega 3 en Iluminadas.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Qué hábito hacés por tu corazón?",
+"img": "semanas/M831.jpg"
 },
 {
-"t": "Se repite con otro título: ¿Qué son las enzimas digestivas? — Iluminadas",
-"p": "Digecaps",
+"t": "¿Insulina alta? Esto te interesa — Micaela Olivares · Iluminadas",
+"p": "Metasitol RI",
 "tipo": "Video",
-"cod": "M653-R1",
+"cod": "M832",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Qué son las enzimas digestivas?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Ya conocías las enzimas digestivas?",
-"img": "semanas/M653-R1.jpg"
+"desc": "¿Insulina alta? Esto te interesa\nMicaela Olivares habla de Metasitol RI en Iluminadas.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
+"com": "¿Qué hábito sumaste este año?",
+"img": "semanas/M832.jpg"
 }
 ],
 "fl-tt": [
 {
-"t": "Se repite con otro título: ¿Te cuesta descansar? — Evangelina Cueto · Iluminadas",
-"p": "Activament",
+"t": "¿Antojos de dulce a la tarde? — Gabriel Lapman · Qué Mañana",
+"p": "Metasitol RI",
 "tipo": "Video",
-"cod": "M499-R1",
+"cod": "M824",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Te cuesta descansar?\nEvangelina Cueto habla de Activament 5-HTP en Iluminadas.\n¿Qué es Activament? Aporta 5-HTP (L-5-hidroxitriptófano), el precursor de la serotonina, la molécula que tu cuerpo usa para el ánimo y el descanso.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#activament #5htp #serotonina #bienestar #farmaland",
-"com": "¿A qué hora te baja el ánimo?",
-"img": "semanas/M499-R1.jpg"
+"desc": "¿Antojos de dulce a la tarde?\nEl Dr. Gabriel Lapman habla de Metasitol RI en Qué Mañana.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
+"com": "¿Qué querés saber de Metasitol RI?",
+"img": "semanas/M824.jpg"
 },
 {
-"t": "Se repite con otro título: 3 señales de que tu tiroides te avisa — Evangelina Cueto · Iluminadas",
-"p": "Sele200",
+"t": "¿Te duelen las articulaciones? — Gabriel Lapman · Flor de la V",
+"p": "Menacor",
 "tipo": "Video",
-"cod": "M250-R2",
+"cod": "M827",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: 3 señales de que tu tiroides te avisa\nEvangelina Cueto habla de Sele200 en Iluminadas.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
-"com": "¿Ya conocías el selenio?",
-"img": "semanas/M250-R2.jpg"
+"desc": "¿Te duelen las articulaciones?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Cuántas veces por semana comés pescado?",
+"img": "semanas/M827.jpg"
 }
 ],
 "ns-ig": [
 {
-"t": "3 señales de que te faltan vitaminas B — Milton - Vitamet",
+"t": "Cómo tener más energía sin tanto café — PNT Famosos - PEA Vitamet 01 09 (9-16)",
 "p": "Vitamet",
 "tipo": "Video",
-"cod": "M965",
+"cod": "M961",
 "et": "drive",
 "sub": false,
-"desc": "3 señales de que te faltan vitaminas B\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Cómo tener más energía sin tanto café\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Ya tomás complejo B?"
+"com": "¿Café o vitaminas?"
 },
 {
-"t": "Inflamación: lo que tenés que saber después de los 40 — PNT - 08.07.26 - Serrapep Con Subs",
+"t": "¿Dolor en las rodillas o las manos? — pnt 25 de junio-serrapep-",
 "p": "Serrapep",
 "tipo": "Video",
-"cod": "M966",
+"cod": "M962",
 "et": "drive",
 "sub": false,
-"desc": "Inflamación: lo que tenés que saber después de los 40\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Dolor en las rodillas o las manos?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Dónde sentís más la inflamación?"
 }
 ],
 "ns-tt": [
@@ -714,7 +714,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Niebla mental? Esto te interesa\nDelfina Zimerman habla de Vitamet en Lape Club.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Ya tomás complejo B?"
+"com": "¿Café o vitaminas?"
 },
 {
 "t": "¿Por qué te duelen las articulaciones? — PNT - Serrapep - 30.06",
@@ -723,9 +723,9 @@ window.SEMANAS = [
 "cod": "M958",
 "et": "drive",
 "sub": false,
-"desc": "¿Por qué te duelen las articulaciones?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Por qué te duelen las articulaciones?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Dónde sentís más la inflamación?"
 }
 ]
 },
@@ -734,77 +734,78 @@ window.SEMANAS = [
 "nombre": "Jueves 9 de diciembre",
 "fl-ig": [
 {
-"t": "Se repite con otro título: 3 razones para sumar omega 3 — Gabriel Lapman · TL9",
+"t": "Cómo cuidar tu corazón después de los 40 — Delfina Zimerman · Lape Club",
 "p": "Menacor",
 "tipo": "Video",
-"cod": "M160-R1",
+"cod": "M835",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: 3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en TL9.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Cómo cuidar tu corazón después de los 40\nDelfina Zimerman habla de Menacor Omega 3 en Lape Club.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Ya tomás omega 3?",
-"img": "semanas/M160-R1.jpg"
+"com": "¿Cuántas veces por semana comés pescado?",
+"img": "semanas/M835.jpg"
 },
 {
-"t": "Se repite con otro título: ¿Se puede envejecer mejor? — Iluminadas",
-"p": "Telomerina",
+"t": "¿Te cuesta bajar de peso aunque comés bien? — Micaela Olivares · Iluminadas",
+"p": "Metasitol RI",
 "tipo": "Video",
-"cod": "M650-R1",
+"cod": "M836",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Se puede envejecer mejor?\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué querés saber de Telomerina?"
+"desc": "¿Te cuesta bajar de peso aunque comés bien?\nMicaela Olivares habla de Metasitol RI en Iluminadas.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
+"com": "¿Qué querés saber de Metasitol RI?",
+"img": "semanas/M836.jpg"
 }
 ],
 "fl-tt": [
 {
-"t": "Se repite con otro título: 3 señales de resistencia a la insulina — Gabriel Lapman · Primicias Ya",
+"t": "Metabolismo lento: ¿mito o realidad? — Mercedes Fiuza · Iluminadas",
 "p": "Metasitol RI",
 "tipo": "Video",
-"cod": "M394-R1",
+"cod": "M828",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: 3 señales de resistencia a la insulina\nEl Dr. Gabriel Lapman habla de Metasitol RI en Primicias Ya.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Metabolismo lento: ¿mito o realidad?\nMercedes Fiuza habla de Metasitol RI en Iluminadas.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
-"com": "¿Qué hábito sumaste este año?",
-"img": "semanas/M394-R1.jpg"
+"com": "¿Qué te cuesta más: comer bien o moverte?",
+"img": "semanas/M828.jpg"
 },
 {
-"t": "Se repite con otro título: ¿Colágeno en polvo o bebible? — SQP",
-"p": "Goodskin",
+"t": "¿Comés pescado 2 veces por semana? — Micaela Olivares · Iluminadas",
+"p": "Menacor",
 "tipo": "Video",
-"cod": "M427-R1",
+"cod": "M831",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Colágeno en polvo o bebible?\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Lo tomarías a la mañana o a la noche?",
-"img": "semanas/M427-R1.jpg"
+"desc": "¿Comés pescado 2 veces por semana?\nMicaela Olivares habla de Menacor Omega 3 en Iluminadas.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Qué hábito hacés por tu corazón?",
+"img": "semanas/M831.jpg"
 }
 ],
 "ns-ig": [
 {
-"t": "¿Te levantás cansada aunque duermas bien? — Delfina Zimerman",
+"t": "¿Te cuesta concentrarte después de los 40? — Evangelina Cueto",
 "p": "Vitamet",
 "tipo": "Video",
-"cod": "M967",
+"cod": "M963",
 "et": "drive",
 "sub": false,
-"desc": "¿Te levantás cansada aunque duermas bien?\nDelfina Zimerman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Te cuesta concentrarte después de los 40?\nEvangelina Cueto habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿A qué hora te baja la energía?"
+"com": "¿Ya tomás complejo B?"
 },
 {
-"t": "3 señales de que tu cuerpo está inflamado — PNT - 09.07 - serrapep",
+"t": "¿Qué es Serrapep y cómo actúa? — PNT de Julio - 06 07- serrapep",
 "p": "Serrapep",
 "tipo": "Video",
-"cod": "M968",
+"cod": "M964",
 "et": "drive",
 "sub": false,
-"desc": "3 señales de que tu cuerpo está inflamado\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Qué es Serrapep y cómo actúa?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Dónde sentís más la inflamación?"
 }
 ],
 "ns-tt": [
@@ -817,7 +818,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Cansancio todo el día?\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿A qué hora te baja la energía?"
+"com": "¿Ya tomás complejo B?"
 },
 {
 "t": "¿Inflamación todos los días? — pnt 01 de julio- serrapep",
@@ -826,9 +827,9 @@ window.SEMANAS = [
 "cod": "M960",
 "et": "drive",
 "sub": false,
-"desc": "¿Inflamación todos los días?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Inflamación todos los días?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Dónde sentís más la inflamación?"
 }
 ]
 },
@@ -837,67 +838,77 @@ window.SEMANAS = [
 "nombre": "Viernes 10 de diciembre",
 "fl-ig": [
 {
-"t": "Se repite con otro título: ¿El colágeno sirve de verdad? — SQP",
-"p": "Goodskin",
+"t": "¿Para qué ayuda el omega 3? — Evangelina Cueto · Marengo",
+"p": "Menacor",
 "tipo": "Video",
-"cod": "M454-R1",
+"cod": "M839",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿El colágeno sirve de verdad?\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Vos ya tomás colágeno?",
-"img": "semanas/M454-R1.jpg"
+"desc": "¿Para qué ayuda el omega 3?\nEvangelina Cueto habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Ya tomás omega 3?",
+"img": "semanas/M839.jpg"
+},
+{
+"t": "¿Inflamación en el cuerpo? — Serrapep - Karina- 05-05-2026",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M975",
+"et": "drive",
+"sub": false,
+"desc": "¿Inflamación en el cuerpo?\nKarina Ramírez habla de Serrapep.\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #farmaland",
+"com": "¿Qué querés saber de Serrapep?"
 }
 ],
 "fl-tt": [
 {
-"t": "Se repite con otro título: ¿Qué son las enzimas digestivas? — Iluminadas",
-"p": "Digecaps",
+"t": "¿Insulina alta? Esto te interesa — Micaela Olivares · Iluminadas",
+"p": "Metasitol RI",
 "tipo": "Video",
-"cod": "M653-R1",
+"cod": "M832",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Qué son las enzimas digestivas?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Ya conocías las enzimas digestivas?",
-"img": "semanas/M653-R1.jpg"
+"desc": "¿Insulina alta? Esto te interesa\nMicaela Olivares habla de Metasitol RI en Iluminadas.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
+"com": "¿Qué hábito sumaste este año?",
+"img": "semanas/M832.jpg"
 },
 {
-"t": "Se repite con otro título: 3 razones para sumar omega 3 — Gabriel Lapman · TL9",
+"t": "Cómo cuidar tu corazón después de los 40 — Delfina Zimerman · Lape Club",
 "p": "Menacor",
 "tipo": "Video",
-"cod": "M160-R1",
+"cod": "M835",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: 3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en TL9.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Cómo cuidar tu corazón después de los 40\nDelfina Zimerman habla de Menacor Omega 3 en Lape Club.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Ya tomás omega 3?",
-"img": "semanas/M160-R1.jpg"
+"com": "¿Cuántas veces por semana comés pescado?",
+"img": "semanas/M835.jpg"
 }
 ],
 "ns-ig": [
 {
-"t": "Se repite con otro título: ¿Por qué después de los 30 la piel cambia? — Andrea Purita · Con Carmen",
-"p": "Goodskin",
+"t": "3 señales de que te faltan vitaminas B — Milton - Vitamet",
+"p": "Vitamet",
 "tipo": "Video",
-"cod": "M409-R1",
+"cod": "M965",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Por qué después de los 30 la piel cambia?\nLa nutricionista Andrea Purita habla de Goodskin en Con Carmen.\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nConseguí Goodskin en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #nutrisuple",
-"com": "¿Qué cuidás más: piel, pelo o uñas?",
-"img": "semanas/M409-R1.jpg"
+"desc": "3 señales de que te faltan vitaminas B\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Café o vitaminas?"
 },
 {
-"t": "¿Por qué te duelen las articulaciones? — PNT - Serrapep - 10.07",
+"t": "Inflamación: lo que tenés que saber después de los 40 — PNT - 08.07.26 - Serrapep Con Subs",
 "p": "Serrapep",
 "tipo": "Video",
-"cod": "M969",
+"cod": "M966",
 "et": "drive",
 "sub": false,
-"desc": "¿Por qué te duelen las articulaciones?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Inflamación: lo que tenés que saber después de los 40\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Qué querés saber de Serrapep?"
 }
 ],
 "ns-tt": [
@@ -919,9 +930,9 @@ window.SEMANAS = [
 "cod": "M962",
 "et": "drive",
 "sub": false,
-"desc": "¿Dolor en las rodillas o las manos?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Dolor en las rodillas o las manos?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Dónde sentís más la inflamación?"
 }
 ]
 },
@@ -970,7 +981,7 @@ window.SEMANAS = [
 ],
 "ns-ig": [
 {
-"t": "¿La creatina te cae mal? — AMPK Creatina HCL · Dr. Milton Dan · COLAB con @drmiltondan",
+"t": "¿La creatina te cae mal? — AMPK Creatina HCL · Dr. Milton Dan",
 "p": "Creatina HCL",
 "tipo": "Video",
 "cod": "S26",
@@ -998,55 +1009,78 @@ window.SEMANAS = [
 {
 "fecha": "2026-12-13",
 "nombre": "Lunes 13 de diciembre",
-"fl-ig": [],
-"fl-tt": [
+"fl-ig": [
 {
-"t": "Se repite con otro título: ¿Se puede envejecer mejor? — Iluminadas",
-"p": "Telomerina",
+"t": "¿Inflamación en el cuerpo? — SERRAPEP con subs .8 - ok",
+"p": "Serrapep",
 "tipo": "Video",
-"cod": "M650-R1",
+"cod": "M973",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿Se puede envejecer mejor?\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué querés saber de Telomerina?"
+"desc": "¿Inflamación en el cuerpo?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #farmaland",
+"com": "Dejanos tu pregunta y te respondemos."
 },
 {
-"t": "Se repite con otro título: ¿El colágeno sirve de verdad? — SQP",
-"p": "Goodskin",
+"t": "¿Inflamación en el cuerpo? — PNT - 21.07 - SERRAPEP",
+"p": "Serrapep",
 "tipo": "Video",
-"cod": "M454-R1",
+"cod": "M971",
 "et": "drive",
 "sub": false,
-"desc": "Se repite con otro título: ¿El colágeno sirve de verdad?\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Vos ya tomás colágeno?",
-"img": "semanas/M454-R1.jpg"
+"desc": "¿Inflamación en el cuerpo?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #farmaland",
+"com": "¿Dónde sentís más la inflamación?"
+}
+],
+"fl-tt": [
+{
+"t": "¿Te cuesta bajar de peso aunque comés bien? — Micaela Olivares · Iluminadas",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "M836",
+"et": "drive",
+"sub": false,
+"desc": "¿Te cuesta bajar de peso aunque comés bien?\nMicaela Olivares habla de Metasitol RI en Iluminadas.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
+"com": "¿Qué querés saber de Metasitol RI?",
+"img": "semanas/M836.jpg"
+},
+{
+"t": "¿Para qué ayuda el omega 3? — Evangelina Cueto · Marengo",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "M839",
+"et": "drive",
+"sub": false,
+"desc": "¿Para qué ayuda el omega 3?\nEvangelina Cueto habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Ya tomás omega 3?",
+"img": "semanas/M839.jpg"
 }
 ],
 "ns-ig": [
 {
-"t": "Se repite con otro título: ¿Para qué ayuda el omega 3? — Gabriel Lapman · Cocina Rebelde",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "M559-R1",
-"et": "drive",
-"sub": false,
-"desc": "Se repite con otro título: ¿Para qué ayuda el omega 3?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Cocina Rebelde.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #nutrisuple",
-"com": "¿Qué hábito hacés por tu corazón?",
-"img": "semanas/M559-R1.jpg"
-},
-{
-"t": "¿Inflamación todos los días? — PNT - 14.07 - SERRAPEP",
+"t": "¿Inflamación en el cuerpo? — pnt 24 serrapep CON SUBS-",
 "p": "Serrapep",
 "tipo": "Video",
-"cod": "M970",
+"cod": "M974",
 "et": "drive",
 "sub": false,
-"desc": "¿Inflamación todos los días?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Inflamación en el cuerpo?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Ya conocías la serrapeptasa?"
+},
+{
+"t": "¿Te levantás cansada aunque duermas bien? — Delfina Zimerman",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "M967",
+"et": "drive",
+"sub": false,
+"desc": "¿Te levantás cansada aunque duermas bien?\nDelfina Zimerman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿A qué hora te baja la energía?"
 }
 ],
 "ns-tt": [
@@ -1059,7 +1093,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Te cuesta concentrarte después de los 40?\nEvangelina Cueto habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿A qué hora te baja la energía?"
+"com": "¿Ya tomás complejo B?"
 },
 {
 "t": "¿Qué es Serrapep y cómo actúa? — PNT de Julio - 06 07- serrapep",
@@ -1068,9 +1102,9 @@ window.SEMANAS = [
 "cod": "M964",
 "et": "drive",
 "sub": false,
-"desc": "¿Qué es Serrapep y cómo actúa?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Qué es Serrapep y cómo actúa?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos."
+"com": "¿Dónde sentís más la inflamación?"
 }
 ]
 }
