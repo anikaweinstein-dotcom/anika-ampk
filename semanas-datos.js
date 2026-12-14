@@ -9,28 +9,28 @@ window.SEMANAS = [
 "nombre": "Miércoles 1 de diciembre",
 "fl-ig": [
 {
-"t": "¿Te inflamás cuando comés algo rico? — Iluminadas",
-"p": "Digecaps",
-"tipo": "Video",
-"cod": "M811",
-"et": "drive",
-"sub": false,
-"desc": "¿Te inflamás cuando comés algo rico?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Qué comida te cae más pesada?",
-"img": "semanas/M811.jpg"
-},
-{
 "t": "3 razones para sumar omega 3 — Gabriel Lapman · Con Carmen",
 "p": "Menacor",
 "tipo": "Video",
 "cod": "M812",
 "et": "drive",
 "sub": false,
-"desc": "3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Con Carmen.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Con Carmen.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Cuántas veces por semana comés pescado?",
+"com": "¿Ya tomás omega 3?",
 "img": "semanas/M812.jpg"
+},
+{
+"t": "El secreto de la energía después de los 40 — Gabriel Lapman",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "M815",
+"et": "drive",
+"sub": false,
+"desc": "El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina.\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Ya conocías el NAD+?",
+"img": "semanas/M815.jpg"
 }
 ],
 "fl-tt": [
@@ -43,7 +43,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Te tentás con lo dulce?\nLa línea Satial va en polvo, sobre la comida: Food para pastas, pizzas y harinas (faseolamina de poroto blanco) y Total para lo que tiene azúcar (con L-arabinosa).\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
-"com": "¿Qué comida no puede faltar en tu fin de semana?",
+"com": "¿Dulce o salado?",
 "img": "semanas/M804.jpg"
 },
 {
@@ -113,18 +113,6 @@ window.SEMANAS = [
 "nombre": "Jueves 2 de diciembre",
 "fl-ig": [
 {
-"t": "El secreto de la energía después de los 40 — Gabriel Lapman",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "M815",
-"et": "drive",
-"sub": false,
-"desc": "El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina.\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿En qué momento del día te quedás sin energía?",
-"img": "semanas/M815.jpg"
-},
-{
 "t": "¿Fin de semana de pastas? Mirá esto — PNT - 13.07 - SATIAL-",
 "p": "Satial",
 "tipo": "Video",
@@ -133,8 +121,20 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Fin de semana de pastas? Mirá esto\nSatial Food: faseolamina del poroto blanco + proteína vegetal, en polvo, sobre tus harinas.\nSatial Total suma Neutralasa (L-arabinosa), pensada para lo dulce.\nConseguí Satial en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
-"com": "¿Pizza o pasta? Elegí una.",
+"com": "¿Qué comida no puede faltar en tu fin de semana?",
 "img": "semanas/M816.jpg"
+},
+{
+"t": "¿La panza no baja con nada? — Gabriel Lapman · TL9",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "M819",
+"et": "drive",
+"sub": false,
+"desc": "¿La panza no baja con nada?\nEl Dr. Gabriel Lapman habla de Metasitol RI en TL9.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
+"com": "¿Qué te cuesta más: comer bien o moverte?",
+"img": "semanas/M819.jpg"
 }
 ],
 "fl-tt": [
@@ -157,9 +157,9 @@ window.SEMANAS = [
 "cod": "M811",
 "et": "drive",
 "sub": false,
-"desc": "¿Te inflamás cuando comés algo rico?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Te inflamás cuando comés algo rico?\nCon enzimas digestivas: una ayuda para tu digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Qué comida te cae más pesada?",
+"com": "¿Te pasa más al mediodía o a la noche?",
 "img": "semanas/M811.jpg"
 }
 ],
@@ -217,28 +217,28 @@ window.SEMANAS = [
 "nombre": "Viernes 3 de diciembre",
 "fl-ig": [
 {
-"t": "¿La panza no baja con nada? — Gabriel Lapman · TL9",
-"p": "Metasitol RI",
-"tipo": "Video",
-"cod": "M819",
-"et": "drive",
-"sub": false,
-"desc": "¿La panza no baja con nada?\nEl Dr. Gabriel Lapman habla de Metasitol RI en TL9.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
-"com": "¿Qué te cuesta más: comer bien o moverte?",
-"img": "semanas/M819.jpg"
-},
-{
 "t": "¿Pesadez después de comer? — Iluminadas",
 "p": "Digecaps",
 "tipo": "Video",
 "cod": "M820",
 "et": "drive",
 "sub": false,
-"desc": "¿Pesadez después de comer?\nCon enzimas digestivas: una ayuda para tu digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Pesadez después de comer?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Qué comida te cae más pesada?",
+"com": "¿Te pasa más al mediodía o a la noche?",
 "img": "semanas/M820.jpg"
+},
+{
+"t": "¿Memoria que falla? Mirá esto — Gabriel Lapman · Andino",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "M823",
+"et": "drive",
+"sub": false,
+"desc": "¿Memoria que falla? Mirá esto\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Andino.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Cuántas veces por semana comés pescado?",
+"img": "semanas/M823.jpg"
 }
 ],
 "fl-tt": [
@@ -249,9 +249,9 @@ window.SEMANAS = [
 "cod": "M812",
 "et": "drive",
 "sub": false,
-"desc": "3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Con Carmen.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "3 razones para sumar omega 3\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Con Carmen.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Cuántas veces por semana comés pescado?",
+"com": "¿Ya tomás omega 3?",
 "img": "semanas/M812.jpg"
 },
 {
@@ -261,9 +261,9 @@ window.SEMANAS = [
 "cod": "M815",
 "et": "drive",
 "sub": false,
-"desc": "El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina.\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "El secreto de la energía después de los 40\nEl Dr. Gabriel Lapman habla de Telomerina.\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿En qué momento del día te quedás sin energía?",
+"com": "¿Ya conocías el NAD+?",
 "img": "semanas/M815.jpg"
 }
 ],
@@ -416,18 +416,6 @@ window.SEMANAS = [
 "nombre": "Lunes 6 de diciembre",
 "fl-ig": [
 {
-"t": "¿Memoria que falla? Mirá esto — Gabriel Lapman · Andino",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "M823",
-"et": "drive",
-"sub": false,
-"desc": "¿Memoria que falla? Mirá esto\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Andino.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Ya tomás omega 3?",
-"img": "semanas/M823.jpg"
-},
-{
 "t": "¿Antojos de dulce a la tarde? — Gabriel Lapman · Qué Mañana",
 "p": "Metasitol RI",
 "tipo": "Video",
@@ -438,6 +426,18 @@ window.SEMANAS = [
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué querés saber de Metasitol RI?",
 "img": "semanas/M824.jpg"
+},
+{
+"t": "¿Te duelen las articulaciones? — Gabriel Lapman · Flor de la V",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "M827",
+"et": "drive",
+"sub": false,
+"desc": "¿Te duelen las articulaciones?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Qué hábito hacés por tu corazón?",
+"img": "semanas/M827.jpg"
 }
 ],
 "fl-tt": [
@@ -450,7 +450,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Fin de semana de pastas? Mirá esto\nSatial Food: faseolamina del poroto blanco + proteína vegetal, en polvo, sobre tus harinas.\nSatial Total suma Neutralasa (L-arabinosa), pensada para lo dulce.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
-"com": "¿Pizza o pasta? Elegí una.",
+"com": "¿Qué comida no puede faltar en tu fin de semana?",
 "img": "semanas/M816.jpg"
 },
 {
@@ -526,18 +526,6 @@ window.SEMANAS = [
 "nombre": "Martes 7 de diciembre",
 "fl-ig": [
 {
-"t": "¿Te duelen las articulaciones? — Gabriel Lapman · Flor de la V",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "M827",
-"et": "drive",
-"sub": false,
-"desc": "¿Te duelen las articulaciones?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Cuántas veces por semana comés pescado?",
-"img": "semanas/M827.jpg"
-},
-{
 "t": "Metabolismo lento: ¿mito o realidad? — Mercedes Fiuza · Iluminadas",
 "p": "Metasitol RI",
 "tipo": "Video",
@@ -548,6 +536,18 @@ window.SEMANAS = [
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué te cuesta más: comer bien o moverte?",
 "img": "semanas/M828.jpg"
+},
+{
+"t": "¿Comés pescado 2 veces por semana? — Micaela Olivares · Iluminadas",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "M831",
+"et": "drive",
+"sub": false,
+"desc": "¿Comés pescado 2 veces por semana?\nMicaela Olivares habla de Menacor Omega 3 en Iluminadas.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Qué hábito hacés por tu corazón?",
+"img": "semanas/M831.jpg"
 }
 ],
 "fl-tt": [
@@ -558,9 +558,9 @@ window.SEMANAS = [
 "cod": "M820",
 "et": "drive",
 "sub": false,
-"desc": "¿Pesadez después de comer?\nCon enzimas digestivas: una ayuda para tu digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Pesadez después de comer?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Qué comida te cae más pesada?",
+"com": "¿Te pasa más al mediodía o a la noche?",
 "img": "semanas/M820.jpg"
 },
 {
@@ -570,9 +570,9 @@ window.SEMANAS = [
 "cod": "M823",
 "et": "drive",
 "sub": false,
-"desc": "¿Memoria que falla? Mirá esto\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Andino.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Memoria que falla? Mirá esto\nEl Dr. Gabriel Lapman habla de Menacor Omega 3 en Andino.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Ya tomás omega 3?",
+"com": "¿Cuántas veces por semana comés pescado?",
 "img": "semanas/M823.jpg"
 }
 ],
@@ -630,28 +630,28 @@ window.SEMANAS = [
 "nombre": "Miércoles 8 de diciembre",
 "fl-ig": [
 {
-"t": "¿Comés pescado 2 veces por semana? — Micaela Olivares · Iluminadas",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "M831",
-"et": "drive",
-"sub": false,
-"desc": "¿Comés pescado 2 veces por semana?\nMicaela Olivares habla de Menacor Omega 3 en Iluminadas.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Qué hábito hacés por tu corazón?",
-"img": "semanas/M831.jpg"
-},
-{
 "t": "¿Insulina alta? Esto te interesa — Micaela Olivares · Iluminadas",
 "p": "Metasitol RI",
 "tipo": "Video",
 "cod": "M832",
 "et": "drive",
 "sub": false,
-"desc": "¿Insulina alta? Esto te interesa\nMicaela Olivares habla de Metasitol RI en Iluminadas.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Insulina alta? Esto te interesa\nMicaela Olivares habla de Metasitol RI en Iluminadas.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
-"com": "¿Qué hábito sumaste este año?",
+"com": "¿Qué querés saber de Metasitol RI?",
 "img": "semanas/M832.jpg"
+},
+{
+"t": "Cómo cuidar tu corazón después de los 40 — Delfina Zimerman · Lape Club",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "M835",
+"et": "drive",
+"sub": false,
+"desc": "Cómo cuidar tu corazón después de los 40\nDelfina Zimerman habla de Menacor Omega 3 en Lape Club.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Cuántas veces por semana comés pescado?",
+"img": "semanas/M835.jpg"
 }
 ],
 "fl-tt": [
@@ -674,9 +674,9 @@ window.SEMANAS = [
 "cod": "M827",
 "et": "drive",
 "sub": false,
-"desc": "¿Te duelen las articulaciones?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Te duelen las articulaciones?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Cuántas veces por semana comés pescado?",
+"com": "¿Qué hábito hacés por tu corazón?",
 "img": "semanas/M827.jpg"
 }
 ],
@@ -734,28 +734,28 @@ window.SEMANAS = [
 "nombre": "Jueves 9 de diciembre",
 "fl-ig": [
 {
-"t": "Cómo cuidar tu corazón después de los 40 — Delfina Zimerman · Lape Club",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "M835",
-"et": "drive",
-"sub": false,
-"desc": "Cómo cuidar tu corazón después de los 40\nDelfina Zimerman habla de Menacor Omega 3 en Lape Club.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Cuántas veces por semana comés pescado?",
-"img": "semanas/M835.jpg"
-},
-{
 "t": "¿Te cuesta bajar de peso aunque comés bien? — Micaela Olivares · Iluminadas",
 "p": "Metasitol RI",
 "tipo": "Video",
 "cod": "M836",
 "et": "drive",
 "sub": false,
-"desc": "¿Te cuesta bajar de peso aunque comés bien?\nMicaela Olivares habla de Metasitol RI en Iluminadas.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Te cuesta bajar de peso aunque comés bien?\nMicaela Olivares habla de Metasitol RI en Iluminadas.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
-"com": "¿Qué querés saber de Metasitol RI?",
+"com": "¿Qué hábito sumaste este año?",
 "img": "semanas/M836.jpg"
+},
+{
+"t": "¿Para qué ayuda el omega 3? — Evangelina Cueto · Marengo",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "M839",
+"et": "drive",
+"sub": false,
+"desc": "¿Para qué ayuda el omega 3?\nEvangelina Cueto habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Ya tomás omega 3?",
+"img": "semanas/M839.jpg"
 }
 ],
 "fl-tt": [
@@ -838,18 +838,6 @@ window.SEMANAS = [
 "nombre": "Viernes 10 de diciembre",
 "fl-ig": [
 {
-"t": "¿Para qué ayuda el omega 3? — Evangelina Cueto · Marengo",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "M839",
-"et": "drive",
-"sub": false,
-"desc": "¿Para qué ayuda el omega 3?\nEvangelina Cueto habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Ya tomás omega 3?",
-"img": "semanas/M839.jpg"
-},
-{
 "t": "¿Inflamación en el cuerpo? — Serrapep - Karina- 05-05-2026",
 "p": "Serrapep",
 "tipo": "Video",
@@ -859,6 +847,17 @@ window.SEMANAS = [
 "desc": "¿Inflamación en el cuerpo?\nKarina Ramírez habla de Serrapep.\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #farmaland",
 "com": "¿Qué querés saber de Serrapep?"
+},
+{
+"t": "¿Inflamación en el cuerpo? — SERRAPEP con subs .8 - ok",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M973",
+"et": "drive",
+"sub": false,
+"desc": "¿Inflamación en el cuerpo?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #farmaland",
+"com": "Dejanos tu pregunta y te respondemos."
 }
 ],
 "fl-tt": [
@@ -869,9 +868,9 @@ window.SEMANAS = [
 "cod": "M832",
 "et": "drive",
 "sub": false,
-"desc": "¿Insulina alta? Esto te interesa\nMicaela Olivares habla de Metasitol RI en Iluminadas.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Insulina alta? Esto te interesa\nMicaela Olivares habla de Metasitol RI en Iluminadas.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
-"com": "¿Qué hábito sumaste este año?",
+"com": "¿Qué querés saber de Metasitol RI?",
 "img": "semanas/M832.jpg"
 },
 {
@@ -906,9 +905,9 @@ window.SEMANAS = [
 "cod": "M966",
 "et": "drive",
 "sub": false,
-"desc": "Inflamación: lo que tenés que saber después de los 40\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Inflamación: lo que tenés que saber después de los 40\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Qué querés saber de Serrapep?"
+"com": "Dejanos tu pregunta y te respondemos."
 }
 ],
 "ns-tt": [
@@ -1011,26 +1010,15 @@ window.SEMANAS = [
 "nombre": "Lunes 13 de diciembre",
 "fl-ig": [
 {
-"t": "¿Inflamación en el cuerpo? — SERRAPEP con subs .8 - ok",
-"p": "Serrapep",
-"tipo": "Video",
-"cod": "M973",
-"et": "drive",
-"sub": false,
-"desc": "¿Inflamación en el cuerpo?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #farmaland",
-"com": "Dejanos tu pregunta y te respondemos."
-},
-{
 "t": "¿Inflamación en el cuerpo? — PNT - 21.07 - SERRAPEP",
 "p": "Serrapep",
 "tipo": "Video",
 "cod": "M971",
 "et": "drive",
 "sub": false,
-"desc": "¿Inflamación en el cuerpo?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Inflamación en el cuerpo?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #farmaland",
-"com": "¿Dónde sentís más la inflamación?"
+"com": "¿Ya conocías la serrapeptasa?"
 }
 ],
 "fl-tt": [
@@ -1041,9 +1029,9 @@ window.SEMANAS = [
 "cod": "M836",
 "et": "drive",
 "sub": false,
-"desc": "¿Te cuesta bajar de peso aunque comés bien?\nMicaela Olivares habla de Metasitol RI en Iluminadas.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Te cuesta bajar de peso aunque comés bien?\nMicaela Olivares habla de Metasitol RI en Iluminadas.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
-"com": "¿Qué querés saber de Metasitol RI?",
+"com": "¿Qué hábito sumaste este año?",
 "img": "semanas/M836.jpg"
 },
 {
@@ -1067,9 +1055,9 @@ window.SEMANAS = [
 "cod": "M974",
 "et": "drive",
 "sub": false,
-"desc": "¿Inflamación en el cuerpo?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Inflamación en el cuerpo?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Ya conocías la serrapeptasa?"
+"com": "Dejanos tu pregunta y te respondemos."
 },
 {
 "t": "¿Te levantás cansada aunque duermas bien? — Delfina Zimerman",
@@ -1169,32 +1157,7 @@ window.SEMANAS = [
 {
 "fecha": "2026-12-14",
 "nombre": "Martes 14 de diciembre",
-"fl-ig": [
-{
-"t": "¿Tu corazón recibe el omega 3 que necesita? — Menacor · Dr. Gabriel Lapman",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "V11-R1",
-"et": "mega",
-"sub": false,
-"desc": "¿Tu corazón recibe el omega 3 que necesita?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Cuántas veces por semana comés pescado?",
-"img": "semanas/V11-R1.jpg"
-},
-{
-"t": "¿Se puede llegar a los 100? — Telomerina · Delfi Zimerman y Moria",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "V19-R1",
-"et": "mega",
-"sub": false,
-"desc": "¿Se puede llegar a los 100?\nDelfina Zimerman habla de Telomerina.\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué hábito te ayuda a tener más energía?",
-"img": "semanas/V19-R1.jpg"
-}
-],
+"fl-ig": [],
 "fl-tt": [
 {
 "t": "¿Inflamación en el cuerpo? — Serrapep - Karina- 05-05-2026",
@@ -1214,7 +1177,7 @@ window.SEMANAS = [
 "cod": "M973",
 "et": "drive",
 "sub": false,
-"desc": "¿Inflamación en el cuerpo?\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Inflamación en el cuerpo?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #farmaland",
 "com": "Dejanos tu pregunta y te respondemos."
 }
@@ -1227,9 +1190,9 @@ window.SEMANAS = [
 "cod": "M976",
 "et": "drive",
 "sub": false,
-"desc": "¿Qué es Serrapep y cómo actúa?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Qué es Serrapep y cómo actúa?\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Ya conocías la serrapeptasa?"
+"com": "Dejanos tu pregunta y te respondemos."
 },
 {
 "t": "Cómo cuidar tu piel después de los 40 — Goodskin · Delfi Zimerman",
@@ -1240,52 +1203,16 @@ window.SEMANAS = [
 "sub": false,
 "desc": "Cómo cuidar tu piel después de los 40\nDelfina Zimerman habla de Goodskin.\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nConseguí Goodskin en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #nutrisuple",
-"com": "¿Lo tomarías a la mañana o a la noche?",
+"com": "¿Vos ya tomás colágeno?",
 "img": "semanas/V35-R1.jpg"
 }
 ],
-"ns-tt": [
-{
-"t": "¿Cansancio todo el día? — PNT Famosos - Vitamet 01 09 26 Arriba America (9-16)",
-"p": "Vitamet",
-"tipo": "Video",
-"cod": "M959",
-"et": "drive",
-"sub": false,
-"desc": "¿Cansancio todo el día?\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Ya tomás complejo B?"
-},
-{
-"t": "¿Inflamación todos los días? — pnt 01 de julio- serrapep",
-"p": "Serrapep",
-"tipo": "Video",
-"cod": "M960",
-"et": "drive",
-"sub": false,
-"desc": "¿Inflamación todos los días?\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Dónde sentís más la inflamación?"
-}
-]
+"ns-tt": []
 },
 {
 "fecha": "2026-12-15",
 "nombre": "Martes 15 de diciembre",
 "fl-ig": [
-{
-"t": "¿Cómo bajar de peso? — Metasitol RI · Lapman con Moria (sacle.ar, título grande que pidió Alan)",
-"p": "Metasitol RI",
-"tipo": "Video",
-"cod": "S30",
-"et": "mega",
-"sub": false,
-"desc": "¿Cómo bajar de peso después de los 40?\nEl Dr. Gabriel Lapman explica por qué con los años cuesta más y habla de Metasitol RI.\nMetasitol RI combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa. Ayuda a tu cuerpo a responder mejor a la insulina, junto con alimentación, movimiento y descanso.\nSe toma 1 cápsula antes del almuerzo y otra antes de la cena.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
-"com": "¿Desde cuándo te cuesta más bajar de peso?",
-"vid": "semanas/S30.mp4",
-"img": "semanas/S30.jpg"
-},
 {
 "t": "¿Cómo cuida su piel la mamá de Wanda? — Goodskin · Colágeno Marino",
 "p": "Goodskin",
@@ -1297,9 +1224,34 @@ window.SEMANAS = [
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
 "com": "¿Vos ya probaste Goodskin?",
 "img": "semanas/A1.jpg"
+},
+{
+"t": "¿Sos friolenta y se te cae el pelo? — Sele200 · Dr. Carlos Graschinsky (ADN Buena Salud, 22 mil likes)",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "S31",
+"et": "mega",
+"sub": false,
+"desc": "¿Sos friolenta, se te seca la piel o se te cae el pelo?\nEl Dr. Carlos Graschinsky, endocrinólogo, habla del selenio y la tiroides.\nSele200 aporta selenio orgánico. Ayuda a la función de la tiroides y a las defensas.\nSe toma 1 comprimido por día.\nConseguí Sele200 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
+"com": "¿Cuál de estas te pasa?",
+"vid": "semanas/S31.mp4",
+"img": "semanas/S31.jpg"
 }
 ],
 "fl-tt": [
+{
+"t": "¿Te cuesta bajar de peso aunque comés bien? — Metasitol RI · Dr. Gabriel Lapman",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "V7",
+"et": "mega",
+"sub": false,
+"desc": "¿Te cuesta bajar de peso aunque comés bien?\nEl Dr. Gabriel Lapman habla de Metasitol RI.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
+"com": "¿Qué te cuesta más: comer bien o moverte?",
+"img": "semanas/V7.jpg"
+},
 {
 "t": "La molécula de la juventud en farmacias de Argentina — Telomerina NMN · Graciela Alfano y Moria",
 "p": "Telomerina",
@@ -1311,18 +1263,6 @@ window.SEMANAS = [
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
 "com": "¿Ya conocías el NMN?",
 "img": "semanas/A5.jpg"
-},
-{
-"t": "¿Por qué tenés menos energía a los 40? — Telomerina · En Lam",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "A2",
-"et": "alan",
-"sub": false,
-"desc": "Telomerina: más energía y vitalidad, todos los días.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Ya conocías Telomerina?",
-"img": "semanas/A2.jpg"
 }
 ],
 "ns-ig": [
@@ -1395,19 +1335,6 @@ window.SEMANAS = [
 "nombre": "Miércoles 16 de diciembre",
 "fl-ig": [
 {
-"t": "¿Sos friolenta y se te cae el pelo? — Sele200 · Dr. Carlos Graschinsky (ADN Buena Salud, 22 mil likes)",
-"p": "Sele200",
-"tipo": "Video",
-"cod": "S31",
-"et": "mega",
-"sub": false,
-"desc": "¿Sos friolenta, se te seca la piel o se te cae el pelo?\nEl Dr. Carlos Graschinsky, endocrinólogo, habla del selenio y la tiroides.\nSele200 aporta selenio orgánico. Ayuda a la función de la tiroides y a las defensas.\nSe toma 1 comprimido por día.\nConseguí Sele200 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
-"com": "¿Cuál de estas te pasa?",
-"vid": "semanas/S31.mp4",
-"img": "semanas/S31.jpg"
-},
-{
 "t": "¿Se puede comer lo que te gusta y cuidarte? — Satial · Lic. Andrea Purita",
 "p": "Satial",
 "tipo": "Video",
@@ -1418,9 +1345,33 @@ window.SEMANAS = [
 "tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
 "com": "¿Pizza o pasta?",
 "img": "semanas/S3.jpg"
+},
+{
+"t": "¿Te hinchás después de comer? — Digecaps · Enzimas Digestivas",
+"p": "Digecaps",
+"tipo": "Video",
+"cod": "A4",
+"et": "alan",
+"sub": false,
+"desc": "Digecaps: ¿te inflamás cuando comés algo rico?\nDigecaps tiene enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
+"com": "¿A vos también te pasa?",
+"img": "semanas/A4.jpg"
 }
 ],
 "fl-tt": [
+{
+"t": "¿Por qué tenés menos energía a los 40? — Telomerina · En Lam",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "A2",
+"et": "alan",
+"sub": false,
+"desc": "Telomerina: más energía y vitalidad, todos los días.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Ya conocías Telomerina?",
+"img": "semanas/A2.jpg"
+},
 {
 "t": "¿Tu omega 3 te sirve de verdad? — Capskrill · Dr. Gabriel Lapman",
 "p": "Capskrill",
@@ -1432,19 +1383,6 @@ window.SEMANAS = [
 "tags": "#capskrill #omega3 #krill #corazon #farmaland",
 "com": "¿Ya conocías el krill?",
 "img": "semanas/S2.jpg"
-},
-{
-"t": "¿Cómo bajar de peso? — Metasitol RI · Lapman con Moria (sacle.ar, título grande que pidió Alan)",
-"p": "Metasitol RI",
-"tipo": "Video",
-"cod": "S30",
-"et": "mega",
-"sub": false,
-"desc": "¿Cómo bajar de peso después de los 40?\nEl Dr. Gabriel Lapman explica por qué con los años cuesta más y habla de Metasitol RI.\nMetasitol RI combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa. Ayuda a tu cuerpo a responder mejor a la insulina, junto con alimentación, movimiento y descanso.\nSe toma 1 cápsula antes del almuerzo y otra antes de la cena.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
-"com": "¿Desde cuándo te cuesta más bajar de peso?",
-"vid": "semanas/S30.mp4",
-"img": "semanas/S30.jpg"
 }
 ],
 "ns-ig": [
@@ -1507,18 +1445,6 @@ window.SEMANAS = [
 "nombre": "Jueves 17 de diciembre",
 "fl-ig": [
 {
-"t": "¿Te hinchás después de comer? — Digecaps · Enzimas Digestivas",
-"p": "Digecaps",
-"tipo": "Video",
-"cod": "A4",
-"et": "alan",
-"sub": false,
-"desc": "Digecaps: ¿te inflamás cuando comés algo rico?\nDigecaps tiene enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿A vos también te pasa?",
-"img": "semanas/A4.jpg"
-},
-{
 "t": "El secreto de Moria para envejecer bien — Telomerina",
 "p": "Telomerina",
 "tipo": "Video",
@@ -1529,6 +1455,18 @@ window.SEMANAS = [
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
 "com": "¿Cómo querés sentirte con los años?",
 "img": "semanas/S4.jpg"
+},
+{
+"t": "¿Se puede llegar a los 100? — Telomerina · Delfi Zimerman y Moria",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "V19",
+"et": "mega",
+"sub": false,
+"desc": "¿Se puede llegar a los 100?\nDelfina Zimerman habla de Telomerina.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Ya conocías el NAD+?",
+"img": "semanas/V19.jpg"
 }
 ],
 "fl-tt": [
@@ -1616,18 +1554,6 @@ window.SEMANAS = [
 "nombre": "Viernes 18 de diciembre",
 "fl-ig": [
 {
-"t": "¿Se puede llegar a los 100? — Telomerina · Delfi Zimerman y Moria",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "V19",
-"et": "mega",
-"sub": false,
-"desc": "¿Se puede llegar a los 100?\nDelfina Zimerman habla de Telomerina.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Ya conocías el NAD+?",
-"img": "semanas/V19.jpg"
-},
-{
 "t": "¿Comés pescado 2 veces por semana? — Capskrill · Dr. Gabriel Lapman",
 "p": "Capskrill",
 "tipo": "Video",
@@ -1637,6 +1563,18 @@ window.SEMANAS = [
 "desc": "¿Comés pescado seguido?\nSi no, el Dr. Gabriel Lapman cuenta una opción.\nCapskrill: omega 3 de krill antártico (EPA y DHA unido a fosfolípidos) con astaxantina. Ayuda a la salud cardiovascular y cerebral.\nConseguí Capskrill en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#capskrill #omega3 #krill #corazon #farmaland",
 "com": "¿Cuántas veces por semana comés pescado?"
+},
+{
+"t": "Cómo cuidar tu piel después de los 40 — Goodskin · Delfi Zimerman",
+"p": "Goodskin",
+"tipo": "Video",
+"cod": "V35",
+"et": "mega",
+"sub": false,
+"desc": "Cómo cuidar tu piel después de los 40\nDelfina Zimerman habla de Goodskin.\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
+"com": "¿Cuál es tu paso favorito de la rutina de piel?",
+"img": "semanas/V35.jpg"
 }
 ],
 "fl-tt": [
