@@ -1346,28 +1346,26 @@ window.SEMANAS = [
 ],
 "ns-ig": [
 {
-"t": "¿Por qué tomar un probiótico todos los días? — Floragut B420 · Dr. Gabriel Lapman",
-"p": "Floragut B420",
+"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
+"p": "Vitamet",
 "tipo": "Video",
-"cod": "V9",
+"cod": "S34",
 "et": "mega",
 "sub": false,
-"desc": "Cada día, Floragut. El Dr. Gabriel Lapman habla de este probiótico.\nAyuda a tu bienestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿A qué hora lo tomarías?",
-"img": "semanas/V9.jpg"
+"desc": "¿Tomás vitaminas B y seguís cansado?\nEl Dr. Gabriel Lapman explica por qué Vitamet no es un complejo B común: trae las vitaminas activas, que el cuerpo aprovecha mejor.\nAyuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Te pasó alguna vez?"
 },
 {
-"t": "¿Qué toma César antes de entrenar? — AMPK Protein",
-"p": "AMPK Protein",
+"t": "¿Cansado y sin energía? esto te puede estar faltando — Vitamet · Dr. Gabriel Lapman",
+"p": "Vitamet",
 "tipo": "Video",
-"cod": "A3",
-"et": "alan",
+"cod": "S32",
+"et": "mega",
 "sub": false,
-"desc": "AMPK Protein: así la toma César, 15 minutos antes de entrenar.\nEs proteína vegana de arveja: 17 g de proteína por porción y 0 g de azúcar.\nConseguí AMPK Protein en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
-"com": "¿Cuál es tu sabor favorito?",
-"img": "semanas/A3.jpg"
+"desc": "¿Cansado y sin energía?\nEl Dr. Gabriel Lapman explica qué te puede estar faltando.\nVitamet es un complejo B con vitaminas activas (B2, B6, B9 y B12). Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Te pasa seguido?"
 },
 {
 "t": "Telomerina NAD+",
@@ -1465,26 +1463,28 @@ window.SEMANAS = [
 ],
 "ns-ig": [
 {
-"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
-"p": "Vitamet",
+"t": "¿Por qué tomar un probiótico todos los días? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "S34",
+"cod": "V9",
 "et": "mega",
 "sub": false,
-"desc": "¿Tomás vitaminas B y seguís cansado?\nEl Dr. Gabriel Lapman explica por qué Vitamet no es un complejo B común: trae las vitaminas activas, que el cuerpo aprovecha mejor.\nAyuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Te pasó alguna vez?"
+"desc": "Cada día, Floragut. El Dr. Gabriel Lapman habla de este probiótico.\nAyuda a tu bienestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿A qué hora lo tomarías?",
+"img": "semanas/V9.jpg"
 },
 {
-"t": "¿Cansado y sin energía? esto te puede estar faltando — Vitamet · Dr. Gabriel Lapman",
-"p": "Vitamet",
+"t": "¿Qué toma César antes de entrenar? — AMPK Protein",
+"p": "AMPK Protein",
 "tipo": "Video",
-"cod": "S32",
-"et": "mega",
+"cod": "A3",
+"et": "alan",
 "sub": false,
-"desc": "¿Cansado y sin energía?\nEl Dr. Gabriel Lapman explica qué te puede estar faltando.\nVitamet es un complejo B con vitaminas activas (B2, B6, B9 y B12). Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Te pasa seguido?"
+"desc": "AMPK Protein: así la toma César, 15 minutos antes de entrenar.\nEs proteína vegana de arveja: 17 g de proteína por porción y 0 g de azúcar.\nConseguí AMPK Protein en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
+"com": "¿Cuál es tu sabor favorito?",
+"img": "semanas/A3.jpg"
 }
 ],
 "ns-tt": [
