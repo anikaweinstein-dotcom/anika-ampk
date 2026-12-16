@@ -41,9 +41,10 @@
     ]],
     ['Por cuenta', [
       'Se publica de lunes a viernes. Los fines de semana no se sube nada.',
-      'Farmaland: cuando un video anda, dejarlo correr.',
-      'Nutrisuple Instagram: 2 videos y 1 foto de producto por día; que el feed muestre que ahí se consiguen los productos.',
-      'Nutrisuple TikTok: los videos de Nutrisuple Instagram, una semana después.',
+      '3 videos por día en cada red.',
+      'Farmaland: los mismos 3 videos en Instagram y en TikTok. Cuando un video anda, dejarlo correr.',
+      'Nutrisuple: otros 3 videos, los mismos en Instagram y en TikTok. En Instagram, además, fotos de producto.',
+      'Un video que va en Farmaland no va en Nutrisuple hasta una semana después.',
       'No repetir siempre lo mismo en las dos marcas.',
     ]],
   ];
