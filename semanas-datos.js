@@ -9,163 +9,13 @@ window.SEMANAS = [
 "nombre": "Miércoles 1 de diciembre",
 "fl-ig": [
 {
-"t": "Lo que tu panza dice de tu salud — Delfi Floragut Pamela Desayuno",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "V26-R4",
-"et": "mega",
-"sub": false,
-"desc": "Lo que tu panza dice de tu salud\nDelfina Zimerman habla de Floragut B420.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nConseguí Floragut B420 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Ya tomaste probióticos alguna vez?",
-"img": "semanas/V26-R4.jpg"
-},
-{
-"t": "¿Hay que hacer fase de carga? — Karina-CreatinaHCl-Lape",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "V27-R4",
-"et": "mega",
-"sub": false,
-"desc": "¿Hay que hacer fase de carga?\nKarina Ramírez habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Vos ya tomás creatina?",
-"img": "semanas/V27-R4.jpg"
-},
-{
-"t": "¿Se puede llegar a los 100? — Telomerina · Delfi Zimerman y Moria",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "V19-R4",
-"et": "mega",
-"sub": false,
-"desc": "¿Se puede llegar a los 100?\nDelfina Zimerman habla de Telomerina.\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué querés saber de Telomerina?",
-"img": "semanas/V19-R4.jpg"
-}
-],
-"fl-tt": [
-{
-"t": "Lo que tu panza dice de tu salud — Delfi Floragut Pamela Desayuno",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "V26-R4",
-"et": "mega",
-"sub": false,
-"desc": "Lo que tu panza dice de tu salud\nDelfina Zimerman habla de Floragut B420.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Ya tomaste probióticos alguna vez?",
-"img": "semanas/V26-R4.jpg"
-},
-{
-"t": "¿Hay que hacer fase de carga? — Karina-CreatinaHCl-Lape",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "V27-R4",
-"et": "mega",
-"sub": false,
-"desc": "¿Hay que hacer fase de carga?\nKarina Ramírez habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Vos ya tomás creatina?",
-"img": "semanas/V27-R4.jpg"
-},
-{
-"t": "¿Se puede llegar a los 100? — Telomerina · Delfi Zimerman y Moria",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "V19-R4",
-"et": "mega",
-"sub": false,
-"desc": "¿Se puede llegar a los 100?\nDelfina Zimerman habla de Telomerina.\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué querés saber de Telomerina?",
-"img": "semanas/V19-R4.jpg"
-}
-],
-"ns-ig": [
-{
-"t": "Cómo cuidar tu panza en 1 minuto por día — Karina Ramírez · Iluminadas",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "M852",
-"et": "drive",
-"sub": false,
-"desc": "Cómo cuidar tu panza en 1 minuto por día\nKarina Ramírez habla de Floragut B420 en Iluminadas.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué comida te cae más pesada?"
-},
-{
-"t": "¿Pizza y pasta en las fiestas? — Satial · Capristo en SQP (PNT nov.)",
-"p": "Satial",
-"tipo": "Video",
-"cod": "T6-R8",
-"et": "mega",
-"sub": false,
-"desc": "¿Pizza y pasta en las fiestas?\nSatial Food: faseolamina del poroto blanco + proteína vegetal, en polvo, sobre tus harinas.\nSatial Total suma Neutralasa (L-arabinosa), pensada para lo dulce.\nConseguí Satial en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
-"com": "¿Pizza o pasta? Elegí una."
-},
-{
-"t": "¿Te duele la cabeza después de comer? — Gabriel Lapman · Lape Club",
-"p": "Daozima",
-"tipo": "Video",
-"cod": "M853",
-"et": "drive",
-"sub": false,
-"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima en Lape Club.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
-"com": "¿Ya conocías la histamina?"
-}
-],
-"ns-tt": [
-{
-"t": "Cómo cuidar tu panza en 1 minuto por día — Karina Ramírez · Iluminadas",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "M852",
-"et": "drive",
-"sub": false,
-"desc": "Cómo cuidar tu panza en 1 minuto por día\nKarina Ramírez habla de Floragut B420 en Iluminadas.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué comida te cae más pesada?"
-},
-{
-"t": "¿Pizza y pasta en las fiestas? — Satial · Capristo en SQP (PNT nov.)",
-"p": "Satial",
-"tipo": "Video",
-"cod": "T6-R8",
-"et": "mega",
-"sub": false,
-"desc": "¿Pizza y pasta en las fiestas?\nSatial Food: faseolamina del poroto blanco + proteína vegetal, en polvo, sobre tus harinas.\nSatial Total suma Neutralasa (L-arabinosa), pensada para lo dulce.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
-"com": "¿Pizza o pasta? Elegí una."
-},
-{
-"t": "¿Te duele la cabeza después de comer? — Gabriel Lapman · Lape Club",
-"p": "Daozima",
-"tipo": "Video",
-"cod": "M853",
-"et": "drive",
-"sub": false,
-"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima en Lape Club.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
-"com": "¿Ya conocías la histamina?"
-}
-]
-},
-{
-"fecha": "2026-12-02",
-"nombre": "Jueves 2 de diciembre",
-"fl-ig": [
-{
 "t": "¿Cómo cuida su piel la mamá de Wanda? — Goodskin · Colágeno Marino",
 "p": "Goodskin",
 "tipo": "Video",
 "cod": "A1-R4",
 "et": "alan",
 "sub": false,
-"desc": "¿Cómo cuida su piel la mamá de Wanda?\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cómo cuida su piel la mamá de Wanda?\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
 "com": "¿Lo tomarías a la mañana o a la noche?"
 },
@@ -178,7 +28,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Por qué a algunos les cuesta más bajar de peso?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Qué comida te cae más pesada?"
+"com": "¿A qué hora sentís más hinchada la panza?"
 },
 {
 "t": "¿La creatina es solo para el gym? — AMPK Creatina HCL · Dr. Gabriel Lapman",
@@ -187,9 +37,9 @@ window.SEMANAS = [
 "cod": "S9-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿La creatina es solo para el gym?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿La creatina es solo para el gym?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Vos ya tomás creatina?"
+"com": "¿Polvo o cápsulas?"
 }
 ],
 "fl-tt": [
@@ -200,7 +50,7 @@ window.SEMANAS = [
 "cod": "A1-R4",
 "et": "alan",
 "sub": false,
-"desc": "¿Cómo cuida su piel la mamá de Wanda?\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cómo cuida su piel la mamá de Wanda?\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
 "com": "¿Lo tomarías a la mañana o a la noche?"
 },
@@ -213,7 +63,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Por qué a algunos les cuesta más bajar de peso?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Qué comida te cae más pesada?"
+"com": "¿A qué hora sentís más hinchada la panza?"
 },
 {
 "t": "¿La creatina es solo para el gym? — AMPK Creatina HCL · Dr. Gabriel Lapman",
@@ -222,87 +72,85 @@ window.SEMANAS = [
 "cod": "S9-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿La creatina es solo para el gym?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿La creatina es solo para el gym?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Vos ya tomás creatina?"
+"com": "¿Polvo o cápsulas?"
 }
 ],
 "ns-ig": [
 {
-"t": "¿Te hinchás después de comer? — Digecaps · Enzimas Digestivas",
-"p": "Digecaps",
+"t": "3 mitos de la creatina — Micaela Olivares · Lape Club",
+"p": "Creatina HCL",
 "tipo": "Video",
-"cod": "A4-R8",
-"et": "alan",
-"sub": false,
-"desc": "¿Te hinchás después de comer?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #nutrisuple",
-"com": "¿Qué comida te cae más pesada?"
-},
-{
-"t": "¿Te cuesta concentrarte después de los 40? — Mercedes Fiuza · Iluminadas",
-"p": "Vitamet",
-"tipo": "Video",
-"cod": "M854",
+"cod": "M851",
 "et": "drive",
 "sub": false,
-"desc": "¿Te cuesta concentrarte después de los 40?\nMercedes Fiuza habla de Vitamet en Iluminadas.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Café o vitaminas?"
+"desc": "3 mitos de la creatina\nMicaela Olivares habla de AMPK Creatina HCL en Lape Club.\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Cuántas veces por semana entrenás?"
 },
 {
-"t": "Cómo cuidar tu corazón después de los 40 — Menacor · Lapman y Moria",
-"p": "Menacor",
+"t": "¿Cómo dejar las inyecciones sin efecto rebote? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "V45-R8",
-"et": "mega",
+"cod": "N11-R9",
+"et": "propio",
 "sub": false,
-"desc": "Cómo cuidar tu corazón después de los 40\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #nutrisuple",
-"com": "¿Cuántas veces por semana comés pescado?",
-"img": "semanas/V45-R8.jpg"
+"desc": "¿Cómo dejar las inyecciones sin efecto rebote?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿A qué hora sentís más hinchada la panza?"
+},
+{
+"t": "Cómo cuidar tu panza en 1 minuto por día — Karina Ramírez · Iluminadas",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "M852",
+"et": "drive",
+"sub": false,
+"desc": "Cómo cuidar tu panza en 1 minuto por día\nKarina Ramírez habla de Floragut B420 en Iluminadas.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué comida te cae más pesada?"
 }
 ],
 "ns-tt": [
 {
-"t": "¿Te hinchás después de comer? — Digecaps · Enzimas Digestivas",
-"p": "Digecaps",
+"t": "3 mitos de la creatina — Micaela Olivares · Lape Club",
+"p": "Creatina HCL",
 "tipo": "Video",
-"cod": "A4-R8",
-"et": "alan",
-"sub": false,
-"desc": "¿Te hinchás después de comer?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #nutrisuple",
-"com": "¿Qué comida te cae más pesada?"
-},
-{
-"t": "¿Te cuesta concentrarte después de los 40? — Mercedes Fiuza · Iluminadas",
-"p": "Vitamet",
-"tipo": "Video",
-"cod": "M854",
+"cod": "M851",
 "et": "drive",
 "sub": false,
-"desc": "¿Te cuesta concentrarte después de los 40?\nMercedes Fiuza habla de Vitamet en Iluminadas.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Café o vitaminas?"
+"desc": "3 mitos de la creatina\nMicaela Olivares habla de AMPK Creatina HCL en Lape Club.\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Cuántas veces por semana entrenás?"
 },
 {
-"t": "Cómo cuidar tu corazón después de los 40 — Menacor · Lapman y Moria",
-"p": "Menacor",
+"t": "¿Cómo dejar las inyecciones sin efecto rebote? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "V45-R8",
-"et": "mega",
+"cod": "N11-R9",
+"et": "propio",
 "sub": false,
-"desc": "Cómo cuidar tu corazón después de los 40\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #nutrisuple",
-"com": "¿Cuántas veces por semana comés pescado?",
-"img": "semanas/V45-R8.jpg"
+"desc": "¿Cómo dejar las inyecciones sin efecto rebote?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿A qué hora sentís más hinchada la panza?"
+},
+{
+"t": "Cómo cuidar tu panza en 1 minuto por día — Karina Ramírez · Iluminadas",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "M852",
+"et": "drive",
+"sub": false,
+"desc": "Cómo cuidar tu panza en 1 minuto por día\nKarina Ramírez habla de Floragut B420 en Iluminadas.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué comida te cae más pesada?"
 }
 ]
 },
 {
-"fecha": "2026-12-03",
-"nombre": "Viernes 3 de diciembre",
+"fecha": "2026-12-02",
+"nombre": "Jueves 2 de diciembre",
 "fl-ig": [
 {
 "t": "¿En la menopausia te cuesta bajar la panza? — Metasitol RI · sacle.ar (341 mil vistas)",
@@ -311,7 +159,7 @@ window.SEMANAS = [
 "cod": "S1-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿En la menopausia te cuesta bajar la panza?\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿En la menopausia te cuesta bajar la panza?\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué hábito sumaste este año?"
 },
@@ -322,9 +170,9 @@ window.SEMANAS = [
 "cod": "S10-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿Migraña después del vino o el chocolate?\nEl Dr. Gabriel Lapman habla de Daozima.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nConseguí Daozima en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Migraña después del vino o el chocolate?\nEl Dr. Gabriel Lapman habla de Daozima.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nConseguí Daozima en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#daozima #histamina #dao #bienestar #farmaland",
-"com": "¿Qué alimento te cae peor?"
+"com": "¿Qué querés saber de la enzima DAO?"
 },
 {
 "t": "¿Cansancio que no se va? — Vitamet · Dr. Gabriel Lapman",
@@ -333,9 +181,9 @@ window.SEMANAS = [
 "cod": "S14-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿Cansancio que no se va?\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cansancio que no se va?\nEl Dr. Gabriel Lapman habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #farmaland",
-"com": "¿A qué hora te baja la energía?"
+"com": "¿Ya tomás complejo B?"
 }
 ],
 "fl-tt": [
@@ -346,7 +194,7 @@ window.SEMANAS = [
 "cod": "S1-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿En la menopausia te cuesta bajar la panza?\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿En la menopausia te cuesta bajar la panza?\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué hábito sumaste este año?"
 },
@@ -357,9 +205,9 @@ window.SEMANAS = [
 "cod": "S10-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿Migraña después del vino o el chocolate?\nEl Dr. Gabriel Lapman habla de Daozima.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Migraña después del vino o el chocolate?\nEl Dr. Gabriel Lapman habla de Daozima.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#daozima #histamina #dao #bienestar #farmaland",
-"com": "¿Qué alimento te cae peor?"
+"com": "¿Qué querés saber de la enzima DAO?"
 },
 {
 "t": "¿Cansancio que no se va? — Vitamet · Dr. Gabriel Lapman",
@@ -368,81 +216,227 @@ window.SEMANAS = [
 "cod": "S14-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿Cansancio que no se va?\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cansancio que no se va?\nEl Dr. Gabriel Lapman habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #farmaland",
-"com": "¿A qué hora te baja la energía?"
+"com": "¿Ya tomás complejo B?"
 }
 ],
 "ns-ig": [
 {
-"t": "¿Qué es Serrapep y cómo actúa? — Gabriel Lapman · Andino",
-"p": "Serrapep",
+"t": "¿Te duele la cabeza después de comer? — Daozima · Dr. Gabriel Lapman",
+"p": "Daozima",
 "tipo": "Video",
-"cod": "M855",
-"et": "drive",
+"cod": "V3-R9",
+"et": "mega",
 "sub": false,
-"desc": "¿Qué es Serrapep y cómo actúa?\nEl Dr. Gabriel Lapman habla de Serrapep en Andino.\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Qué querés saber de Serrapep?",
-"img": "semanas/M855.jpg"
+"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
+"com": "¿Ya conocías la histamina?",
+"img": "semanas/V3-R9.jpg"
 },
 {
-"t": "¿Ya probaste el colágeno bebible?",
-"p": "Goodskin",
+"t": "¿Te duele la cabeza después de comer? — Gabriel Lapman · Lape Club",
+"p": "Daozima",
 "tipo": "Video",
-"cod": "F3-R9",
-"et": "propio",
-"sub": false,
-"desc": "Skincare que se toma.\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nConseguí Goodskin en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #nutrisuple",
-"com": "¿Vos ya tomás colágeno?"
-},
-{
-"t": "¿Por qué la creatina te hincha? (y cómo evitarlo) — CREATINA HCL MILTON NUIEVO",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "M856",
+"cod": "M853",
 "et": "drive",
 "sub": false,
-"desc": "¿Por qué la creatina te hincha? (y cómo evitarlo)\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Polvo o cápsulas?"
+"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima en Lape Club.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
+"com": "¿Qué querés saber de la enzima DAO?"
+},
+{
+"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "S34-R9",
+"et": "mega",
+"sub": false,
+"desc": "¿Tomás vitaminas b y seguís cansado?\nEl Dr. Gabriel Lapman habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Café o vitaminas?"
 }
 ],
 "ns-tt": [
 {
+"t": "¿Te duele la cabeza después de comer? — Daozima · Dr. Gabriel Lapman",
+"p": "Daozima",
+"tipo": "Video",
+"cod": "V3-R9",
+"et": "mega",
+"sub": false,
+"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
+"com": "¿Ya conocías la histamina?",
+"img": "semanas/V3-R9.jpg"
+},
+{
+"t": "¿Te duele la cabeza después de comer? — Gabriel Lapman · Lape Club",
+"p": "Daozima",
+"tipo": "Video",
+"cod": "M853",
+"et": "drive",
+"sub": false,
+"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima en Lape Club.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
+"com": "¿Qué querés saber de la enzima DAO?"
+},
+{
+"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "S34-R9",
+"et": "mega",
+"sub": false,
+"desc": "¿Tomás vitaminas b y seguís cansado?\nEl Dr. Gabriel Lapman habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Café o vitaminas?"
+}
+]
+},
+{
+"fecha": "2026-12-03",
+"nombre": "Viernes 3 de diciembre",
+"fl-ig": [
+{
+"t": "¿Sabías que estamos comiendo plástico?",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "F7-R4",
+"et": "propio",
+"sub": false,
+"desc": "¿Conocés el selenio?\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nConseguí Sele200 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
+"com": "¿Ya conocías el selenio?"
+},
+{
+"t": "El secreto de Moria para envejecer bien — Telomerina",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "S4-R4",
+"et": "mega",
+"sub": false,
+"desc": "El secreto de Moria para envejecer bien\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Qué querés saber de Telomerina?"
+},
+{
+"t": "¿Tu omega 3 te sirve de verdad? — Capskrill · Dr. Gabriel Lapman",
+"p": "Capskrill",
+"tipo": "Video",
+"cod": "S2-R4",
+"et": "mega",
+"sub": false,
+"desc": "¿Tu omega 3 te sirve de verdad?\nEl Dr. Gabriel Lapman habla de Capskrill.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nConseguí Capskrill en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#capskrill #omega3 #krill #corazon #farmaland",
+"com": "¿Ya conocías el krill?"
+}
+],
+"fl-tt": [
+{
+"t": "¿Sabías que estamos comiendo plástico?",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "F7-R4",
+"et": "propio",
+"sub": false,
+"desc": "¿Conocés el selenio?\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
+"com": "¿Ya conocías el selenio?"
+},
+{
+"t": "El secreto de Moria para envejecer bien — Telomerina",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "S4-R4",
+"et": "mega",
+"sub": false,
+"desc": "El secreto de Moria para envejecer bien\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Qué querés saber de Telomerina?"
+},
+{
+"t": "¿Tu omega 3 te sirve de verdad? — Capskrill · Dr. Gabriel Lapman",
+"p": "Capskrill",
+"tipo": "Video",
+"cod": "S2-R4",
+"et": "mega",
+"sub": false,
+"desc": "¿Tu omega 3 te sirve de verdad?\nEl Dr. Gabriel Lapman habla de Capskrill.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#capskrill #omega3 #krill #corazon #farmaland",
+"com": "¿Ya conocías el krill?"
+}
+],
+"ns-ig": [
+{
+"t": "¿Te cuesta concentrarte después de los 40? — Mercedes Fiuza · Iluminadas",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "M854",
+"et": "drive",
+"sub": false,
+"desc": "¿Te cuesta concentrarte después de los 40?\nMercedes Fiuza habla de Vitamet en Iluminadas.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Ya tomás complejo B?"
+},
+{
+"t": "¿Por qué no todos envejecemos igual? — Telomerina NMN · Dr. Gabriel Lapman",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "S7-R8",
+"et": "mega",
+"sub": false,
+"desc": "¿Por qué no todos envejecemos igual?\nEl Dr. Gabriel Lapman habla de Telomerina.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #nutrisuple",
+"com": "¿Qué querés saber de Telomerina?"
+},
+{
 "t": "¿Qué es Serrapep y cómo actúa? — Gabriel Lapman · Andino",
 "p": "Serrapep",
 "tipo": "Video",
 "cod": "M855",
 "et": "drive",
 "sub": false,
-"desc": "¿Qué es Serrapep y cómo actúa?\nEl Dr. Gabriel Lapman habla de Serrapep en Andino.\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Qué es Serrapep y cómo actúa?\nEl Dr. Gabriel Lapman habla de Serrapep en Andino.\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
 "com": "¿Qué querés saber de Serrapep?",
 "img": "semanas/M855.jpg"
-},
+}
+],
+"ns-tt": [
 {
-"t": "¿Ya probaste el colágeno bebible?",
-"p": "Goodskin",
+"t": "¿Te cuesta concentrarte después de los 40? — Mercedes Fiuza · Iluminadas",
+"p": "Vitamet",
 "tipo": "Video",
-"cod": "F3-R9",
-"et": "propio",
-"sub": false,
-"desc": "Skincare que se toma.\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#goodskin #colageno #colagenomarino #piel #nutrisuple",
-"com": "¿Vos ya tomás colágeno?"
-},
-{
-"t": "¿Por qué la creatina te hincha? (y cómo evitarlo) — CREATINA HCL MILTON NUIEVO",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "M856",
+"cod": "M854",
 "et": "drive",
 "sub": false,
-"desc": "¿Por qué la creatina te hincha? (y cómo evitarlo)\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Polvo o cápsulas?"
+"desc": "¿Te cuesta concentrarte después de los 40?\nMercedes Fiuza habla de Vitamet en Iluminadas.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Ya tomás complejo B?"
+},
+{
+"t": "¿Por qué no todos envejecemos igual? — Telomerina NMN · Dr. Gabriel Lapman",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "S7-R8",
+"et": "mega",
+"sub": false,
+"desc": "¿Por qué no todos envejecemos igual?\nEl Dr. Gabriel Lapman habla de Telomerina.\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #nutrisuple",
+"com": "¿Qué querés saber de Telomerina?"
+},
+{
+"t": "¿Qué es Serrapep y cómo actúa? — Gabriel Lapman · Andino",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M855",
+"et": "drive",
+"sub": false,
+"desc": "¿Qué es Serrapep y cómo actúa?\nEl Dr. Gabriel Lapman habla de Serrapep en Andino.\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
+"com": "¿Qué querés saber de Serrapep?",
+"img": "semanas/M855.jpg"
 }
 ]
 },
@@ -546,156 +540,6 @@ window.SEMANAS = [
 "nombre": "Lunes 6 de diciembre",
 "fl-ig": [
 {
-"t": "¿Sabías que estamos comiendo plástico?",
-"p": "Sele200",
-"tipo": "Video",
-"cod": "F7-R4",
-"et": "propio",
-"sub": false,
-"desc": "¿Conocés el selenio?\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nConseguí Sele200 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
-"com": "¿Ya conocías el selenio?"
-},
-{
-"t": "El secreto de Moria para envejecer bien — Telomerina",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "S4-R4",
-"et": "mega",
-"sub": false,
-"desc": "El secreto de Moria para envejecer bien\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué querés saber de Telomerina?"
-},
-{
-"t": "¿Tu omega 3 te sirve de verdad? — Capskrill · Dr. Gabriel Lapman",
-"p": "Capskrill",
-"tipo": "Video",
-"cod": "S2-R4",
-"et": "mega",
-"sub": false,
-"desc": "¿Tu omega 3 te sirve de verdad?\nEl Dr. Gabriel Lapman habla de Capskrill.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nConseguí Capskrill en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#capskrill #omega3 #krill #corazon #farmaland",
-"com": "¿Ya conocías el krill?"
-}
-],
-"fl-tt": [
-{
-"t": "¿Sabías que estamos comiendo plástico?",
-"p": "Sele200",
-"tipo": "Video",
-"cod": "F7-R4",
-"et": "propio",
-"sub": false,
-"desc": "¿Conocés el selenio?\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
-"com": "¿Ya conocías el selenio?"
-},
-{
-"t": "El secreto de Moria para envejecer bien — Telomerina",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "S4-R4",
-"et": "mega",
-"sub": false,
-"desc": "El secreto de Moria para envejecer bien\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué querés saber de Telomerina?"
-},
-{
-"t": "¿Tu omega 3 te sirve de verdad? — Capskrill · Dr. Gabriel Lapman",
-"p": "Capskrill",
-"tipo": "Video",
-"cod": "S2-R4",
-"et": "mega",
-"sub": false,
-"desc": "¿Tu omega 3 te sirve de verdad?\nEl Dr. Gabriel Lapman habla de Capskrill.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#capskrill #omega3 #krill #corazon #farmaland",
-"com": "¿Ya conocías el krill?"
-}
-],
-"ns-ig": [
-{
-"t": "¿Cómo dejar las inyecciones sin efecto rebote? — Floragut B420 · Dr. Gabriel Lapman",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "N11-R9",
-"et": "propio",
-"sub": false,
-"desc": "¿Cómo dejar las inyecciones sin efecto rebote?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué comida te cae más pesada?"
-},
-{
-"t": "¿Probiótico en ayunas o con comida? — Micaela Olivares · Lape Club",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "M857",
-"et": "drive",
-"sub": false,
-"desc": "¿Probiótico en ayunas o con comida?\nMicaela Olivares habla de Floragut B420 en Lape Club.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿A qué hora sentís más hinchada la panza?"
-},
-{
-"t": "La revolución de la creatina — AMPK Creatina HCL · Lapman (26 mil vistas)",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "S13-R9",
-"et": "mega",
-"sub": false,
-"desc": "La revolución de la creatina\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Polvo o cápsulas?"
-}
-],
-"ns-tt": [
-{
-"t": "¿Cómo dejar las inyecciones sin efecto rebote? — Floragut B420 · Dr. Gabriel Lapman",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "N11-R9",
-"et": "propio",
-"sub": false,
-"desc": "¿Cómo dejar las inyecciones sin efecto rebote?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué comida te cae más pesada?"
-},
-{
-"t": "¿Probiótico en ayunas o con comida? — Micaela Olivares · Lape Club",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "M857",
-"et": "drive",
-"sub": false,
-"desc": "¿Probiótico en ayunas o con comida?\nMicaela Olivares habla de Floragut B420 en Lape Club.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿A qué hora sentís más hinchada la panza?"
-},
-{
-"t": "La revolución de la creatina — AMPK Creatina HCL · Lapman (26 mil vistas)",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "S13-R9",
-"et": "mega",
-"sub": false,
-"desc": "La revolución de la creatina\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Polvo o cápsulas?"
-}
-]
-}
-],
-"grabar": []
-},
-{
-"lunes": "2026-12-07",
-"dias": [
-{
-"fecha": "2026-12-07",
-"nombre": "Martes 7 de diciembre",
-"fl-ig": [
-{
 "t": "¿Comés suficiente proteína? — AMPK Protein",
 "p": "AMPK Protein",
 "tipo": "Video",
@@ -724,9 +568,9 @@ window.SEMANAS = [
 "cod": "S20-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿2 porciones de pizza y terminás hinchada?\nEl Dr. Gabriel Lapman habla de Digecaps.\nCon enzimas digestivas: una ayuda para tu digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿2 porciones de pizza y terminás hinchada?\nEl Dr. Gabriel Lapman habla de Digecaps.\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Te pasa más al mediodía o a la noche?"
+"com": "¿Qué comida te cae más pesada?"
 }
 ],
 "fl-tt": [
@@ -759,87 +603,91 @@ window.SEMANAS = [
 "cod": "S20-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿2 porciones de pizza y terminás hinchada?\nEl Dr. Gabriel Lapman habla de Digecaps.\nCon enzimas digestivas: una ayuda para tu digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿2 porciones de pizza y terminás hinchada?\nEl Dr. Gabriel Lapman habla de Digecaps.\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Te pasa más al mediodía o a la noche?"
+"com": "¿Qué comida te cae más pesada?"
 }
 ],
 "ns-ig": [
 {
-"t": "¿Cuánta creatina por día? — Sabrina Rojas",
+"t": "¿20 g de proteína en menos de 100 calorías? — AMPK Protein, foto real + datos",
+"p": "AMPK Protein",
+"tipo": "Video",
+"cod": "N12-R9",
+"et": "propio",
+"sub": false,
+"desc": "¿20 g de proteína en menos de 100 calorías?\nEn el desayuno o la merienda, ayuda a darte saciedad.\nConseguí AMPK Protein en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
+"com": "¿La tomás con agua o con leche?"
+},
+{
+"t": "¿Por qué la creatina te hincha? (y cómo evitarlo) — CREATINA HCL MILTON NUIEVO",
 "p": "Creatina HCL",
 "tipo": "Video",
-"cod": "M858",
+"cod": "M856",
 "et": "drive",
 "sub": false,
-"desc": "¿Cuánta creatina por día?\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Por qué la creatina te hincha? (y cómo evitarlo)\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Cuántas veces por semana entrenás?"
+"com": "¿Qué duda tenés sobre la creatina?"
 },
 {
-"t": "¿Te duele la cabeza después de comer? — Daozima · Dr. Gabriel Lapman",
-"p": "Daozima",
+"t": "¿Comés algo y te cae pesado? — Digecaps · LAM (PNT nov.)",
+"p": "Digecaps",
 "tipo": "Video",
-"cod": "V3-R9",
+"cod": "T4-R8",
 "et": "mega",
 "sub": false,
-"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
-"com": "¿Qué querés saber de la enzima DAO?",
-"img": "semanas/V3-R9.jpg"
-},
-{
-"t": "¿La panza hinchada es normal? — Micaela Olivares · Iluminadas",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "M859",
-"et": "drive",
-"sub": false,
-"desc": "¿La panza hinchada es normal?\nMicaela Olivares habla de Floragut B420 en Iluminadas.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Ya tomaste probióticos alguna vez?"
+"desc": "¿Comés algo y te cae pesado?\nCon enzimas digestivas: una ayuda para tu digestión.\nConseguí Digecaps en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #nutrisuple",
+"com": "¿Qué comida te cae más pesada?"
 }
 ],
 "ns-tt": [
 {
-"t": "¿Cuánta creatina por día? — Sabrina Rojas",
+"t": "¿20 g de proteína en menos de 100 calorías? — AMPK Protein, foto real + datos",
+"p": "AMPK Protein",
+"tipo": "Video",
+"cod": "N12-R9",
+"et": "propio",
+"sub": false,
+"desc": "¿20 g de proteína en menos de 100 calorías?\nEn el desayuno o la merienda, ayuda a darte saciedad.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
+"com": "¿La tomás con agua o con leche?"
+},
+{
+"t": "¿Por qué la creatina te hincha? (y cómo evitarlo) — CREATINA HCL MILTON NUIEVO",
 "p": "Creatina HCL",
 "tipo": "Video",
-"cod": "M858",
+"cod": "M856",
 "et": "drive",
 "sub": false,
-"desc": "¿Cuánta creatina por día?\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Por qué la creatina te hincha? (y cómo evitarlo)\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Cuántas veces por semana entrenás?"
+"com": "¿Qué duda tenés sobre la creatina?"
 },
 {
-"t": "¿Te duele la cabeza después de comer? — Daozima · Dr. Gabriel Lapman",
-"p": "Daozima",
+"t": "¿Comés algo y te cae pesado? — Digecaps · LAM (PNT nov.)",
+"p": "Digecaps",
 "tipo": "Video",
-"cod": "V3-R9",
+"cod": "T4-R8",
 "et": "mega",
 "sub": false,
-"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
-"com": "¿Qué querés saber de la enzima DAO?",
-"img": "semanas/V3-R9.jpg"
-},
-{
-"t": "¿La panza hinchada es normal? — Micaela Olivares · Iluminadas",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "M859",
-"et": "drive",
-"sub": false,
-"desc": "¿La panza hinchada es normal?\nMicaela Olivares habla de Floragut B420 en Iluminadas.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Ya tomaste probióticos alguna vez?"
+"desc": "¿Comés algo y te cae pesado?\nCon enzimas digestivas: una ayuda para tu digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #nutrisuple",
+"com": "¿Qué comida te cae más pesada?"
 }
 ]
+}
+],
+"grabar": []
 },
 {
-"fecha": "2026-12-08",
-"nombre": "Miércoles 8 de diciembre",
+"lunes": "2026-12-07",
+"dias": [
+{
+"fecha": "2026-12-07",
+"nombre": "Martes 7 de diciembre",
 "fl-ig": [
 {
 "t": "¿Qué hacer con la inflamación? — Serrapep · Dr. Gabriel Lapman",
@@ -848,7 +696,7 @@ window.SEMANAS = [
 "cod": "V4-R5",
 "et": "mega",
 "sub": false,
-"desc": "¿Qué hacer con la inflamación?\nEl Dr. Gabriel Lapman habla de Serrapep.\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Qué hacer con la inflamación?\nEl Dr. Gabriel Lapman habla de Serrapep.\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nConseguí Serrapep en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #farmaland",
 "com": "¿Qué querés saber de Serrapep?",
 "img": "semanas/V4-R5.jpg"
@@ -885,7 +733,7 @@ window.SEMANAS = [
 "cod": "V4-R5",
 "et": "mega",
 "sub": false,
-"desc": "¿Qué hacer con la inflamación?\nEl Dr. Gabriel Lapman habla de Serrapep.\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Qué hacer con la inflamación?\nEl Dr. Gabriel Lapman habla de Serrapep.\nCómo actúa Serrapep: la serrapeptasa es una enzima natural que ayuda a tu cuerpo a manejar la inflamación.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSi tomás anticoagulantes, consultá antes con tu médico.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #farmaland",
 "com": "¿Qué querés saber de Serrapep?",
 "img": "semanas/V4-R5.jpg"
@@ -916,78 +764,78 @@ window.SEMANAS = [
 ],
 "ns-ig": [
 {
-"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
-"p": "Vitamet",
+"t": "¿Probiótico en ayunas o con comida? — Micaela Olivares · Lape Club",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "S34-R9",
-"et": "mega",
-"sub": false,
-"desc": "¿Tomás vitaminas b y seguís cansado?\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Ya tomás complejo B?"
-},
-{
-"t": "¿Vino, queso o chocolate te caen mal? — Gabriel Lapman · TL9",
-"p": "Daozima",
-"tipo": "Video",
-"cod": "M860",
+"cod": "M857",
 "et": "drive",
 "sub": false,
-"desc": "¿Vino, queso o chocolate te caen mal?\nEl Dr. Gabriel Lapman habla de Daozima en TL9.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
-"com": "¿Qué querés saber de la enzima DAO?"
+"desc": "¿Probiótico en ayunas o con comida?\nMicaela Olivares habla de Floragut B420 en Lape Club.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué querés saber de los probióticos?"
 },
 {
-"t": "¿Por qué no todos envejecemos igual? — Telomerina NMN · Dr. Gabriel Lapman",
-"p": "Telomerina",
+"t": "¿Por qué Moria toma creatina? — AMPK Creatina HCL · Dr. Gabriel Lapman",
+"p": "Creatina HCL",
 "tipo": "Video",
-"cod": "S7-R8",
+"cod": "S15-R9",
 "et": "mega",
 "sub": false,
-"desc": "¿Por qué no todos envejecemos igual?\nEl Dr. Gabriel Lapman habla de Telomerina.\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nConseguí Telomerina en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #nutrisuple",
-"com": "¿Qué querés saber de Telomerina?"
+"desc": "¿Por qué Moria toma creatina?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Qué duda tenés sobre la creatina?"
+},
+{
+"t": "¿Cuánta creatina por día? — Sabrina Rojas",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "M858",
+"et": "drive",
+"sub": false,
+"desc": "¿Cuánta creatina por día?\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Polvo o cápsulas?"
 }
 ],
 "ns-tt": [
 {
-"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
-"p": "Vitamet",
+"t": "¿Probiótico en ayunas o con comida? — Micaela Olivares · Lape Club",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "S34-R9",
-"et": "mega",
-"sub": false,
-"desc": "¿Tomás vitaminas b y seguís cansado?\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Ya tomás complejo B?"
-},
-{
-"t": "¿Vino, queso o chocolate te caen mal? — Gabriel Lapman · TL9",
-"p": "Daozima",
-"tipo": "Video",
-"cod": "M860",
+"cod": "M857",
 "et": "drive",
 "sub": false,
-"desc": "¿Vino, queso o chocolate te caen mal?\nEl Dr. Gabriel Lapman habla de Daozima en TL9.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
-"com": "¿Qué querés saber de la enzima DAO?"
+"desc": "¿Probiótico en ayunas o con comida?\nMicaela Olivares habla de Floragut B420 en Lape Club.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué querés saber de los probióticos?"
 },
 {
-"t": "¿Por qué no todos envejecemos igual? — Telomerina NMN · Dr. Gabriel Lapman",
-"p": "Telomerina",
+"t": "¿Por qué Moria toma creatina? — AMPK Creatina HCL · Dr. Gabriel Lapman",
+"p": "Creatina HCL",
 "tipo": "Video",
-"cod": "S7-R8",
+"cod": "S15-R9",
 "et": "mega",
 "sub": false,
-"desc": "¿Por qué no todos envejecemos igual?\nEl Dr. Gabriel Lapman habla de Telomerina.\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #nutrisuple",
-"com": "¿Qué querés saber de Telomerina?"
+"desc": "¿Por qué Moria toma creatina?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Qué duda tenés sobre la creatina?"
+},
+{
+"t": "¿Cuánta creatina por día? — Sabrina Rojas",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "M858",
+"et": "drive",
+"sub": false,
+"desc": "¿Cuánta creatina por día?\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Polvo o cápsulas?"
 }
 ]
 },
 {
-"fecha": "2026-12-09",
-"nombre": "Jueves 9 de diciembre",
+"fecha": "2026-12-08",
+"nombre": "Miércoles 8 de diciembre",
 "fl-ig": [
 {
 "t": "¿Cómo se cuida Georgina?",
@@ -996,9 +844,9 @@ window.SEMANAS = [
 "cod": "F1-R5",
 "et": "propio",
 "sub": false,
-"desc": "¿Qué hacés por tu piel todos los días?\nGeorgina habla de Goodskin.\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Tu rutina de piel puede ser así de simple.\nGeorgina habla de Goodskin.\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Vos ya tomás colágeno?"
+"com": "¿Qué cuidás más: piel, pelo o uñas?"
 },
 {
 "t": "¿Hambre a cada rato? — Floragut B420 · Lapman (11 mil vistas)",
@@ -1007,9 +855,9 @@ window.SEMANAS = [
 "cod": "S24-R5",
 "et": "mega",
 "sub": false,
-"desc": "¿Hambre a cada rato?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nConseguí Floragut B420 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Hambre a cada rato?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nConseguí Floragut B420 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Ya tomaste probióticos alguna vez?"
+"com": "¿Qué querés saber de los probióticos?"
 },
 {
 "t": "¿Por qué la creatina HCL? — AMPK Creatina HCL · Lapman con Guillermo Andino (101 mil vistas)",
@@ -1018,9 +866,9 @@ window.SEMANAS = [
 "cod": "S19-R5",
 "et": "mega",
 "sub": false,
-"desc": "¿Por qué la creatina HCL?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Por qué la creatina HCL?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Cuántas veces por semana entrenás?"
+"com": "¿Polvo o cápsulas?"
 }
 ],
 "fl-tt": [
@@ -1031,9 +879,9 @@ window.SEMANAS = [
 "cod": "F1-R5",
 "et": "propio",
 "sub": false,
-"desc": "¿Qué hacés por tu piel todos los días?\nGeorgina habla de Goodskin.\nGoodskin es colágeno marino con ácido hialurónico, vitamina C y biotina. Ayuda a la piel, el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Tu rutina de piel puede ser así de simple.\nGeorgina habla de Goodskin.\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Vos ya tomás colágeno?"
+"com": "¿Qué cuidás más: piel, pelo o uñas?"
 },
 {
 "t": "¿Hambre a cada rato? — Floragut B420 · Lapman (11 mil vistas)",
@@ -1042,9 +890,9 @@ window.SEMANAS = [
 "cod": "S24-R5",
 "et": "mega",
 "sub": false,
-"desc": "¿Hambre a cada rato?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Hambre a cada rato?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Ya tomaste probióticos alguna vez?"
+"com": "¿Qué querés saber de los probióticos?"
 },
 {
 "t": "¿Por qué la creatina HCL? — AMPK Creatina HCL · Lapman con Guillermo Andino (101 mil vistas)",
@@ -1053,87 +901,85 @@ window.SEMANAS = [
 "cod": "S19-R5",
 "et": "mega",
 "sub": false,
-"desc": "¿Por qué la creatina HCL?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Por qué la creatina HCL?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Cuántas veces por semana entrenás?"
+"com": "¿Polvo o cápsulas?"
 }
 ],
 "ns-ig": [
 {
-"t": "3 señales de que te faltan vitaminas B — Karina Ramírez · Lape Club",
+"t": "¿Ganas de algo dulce después de comer? — Metasitol RI · Delfi Zimerman",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "S17-R9",
+"et": "mega",
+"sub": false,
+"desc": "¿Ganas de algo dulce después de comer?\nDelfina Zimerman habla de Metasitol RI.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nConseguí Metasitol RI en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #nutrisuple",
+"com": "¿Qué hábito sumaste este año?"
+},
+{
+"t": "¿La panza hinchada es normal? — Micaela Olivares · Iluminadas",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "M859",
+"et": "drive",
+"sub": false,
+"desc": "¿La panza hinchada es normal?\nMicaela Olivares habla de Floragut B420 en Iluminadas.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿A qué hora sentís más hinchada la panza?"
+},
+{
+"t": "¿Cansado y sin energía? esto te puede estar faltando — Vitamet · Dr. Gabriel Lapman",
 "p": "Vitamet",
 "tipo": "Video",
-"cod": "M861",
-"et": "drive",
+"cod": "S32-R9",
+"et": "mega",
 "sub": false,
-"desc": "3 señales de que te faltan vitaminas B\nKarina Ramírez habla de Vitamet en Lape Club.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cansado y sin energía? esto te puede estar faltando\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Café o vitaminas?"
-},
-{
-"t": "¿20 g de proteína en menos de 100 calorías? — AMPK Protein, foto real + datos",
-"p": "AMPK Protein",
-"tipo": "Video",
-"cod": "N12-R9",
-"et": "propio",
-"sub": false,
-"desc": "¿20 g de proteína en menos de 100 calorías?\nAMPK Protein es de arveja: 17 g de proteína por porción y 0 g de azúcar.\nConseguí AMPK Protein en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
-"com": "¿La tomás con agua o con leche?"
-},
-{
-"t": "Inflamación: lo que tenés que saber después de los 40 — Gabriel Lapman · Con Carmen",
-"p": "Serrapep",
-"tipo": "Video",
-"cod": "M862",
-"et": "drive",
-"sub": false,
-"desc": "Inflamación: lo que tenés que saber después de los 40\nEl Dr. Gabriel Lapman habla de Serrapep en Con Carmen.\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos.",
-"img": "semanas/M862.jpg"
+"com": "¿Ya tomás complejo B?"
 }
 ],
 "ns-tt": [
 {
-"t": "3 señales de que te faltan vitaminas B — Karina Ramírez · Lape Club",
+"t": "¿Ganas de algo dulce después de comer? — Metasitol RI · Delfi Zimerman",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "S17-R9",
+"et": "mega",
+"sub": false,
+"desc": "¿Ganas de algo dulce después de comer?\nDelfina Zimerman habla de Metasitol RI.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #nutrisuple",
+"com": "¿Qué hábito sumaste este año?"
+},
+{
+"t": "¿La panza hinchada es normal? — Micaela Olivares · Iluminadas",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "M859",
+"et": "drive",
+"sub": false,
+"desc": "¿La panza hinchada es normal?\nMicaela Olivares habla de Floragut B420 en Iluminadas.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿A qué hora sentís más hinchada la panza?"
+},
+{
+"t": "¿Cansado y sin energía? esto te puede estar faltando — Vitamet · Dr. Gabriel Lapman",
 "p": "Vitamet",
 "tipo": "Video",
-"cod": "M861",
-"et": "drive",
+"cod": "S32-R9",
+"et": "mega",
 "sub": false,
-"desc": "3 señales de que te faltan vitaminas B\nKarina Ramírez habla de Vitamet en Lape Club.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cansado y sin energía? esto te puede estar faltando\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Café o vitaminas?"
-},
-{
-"t": "¿20 g de proteína en menos de 100 calorías? — AMPK Protein, foto real + datos",
-"p": "AMPK Protein",
-"tipo": "Video",
-"cod": "N12-R9",
-"et": "propio",
-"sub": false,
-"desc": "¿20 g de proteína en menos de 100 calorías?\nAMPK Protein es de arveja: 17 g de proteína por porción y 0 g de azúcar.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
-"com": "¿La tomás con agua o con leche?"
-},
-{
-"t": "Inflamación: lo que tenés que saber después de los 40 — Gabriel Lapman · Con Carmen",
-"p": "Serrapep",
-"tipo": "Video",
-"cod": "M862",
-"et": "drive",
-"sub": false,
-"desc": "Inflamación: lo que tenés que saber después de los 40\nEl Dr. Gabriel Lapman habla de Serrapep en Con Carmen.\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "Dejanos tu pregunta y te respondemos.",
-"img": "semanas/M862.jpg"
+"com": "¿Ya tomás complejo B?"
 }
 ]
 },
 {
-"fecha": "2026-12-10",
-"nombre": "Viernes 10 de diciembre",
+"fecha": "2026-12-09",
+"nombre": "Jueves 9 de diciembre",
 "fl-ig": [
 {
 "t": "¿Comés sano y no ves cambios? — Metasitol RI",
@@ -1142,7 +988,7 @@ window.SEMANAS = [
 "cod": "S12-R5",
 "et": "mega",
 "sub": false,
-"desc": "¿Comés sano y no ves cambios?\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Comés sano y no ves cambios?\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué querés saber de Metasitol RI?"
 },
@@ -1153,9 +999,9 @@ window.SEMANAS = [
 "cod": "N7-R5",
 "et": "propio",
 "sub": false,
-"desc": "¿Escuchaste hablar de la histamina?\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nConseguí Daozima en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Conocé más sobre la histamina.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nConseguí Daozima en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#daozima #histamina #dao #bienestar #farmaland",
-"com": "¿Qué querés saber de la enzima DAO?"
+"com": "¿Qué alimento te cae peor?"
 },
 {
 "t": "¿Todos aprovechamos igual las vitaminas B? — Vitamet · Lapman (10 mil vistas)",
@@ -1166,7 +1012,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Todos aprovechamos igual las vitaminas B?\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #farmaland",
-"com": "¿A qué hora te baja la energía?"
+"com": "¿Café o vitaminas?"
 }
 ],
 "fl-tt": [
@@ -1177,7 +1023,7 @@ window.SEMANAS = [
 "cod": "S12-R5",
 "et": "mega",
 "sub": false,
-"desc": "¿Comés sano y no ves cambios?\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Comés sano y no ves cambios?\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué querés saber de Metasitol RI?"
 },
@@ -1188,9 +1034,9 @@ window.SEMANAS = [
 "cod": "N7-R5",
 "et": "propio",
 "sub": false,
-"desc": "¿Escuchaste hablar de la histamina?\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Conocé más sobre la histamina.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#daozima #histamina #dao #bienestar #farmaland",
-"com": "¿Qué querés saber de la enzima DAO?"
+"com": "¿Qué alimento te cae peor?"
 },
 {
 "t": "¿Todos aprovechamos igual las vitaminas B? — Vitamet · Lapman (10 mil vistas)",
@@ -1201,77 +1047,223 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Todos aprovechamos igual las vitaminas B?\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #farmaland",
-"com": "¿A qué hora te baja la energía?"
+"com": "¿Café o vitaminas?"
 }
 ],
 "ns-ig": [
 {
-"t": "¿Comés algo y te cae pesado? — Digecaps · LAM (PNT nov.)",
-"p": "Digecaps",
+"t": "¿Vino, queso o chocolate te caen mal? — Gabriel Lapman · TL9",
+"p": "Daozima",
 "tipo": "Video",
-"cod": "T4-R8",
-"et": "mega",
-"sub": false,
-"desc": "¿Comés algo y te cae pesado?\nCon enzimas digestivas: una ayuda para tu digestión.\nConseguí Digecaps en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #nutrisuple",
-"com": "¿Ya conocías las enzimas digestivas?"
-},
-{
-"t": "¿Hay que hacer fase de carga? — Muscari",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "M863",
+"cod": "M860",
 "et": "drive",
 "sub": false,
-"desc": "¿Hay que hacer fase de carga?\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Qué duda tenés sobre la creatina?"
+"desc": "¿Vino, queso o chocolate te caen mal?\nEl Dr. Gabriel Lapman habla de Daozima en TL9.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
+"com": "¿Qué alimento te cae peor?"
 },
 {
-"t": "¿Por qué Moria toma creatina? — AMPK Creatina HCL · Dr. Gabriel Lapman",
-"p": "Creatina HCL",
+"t": "¿Buscás una proteína vegana?",
+"p": "AMPK Protein",
 "tipo": "Video",
-"cod": "S15-R9",
-"et": "mega",
+"cod": "N2-R9",
+"et": "propio",
 "sub": false,
-"desc": "¿Por qué Moria toma creatina?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Qué duda tenés sobre la creatina?"
+"desc": "Sumá proteína fácil y rápido.\nAMPK Protein es de arveja: 17 g de proteína por porción y 0 g de azúcar.\nConseguí AMPK Protein en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
+"com": "¿Antes o después de entrenar?"
+},
+{
+"t": "3 señales de que te faltan vitaminas B — Karina Ramírez · Lape Club",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "M861",
+"et": "drive",
+"sub": false,
+"desc": "3 señales de que te faltan vitaminas B\nKarina Ramírez habla de Vitamet en Lape Club.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Ya tomás complejo B?"
 }
 ],
 "ns-tt": [
 {
-"t": "¿Comés algo y te cae pesado? — Digecaps · LAM (PNT nov.)",
-"p": "Digecaps",
+"t": "¿Vino, queso o chocolate te caen mal? — Gabriel Lapman · TL9",
+"p": "Daozima",
 "tipo": "Video",
-"cod": "T4-R8",
-"et": "mega",
-"sub": false,
-"desc": "¿Comés algo y te cae pesado?\nCon enzimas digestivas: una ayuda para tu digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #nutrisuple",
-"com": "¿Ya conocías las enzimas digestivas?"
-},
-{
-"t": "¿Hay que hacer fase de carga? — Muscari",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "M863",
+"cod": "M860",
 "et": "drive",
 "sub": false,
-"desc": "¿Hay que hacer fase de carga?\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Qué duda tenés sobre la creatina?"
+"desc": "¿Vino, queso o chocolate te caen mal?\nEl Dr. Gabriel Lapman habla de Daozima en TL9.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
+"com": "¿Qué alimento te cae peor?"
 },
 {
-"t": "¿Por qué Moria toma creatina? — AMPK Creatina HCL · Dr. Gabriel Lapman",
-"p": "Creatina HCL",
+"t": "¿Buscás una proteína vegana?",
+"p": "AMPK Protein",
 "tipo": "Video",
-"cod": "S15-R9",
+"cod": "N2-R9",
+"et": "propio",
+"sub": false,
+"desc": "Sumá proteína fácil y rápido.\nAMPK Protein es de arveja: 17 g de proteína por porción y 0 g de azúcar.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
+"com": "¿Antes o después de entrenar?"
+},
+{
+"t": "3 señales de que te faltan vitaminas B — Karina Ramírez · Lape Club",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "M861",
+"et": "drive",
+"sub": false,
+"desc": "3 señales de que te faltan vitaminas B\nKarina Ramírez habla de Vitamet en Lape Club.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Ya tomás complejo B?"
+}
+]
+},
+{
+"fecha": "2026-12-10",
+"nombre": "Viernes 10 de diciembre",
+"fl-ig": [
+{
+"t": "¿Sos friolenta y se te cae el pelo? — Sele200 · Dr. Carlos Graschinsky",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "S31-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿Por qué Moria toma creatina?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Sos friolenta y se te cae el pelo?\nEl Dr. Carlos Graschinsky habla de Sele200.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nConseguí Sele200 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
+"com": "¿Ya conocías el selenio?"
+},
+{
+"t": "¿Por qué baja tu energía con los años? — Telomerina NAD+ · Dr. Gabriel Lapman",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "S6-R4",
+"et": "mega",
+"sub": false,
+"desc": "¿Por qué baja tu energía con los años?\nEl Dr. Gabriel Lapman habla de Telomerina.\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Qué querés saber de Telomerina?"
+},
+{
+"t": "¿Comés pescado 2 veces por semana? — Capskrill · Dr. Gabriel Lapman",
+"p": "Capskrill",
+"tipo": "Video",
+"cod": "S5-R4",
+"et": "mega",
+"sub": false,
+"desc": "¿Comés pescado 2 veces por semana?\nEl Dr. Gabriel Lapman habla de Capskrill.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nConseguí Capskrill en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#capskrill #omega3 #krill #corazon #farmaland",
+"com": "¿Ya conocías el krill?"
+}
+],
+"fl-tt": [
+{
+"t": "¿Sos friolenta y se te cae el pelo? — Sele200 · Dr. Carlos Graschinsky",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "S31-R4",
+"et": "mega",
+"sub": false,
+"desc": "¿Sos friolenta y se te cae el pelo?\nEl Dr. Carlos Graschinsky habla de Sele200.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
+"com": "¿Ya conocías el selenio?"
+},
+{
+"t": "¿Por qué baja tu energía con los años? — Telomerina NAD+ · Dr. Gabriel Lapman",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "S6-R4",
+"et": "mega",
+"sub": false,
+"desc": "¿Por qué baja tu energía con los años?\nEl Dr. Gabriel Lapman habla de Telomerina.\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Qué querés saber de Telomerina?"
+},
+{
+"t": "¿Comés pescado 2 veces por semana? — Capskrill · Dr. Gabriel Lapman",
+"p": "Capskrill",
+"tipo": "Video",
+"cod": "S5-R4",
+"et": "mega",
+"sub": false,
+"desc": "¿Comés pescado 2 veces por semana?\nEl Dr. Gabriel Lapman habla de Capskrill.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#capskrill #omega3 #krill #corazon #farmaland",
+"com": "¿Ya conocías el krill?"
+}
+],
+"ns-ig": [
+{
+"t": "¿Qué le pone Capristo a la pizza? — Satial · SQP (PNT nov.)",
+"p": "Satial",
+"tipo": "Video",
+"cod": "T13-R9",
+"et": "mega",
+"sub": false,
+"desc": "¿Qué le pone Capristo a la pizza?\nSatial Food: faseolamina del poroto blanco + proteína vegetal, en polvo, sobre tus harinas.\nSatial Total suma Neutralasa (L-arabinosa), pensada para lo dulce.\nConseguí Satial en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
+"com": "¿Dulce o salado?"
+},
+{
+"t": "Inflamación: lo que tenés que saber después de los 40 — Gabriel Lapman · Con Carmen",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M862",
+"et": "drive",
+"sub": false,
+"desc": "Inflamación: lo que tenés que saber después de los 40\nEl Dr. Gabriel Lapman habla de Serrapep en Con Carmen.\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
+"com": "Dejanos tu pregunta y te respondemos.",
+"img": "semanas/M862.jpg"
+},
+{
+"t": "El músculo, clave después de los 50 — AMPK Creatina HCL · Lapman en Primicias (12 mil vistas)",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "S23-R9",
+"et": "mega",
+"sub": false,
+"desc": "El músculo, clave después de los 50\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Qué duda tenés sobre la creatina?"
+"com": "¿Polvo o cápsulas?"
+}
+],
+"ns-tt": [
+{
+"t": "¿Qué le pone Capristo a la pizza? — Satial · SQP (PNT nov.)",
+"p": "Satial",
+"tipo": "Video",
+"cod": "T13-R9",
+"et": "mega",
+"sub": false,
+"desc": "¿Qué le pone Capristo a la pizza?\nSatial Food: faseolamina del poroto blanco + proteína vegetal, en polvo, sobre tus harinas.\nSatial Total suma Neutralasa (L-arabinosa), pensada para lo dulce.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
+"com": "¿Dulce o salado?"
+},
+{
+"t": "Inflamación: lo que tenés que saber después de los 40 — Gabriel Lapman · Con Carmen",
+"p": "Serrapep",
+"tipo": "Video",
+"cod": "M862",
+"et": "drive",
+"sub": false,
+"desc": "Inflamación: lo que tenés que saber después de los 40\nEl Dr. Gabriel Lapman habla de Serrapep en Con Carmen.\nSerrapep: enzima natural (serrapeptasa) en cápsulas que pasan el estómago y se liberan en el intestino.\nAyuda en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
+"com": "Dejanos tu pregunta y te respondemos.",
+"img": "semanas/M862.jpg"
+},
+{
+"t": "El músculo, clave después de los 50 — AMPK Creatina HCL · Lapman en Primicias (12 mil vistas)",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "S23-R9",
+"et": "mega",
+"sub": false,
+"desc": "El músculo, clave después de los 50\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Polvo o cápsulas?"
 }
 ]
 },
@@ -1363,142 +1355,142 @@ window.SEMANAS = [
 "nombre": "Lunes 13 de diciembre",
 "fl-ig": [
 {
-"t": "¿Sos friolenta y se te cae el pelo? — Sele200 · Dr. Carlos Graschinsky (ADN Buena Salud, 22 mil likes)",
-"p": "Sele200",
+"t": "¿Qué toma César antes de entrenar? — AMPK Protein",
+"p": "AMPK Protein",
 "tipo": "Video",
-"cod": "S31-R4",
-"et": "mega",
+"cod": "A3-R5",
+"et": "alan",
 "sub": false,
-"desc": "¿Sos friolenta y se te cae el pelo?\nEl Dr. Carlos Graschinsky habla de Sele200.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nConseguí Sele200 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
-"com": "¿Ya conocías el selenio?"
+"desc": "¿Qué toma César antes de entrenar?\nEn el desayuno o la merienda, ayuda a darte saciedad.\nConseguí AMPK Protein en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #farmaland",
+"com": "¿Antes o después de entrenar?"
 },
 {
-"t": "¿Por qué baja tu energía con los años? — Telomerina NAD+ · Dr. Gabriel Lapman",
-"p": "Telomerina",
+"t": "¿Pizza y pasta en las fiestas? — Satial · Capristo en SQP (PNT nov.)",
+"p": "Satial",
 "tipo": "Video",
-"cod": "S6-R4",
+"cod": "T6-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿Por qué baja tu energía con los años?\nEl Dr. Gabriel Lapman habla de Telomerina.\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué querés saber de Telomerina?"
+"desc": "¿Pizza y pasta en las fiestas?\n¿Qué es Satial? Un polvo que se espolvorea sobre la comida. Satial Food tiene faseolamina (extracto de poroto blanco) y proteína vegetal: ayuda a disminuir la absorción de los carbohidratos del almidón.\nConseguí Satial en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
+"com": "¿Qué comida no puede faltar en tu fin de semana?"
 },
 {
-"t": "¿Comés pescado 2 veces por semana? — Capskrill · Dr. Gabriel Lapman",
-"p": "Capskrill",
+"t": "¿Te hinchás después de comer? — Digecaps · Enzimas Digestivas",
+"p": "Digecaps",
 "tipo": "Video",
-"cod": "S5-R4",
-"et": "mega",
+"cod": "A4-R4",
+"et": "alan",
 "sub": false,
-"desc": "¿Comés pescado 2 veces por semana?\nEl Dr. Gabriel Lapman habla de Capskrill.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nConseguí Capskrill en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#capskrill #omega3 #krill #corazon #farmaland",
-"com": "¿Ya conocías el krill?"
+"desc": "¿Te hinchás después de comer?\nCon enzimas digestivas: una ayuda para tu digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
+"com": "¿Te pasa más al mediodía o a la noche?"
 }
 ],
 "fl-tt": [
 {
-"t": "¿Sos friolenta y se te cae el pelo? — Sele200 · Dr. Carlos Graschinsky (ADN Buena Salud, 22 mil likes)",
-"p": "Sele200",
+"t": "¿Qué toma César antes de entrenar? — AMPK Protein",
+"p": "AMPK Protein",
 "tipo": "Video",
-"cod": "S31-R4",
-"et": "mega",
+"cod": "A3-R5",
+"et": "alan",
 "sub": false,
-"desc": "¿Sos friolenta y se te cae el pelo?\nEl Dr. Carlos Graschinsky habla de Sele200.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
-"com": "¿Ya conocías el selenio?"
+"desc": "¿Qué toma César antes de entrenar?\nEn el desayuno o la merienda, ayuda a darte saciedad.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #farmaland",
+"com": "¿Antes o después de entrenar?"
 },
 {
-"t": "¿Por qué baja tu energía con los años? — Telomerina NAD+ · Dr. Gabriel Lapman",
-"p": "Telomerina",
+"t": "¿Pizza y pasta en las fiestas? — Satial · Capristo en SQP (PNT nov.)",
+"p": "Satial",
 "tipo": "Video",
-"cod": "S6-R4",
+"cod": "T6-R4",
 "et": "mega",
 "sub": false,
-"desc": "¿Por qué baja tu energía con los años?\nEl Dr. Gabriel Lapman habla de Telomerina.\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Qué querés saber de Telomerina?"
+"desc": "¿Pizza y pasta en las fiestas?\n¿Qué es Satial? Un polvo que se espolvorea sobre la comida. Satial Food tiene faseolamina (extracto de poroto blanco) y proteína vegetal: ayuda a disminuir la absorción de los carbohidratos del almidón.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
+"com": "¿Qué comida no puede faltar en tu fin de semana?"
 },
 {
-"t": "¿Comés pescado 2 veces por semana? — Capskrill · Dr. Gabriel Lapman",
-"p": "Capskrill",
+"t": "¿Te hinchás después de comer? — Digecaps · Enzimas Digestivas",
+"p": "Digecaps",
 "tipo": "Video",
-"cod": "S5-R4",
-"et": "mega",
+"cod": "A4-R4",
+"et": "alan",
 "sub": false,
-"desc": "¿Comés pescado 2 veces por semana?\nEl Dr. Gabriel Lapman habla de Capskrill.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#capskrill #omega3 #krill #corazon #farmaland",
-"com": "¿Ya conocías el krill?"
+"desc": "¿Te hinchás después de comer?\nCon enzimas digestivas: una ayuda para tu digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
+"com": "¿Te pasa más al mediodía o a la noche?"
 }
 ],
 "ns-ig": [
 {
+"t": "¿Hay que hacer fase de carga? — Muscari",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "M863",
+"et": "drive",
+"sub": false,
+"desc": "¿Hay que hacer fase de carga?\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Cuántas veces por semana entrenás?"
+},
+{
+"t": "¿Para qué sirve el complejo b activo? — Vitamet",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "S33-R9",
+"et": "mega",
+"sub": false,
+"desc": "¿Para qué sirve el complejo b activo?\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Ya tomás complejo B?"
+},
+{
 "t": "Lo que tu panza dice de tu salud — Micaela Olivares · Iluminadas",
 "p": "Floragut B420",
 "tipo": "Video",
 "cod": "M864",
 "et": "drive",
 "sub": false,
-"desc": "Lo que tu panza dice de tu salud\nMicaela Olivares habla de Floragut B420 en Iluminadas.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Lo que tu panza dice de tu salud\nMicaela Olivares habla de Floragut B420 en Iluminadas.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué comida te cae más pesada?"
-},
-{
-"t": "¿Ganas de algo dulce después de comer? — Metasitol RI · Delfi Zimerman",
-"p": "Metasitol RI",
-"tipo": "Video",
-"cod": "S17-R9",
-"et": "mega",
-"sub": false,
-"desc": "¿Ganas de algo dulce después de comer?\nDelfina Zimerman habla de Metasitol RI.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nConseguí Metasitol RI en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#metasitol #metabolismo #insulina #bienestar #nutrisuple",
-"com": "¿Qué querés saber de Metasitol RI?"
-},
-{
-"t": "Cómo no perder músculo después de los 40 — Muscari",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "M865",
-"et": "drive",
-"sub": false,
-"desc": "Cómo no perder músculo después de los 40\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Polvo o cápsulas?"
+"com": "¿Ya tomaste probióticos alguna vez?"
 }
 ],
 "ns-tt": [
 {
+"t": "¿Hay que hacer fase de carga? — Muscari",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "M863",
+"et": "drive",
+"sub": false,
+"desc": "¿Hay que hacer fase de carga?\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Cuántas veces por semana entrenás?"
+},
+{
+"t": "¿Para qué sirve el complejo b activo? — Vitamet",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "S33-R9",
+"et": "mega",
+"sub": false,
+"desc": "¿Para qué sirve el complejo b activo?\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Ya tomás complejo B?"
+},
+{
 "t": "Lo que tu panza dice de tu salud — Micaela Olivares · Iluminadas",
 "p": "Floragut B420",
 "tipo": "Video",
 "cod": "M864",
 "et": "drive",
 "sub": false,
-"desc": "Lo que tu panza dice de tu salud\nMicaela Olivares habla de Floragut B420 en Iluminadas.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Lo que tu panza dice de tu salud\nMicaela Olivares habla de Floragut B420 en Iluminadas.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué comida te cae más pesada?"
-},
-{
-"t": "¿Ganas de algo dulce después de comer? — Metasitol RI · Delfi Zimerman",
-"p": "Metasitol RI",
-"tipo": "Video",
-"cod": "S17-R9",
-"et": "mega",
-"sub": false,
-"desc": "¿Ganas de algo dulce después de comer?\nDelfina Zimerman habla de Metasitol RI.\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#metasitol #metabolismo #insulina #bienestar #nutrisuple",
-"com": "¿Qué querés saber de Metasitol RI?"
-},
-{
-"t": "Cómo no perder músculo después de los 40 — Muscari",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "M865",
-"et": "drive",
-"sub": false,
-"desc": "Cómo no perder músculo después de los 40\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Polvo o cápsulas?"
+"com": "¿Ya tomaste probióticos alguna vez?"
 }
 ]
 }
@@ -1565,150 +1557,6 @@ window.SEMANAS = [
 "nombre": "Martes 14 de diciembre",
 "fl-ig": [
 {
-"t": "¿Qué toma César antes de entrenar? — AMPK Protein",
-"p": "AMPK Protein",
-"tipo": "Video",
-"cod": "A3-R5",
-"et": "alan",
-"sub": false,
-"desc": "¿Qué toma César antes de entrenar?\nEn el desayuno o la merienda, ayuda a darte saciedad.\nConseguí AMPK Protein en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #farmaland",
-"com": "¿La tomás con agua o con leche?"
-},
-{
-"t": "¿Pizza y pasta en las fiestas? — Satial · Capristo en SQP (PNT nov.)",
-"p": "Satial",
-"tipo": "Video",
-"cod": "T6-R4",
-"et": "mega",
-"sub": false,
-"desc": "¿Pizza y pasta en las fiestas?\nSatial Food: faseolamina del poroto blanco + proteína vegetal, en polvo, sobre tus harinas.\nSatial Total suma Neutralasa (L-arabinosa), pensada para lo dulce.\nConseguí Satial en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
-"com": "¿Dulce o salado?"
-},
-{
-"t": "¿Te hinchás después de comer? — Digecaps · Enzimas Digestivas",
-"p": "Digecaps",
-"tipo": "Video",
-"cod": "A4-R4",
-"et": "alan",
-"sub": false,
-"desc": "¿Te hinchás después de comer?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nConseguí Digecaps en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Ya conocías las enzimas digestivas?"
-}
-],
-"fl-tt": [
-{
-"t": "¿Qué toma César antes de entrenar? — AMPK Protein",
-"p": "AMPK Protein",
-"tipo": "Video",
-"cod": "A3-R5",
-"et": "alan",
-"sub": false,
-"desc": "¿Qué toma César antes de entrenar?\nEn el desayuno o la merienda, ayuda a darte saciedad.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #farmaland",
-"com": "¿La tomás con agua o con leche?"
-},
-{
-"t": "¿Pizza y pasta en las fiestas? — Satial · Capristo en SQP (PNT nov.)",
-"p": "Satial",
-"tipo": "Video",
-"cod": "T6-R4",
-"et": "mega",
-"sub": false,
-"desc": "¿Pizza y pasta en las fiestas?\nSatial Food: faseolamina del poroto blanco + proteína vegetal, en polvo, sobre tus harinas.\nSatial Total suma Neutralasa (L-arabinosa), pensada para lo dulce.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
-"com": "¿Dulce o salado?"
-},
-{
-"t": "¿Te hinchás después de comer? — Digecaps · Enzimas Digestivas",
-"p": "Digecaps",
-"tipo": "Video",
-"cod": "A4-R4",
-"et": "alan",
-"sub": false,
-"desc": "¿Te hinchás después de comer?\nDigecaps combina 11 enzimas digestivas que ayudan a la digestión.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #farmaland",
-"com": "¿Ya conocías las enzimas digestivas?"
-}
-],
-"ns-ig": [
-{
-"t": "¿Cansado y sin energía? esto te puede estar faltando — Vitamet · Dr. Gabriel Lapman",
-"p": "Vitamet",
-"tipo": "Video",
-"cod": "S32-R9",
-"et": "mega",
-"sub": false,
-"desc": "¿Cansado y sin energía? esto te puede estar faltando\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Ya tomás complejo B?"
-},
-{
-"t": "¿Qué es Floragut B420 y para qué ayuda? — Delfina Zimerman · Desayuno Americano",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "M866",
-"et": "drive",
-"sub": false,
-"desc": "¿Qué es Floragut B420 y para qué ayuda?\nDelfina Zimerman habla de Floragut B420 en Desayuno Americano.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué querés saber de los probióticos?"
-},
-{
-"t": "¿Buscás una proteína vegana?",
-"p": "AMPK Protein",
-"tipo": "Video",
-"cod": "N2-R9",
-"et": "propio",
-"sub": false,
-"desc": "Desayuno, merienda o después de entrenar.\nProteína vegana de arveja. Después de entrenar, ayuda al músculo.\nConseguí AMPK Protein en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
-"com": "¿Cuál es tu sabor favorito?"
-}
-],
-"ns-tt": [
-{
-"t": "¿Cansado y sin energía? esto te puede estar faltando — Vitamet · Dr. Gabriel Lapman",
-"p": "Vitamet",
-"tipo": "Video",
-"cod": "S32-R9",
-"et": "mega",
-"sub": false,
-"desc": "¿Cansado y sin energía? esto te puede estar faltando\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Ya tomás complejo B?"
-},
-{
-"t": "¿Qué es Floragut B420 y para qué ayuda? — Delfina Zimerman · Desayuno Americano",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "M866",
-"et": "drive",
-"sub": false,
-"desc": "¿Qué es Floragut B420 y para qué ayuda?\nDelfina Zimerman habla de Floragut B420 en Desayuno Americano.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué querés saber de los probióticos?"
-},
-{
-"t": "¿Buscás una proteína vegana?",
-"p": "AMPK Protein",
-"tipo": "Video",
-"cod": "N2-R9",
-"et": "propio",
-"sub": false,
-"desc": "Desayuno, merienda o después de entrenar.\nProteína vegana de arveja. Después de entrenar, ayuda al músculo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
-"com": "¿Cuál es tu sabor favorito?"
-}
-]
-},
-{
-"fecha": "2026-12-15",
-"nombre": "Miércoles 15 de diciembre",
-"fl-ig": [
-{
 "t": "¿Dolor en las rodillas o las manos? — Serrapep Lapman Moria",
 "p": "Serrapep",
 "tipo": "Video",
@@ -1739,7 +1587,7 @@ window.SEMANAS = [
 "cod": "F3-R5",
 "et": "propio",
 "sub": false,
-"desc": "¿Buscás un colágeno fácil de tomar?\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Un mimo para tu piel, pelo y uñas.\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
 "com": "¿Cuál es tu paso favorito de la rutina de piel?"
 }
@@ -1776,85 +1624,89 @@ window.SEMANAS = [
 "cod": "F3-R5",
 "et": "propio",
 "sub": false,
-"desc": "¿Buscás un colágeno fácil de tomar?\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Un mimo para tu piel, pelo y uñas.\nViene en sticks bebibles. Ayuda a la elasticidad de la piel y a cuidar el pelo y las uñas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
 "com": "¿Cuál es tu paso favorito de la rutina de piel?"
 }
 ],
 "ns-ig": [
 {
-"t": "¿Qué es la histamina? — Gabriel Lapman · Flor de la V",
-"p": "Daozima",
+"t": "¿Por qué tomar un probiótico todos los días? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "M867",
-"et": "drive",
-"sub": false,
-"desc": "¿Qué es la histamina?\nEl Dr. Gabriel Lapman habla de Daozima.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
-"com": "¿Ya conocías la histamina?"
-},
-{
-"t": "¿Qué le pone Capristo a la pizza? — Satial · SQP (PNT nov.)",
-"p": "Satial",
-"tipo": "Video",
-"cod": "T13-R9",
+"cod": "V9-R9",
 "et": "mega",
 "sub": false,
-"desc": "¿Qué le pone Capristo a la pizza?\n¿Qué es Satial? Un polvo que se espolvorea sobre la comida. Satial Food tiene faseolamina (extracto de poroto blanco) y proteína vegetal: ayuda a disminuir la absorción de los carbohidratos del almidón.\nConseguí Satial en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
-"com": "¿Qué comida no puede faltar en tu fin de semana?"
+"desc": "¿Por qué tomar un probiótico todos los días?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Ya tomaste probióticos alguna vez?",
+"img": "semanas/V9-R9.jpg"
 },
 {
-"t": "¿Te levantás cansada aunque duermas bien? — Karina Ramírez · Desayuno Americano",
-"p": "Vitamet",
+"t": "Cómo no perder músculo después de los 40 — Muscari",
+"p": "Creatina HCL",
 "tipo": "Video",
-"cod": "M868",
+"cod": "M865",
 "et": "drive",
 "sub": false,
-"desc": "¿Te levantás cansada aunque duermas bien?\nKarina Ramírez habla de Vitamet en Desayuno Americano.\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Café o vitaminas?"
+"desc": "Cómo no perder músculo después de los 40\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Vos ya tomás creatina?"
+},
+{
+"t": "¿Comés bien y igual te sentís pesada? — Floragut B420 · Lapman y Moria",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "V25-R8",
+"et": "mega",
+"sub": false,
+"desc": "¿Comés bien y igual te sentís pesada?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Ya tomaste probióticos alguna vez?",
+"img": "semanas/V25-R8.jpg"
 }
 ],
 "ns-tt": [
 {
-"t": "¿Qué es la histamina? — Gabriel Lapman · Flor de la V",
-"p": "Daozima",
+"t": "¿Por qué tomar un probiótico todos los días? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "M867",
-"et": "drive",
-"sub": false,
-"desc": "¿Qué es la histamina?\nEl Dr. Gabriel Lapman habla de Daozima.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
-"com": "¿Ya conocías la histamina?"
-},
-{
-"t": "¿Qué le pone Capristo a la pizza? — Satial · SQP (PNT nov.)",
-"p": "Satial",
-"tipo": "Video",
-"cod": "T13-R9",
+"cod": "V9-R9",
 "et": "mega",
 "sub": false,
-"desc": "¿Qué le pone Capristo a la pizza?\n¿Qué es Satial? Un polvo que se espolvorea sobre la comida. Satial Food tiene faseolamina (extracto de poroto blanco) y proteína vegetal: ayuda a disminuir la absorción de los carbohidratos del almidón.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
-"com": "¿Qué comida no puede faltar en tu fin de semana?"
+"desc": "¿Por qué tomar un probiótico todos los días?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Ya tomaste probióticos alguna vez?",
+"img": "semanas/V9-R9.jpg"
 },
 {
-"t": "¿Te levantás cansada aunque duermas bien? — Karina Ramírez · Desayuno Americano",
-"p": "Vitamet",
+"t": "Cómo no perder músculo después de los 40 — Muscari",
+"p": "Creatina HCL",
 "tipo": "Video",
-"cod": "M868",
+"cod": "M865",
 "et": "drive",
 "sub": false,
-"desc": "¿Te levantás cansada aunque duermas bien?\nKarina Ramírez habla de Vitamet en Desayuno Americano.\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Café o vitaminas?"
+"desc": "Cómo no perder músculo después de los 40\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Vos ya tomás creatina?"
+},
+{
+"t": "¿Comés bien y igual te sentís pesada? — Floragut B420 · Lapman y Moria",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "V25-R8",
+"et": "mega",
+"sub": false,
+"desc": "¿Comés bien y igual te sentís pesada?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Ya tomaste probióticos alguna vez?",
+"img": "semanas/V25-R8.jpg"
 }
 ]
 },
 {
-"fecha": "2026-12-16",
-"nombre": "Jueves 16 de diciembre",
+"fecha": "2026-12-15",
+"nombre": "Miércoles 15 de diciembre",
 "fl-ig": [
 {
 "t": "¿Cómo dejar las inyecciones sin efecto rebote? — Floragut B420 · Dr. Gabriel Lapman",
@@ -1865,7 +1717,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Cómo dejar las inyecciones sin efecto rebote?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Qué querés saber de los probióticos?"
+"com": "¿Ya tomaste probióticos alguna vez?"
 },
 {
 "t": "La revolución de la creatina — AMPK Creatina HCL · Lapman (26 mil vistas)",
@@ -1876,7 +1728,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "La revolución de la creatina\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Polvo o cápsulas?"
+"com": "¿Vos ya tomás creatina?"
 },
 {
 "t": "¿Cambiás lo que comés y no ves resultados? — Metasitol RI · Lapman y Moria",
@@ -1885,7 +1737,7 @@ window.SEMANAS = [
 "cod": "S16-R5",
 "et": "mega",
 "sub": false,
-"desc": "¿Cambiás lo que comés y no ves resultados?\nEl Dr. Gabriel Lapman habla de Metasitol RI.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cambiás lo que comés y no ves resultados?\nEl Dr. Gabriel Lapman habla de Metasitol RI.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué te cuesta más: comer bien o moverte?"
 }
@@ -1900,7 +1752,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Cómo dejar las inyecciones sin efecto rebote?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Qué querés saber de los probióticos?"
+"com": "¿Ya tomaste probióticos alguna vez?"
 },
 {
 "t": "La revolución de la creatina — AMPK Creatina HCL · Lapman (26 mil vistas)",
@@ -1911,7 +1763,7 @@ window.SEMANAS = [
 "sub": false,
 "desc": "La revolución de la creatina\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Polvo o cápsulas?"
+"com": "¿Vos ya tomás creatina?"
 },
 {
 "t": "¿Cambiás lo que comés y no ves resultados? — Metasitol RI · Lapman y Moria",
@@ -1920,81 +1772,231 @@ window.SEMANAS = [
 "cod": "S16-R5",
 "et": "mega",
 "sub": false,
-"desc": "¿Cambiás lo que comés y no ves resultados?\nEl Dr. Gabriel Lapman habla de Metasitol RI.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cambiás lo que comés y no ves resultados?\nEl Dr. Gabriel Lapman habla de Metasitol RI.\n¿Qué es Metasitol RI? Combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa.\nAyuda a la respuesta a la insulina, junto con buena alimentación y movimiento.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Qué te cuesta más: comer bien o moverte?"
 }
 ],
 "ns-ig": [
 {
-"t": "El músculo, clave después de los 50 — AMPK Creatina HCL · Lapman en Primicias (12 mil vistas)",
-"p": "Creatina HCL",
+"t": "¿Qué es Floragut B420 y para qué ayuda? — Delfina Zimerman · Desayuno Americano",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "S23-R9",
-"et": "mega",
-"sub": false,
-"desc": "El músculo, clave después de los 50\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Polvo o cápsulas?"
-},
-{
-"t": "3 señales de que tu cuerpo está inflamado — Gabriel Lapman · Andino",
-"p": "Serrapep",
-"tipo": "Video",
-"cod": "M869",
+"cod": "M866",
 "et": "drive",
 "sub": false,
-"desc": "3 señales de que tu cuerpo está inflamado\nEl Dr. Gabriel Lapman habla de Serrapep en Andino.\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nConseguí Serrapep en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Dónde sentís más la inflamación?",
-"img": "semanas/M869.jpg"
+"desc": "¿Qué es Floragut B420 y para qué ayuda?\nDelfina Zimerman habla de Floragut B420 en Desayuno Americano.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué querés saber de los probióticos?"
 },
 {
-"t": "¿Para qué sirve el complejo b activo? — Vitamet",
-"p": "Vitamet",
+"t": "Cómo tomar bien un probiótico — Floragut B420 · Lapman y Moria",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "S33-R9",
+"cod": "V20-R8",
 "et": "mega",
 "sub": false,
-"desc": "¿Para qué sirve el complejo b activo?\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿A qué hora te baja la energía?"
+"desc": "Cómo tomar bien un probiótico\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué querés saber de los probióticos?",
+"img": "semanas/V20-R8.jpg"
+},
+{
+"t": "¿Qué es la histamina? — Gabriel Lapman · Flor de la V",
+"p": "Daozima",
+"tipo": "Video",
+"cod": "M867",
+"et": "drive",
+"sub": false,
+"desc": "¿Qué es la histamina?\nEl Dr. Gabriel Lapman habla de Daozima.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nConseguí Daozima en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
+"com": "¿Ya conocías la histamina?"
 }
 ],
 "ns-tt": [
 {
-"t": "El músculo, clave después de los 50 — AMPK Creatina HCL · Lapman en Primicias (12 mil vistas)",
-"p": "Creatina HCL",
+"t": "¿Qué es Floragut B420 y para qué ayuda? — Delfina Zimerman · Desayuno Americano",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "S23-R9",
-"et": "mega",
-"sub": false,
-"desc": "El músculo, clave después de los 50\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Polvo o cápsulas?"
-},
-{
-"t": "3 señales de que tu cuerpo está inflamado — Gabriel Lapman · Andino",
-"p": "Serrapep",
-"tipo": "Video",
-"cod": "M869",
+"cod": "M866",
 "et": "drive",
 "sub": false,
-"desc": "3 señales de que tu cuerpo está inflamado\nEl Dr. Gabriel Lapman habla de Serrapep en Andino.\nSerrapep es serrapeptasa, una enzima natural que ayuda al cuerpo en procesos inflamatorios y dolores.\n🩺 ¿Para quién puede ser una ayuda? (siempre con tu médico)\n• Dolores articulares: artrosis, artritis o fibromialgia\n• Recuperación de cirugías, golpes o lesiones\n• Inflamación después de entrenar\nCápsulas vegetales gastrorresistentes: se liberan en el intestino.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#serrapep #serrapeptasa #inflamacion #articulaciones #nutrisuple",
-"com": "¿Dónde sentís más la inflamación?",
-"img": "semanas/M869.jpg"
+"desc": "¿Qué es Floragut B420 y para qué ayuda?\nDelfina Zimerman habla de Floragut B420 en Desayuno Americano.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué querés saber de los probióticos?"
 },
 {
-"t": "¿Para qué sirve el complejo b activo? — Vitamet",
-"p": "Vitamet",
+"t": "Cómo tomar bien un probiótico — Floragut B420 · Lapman y Moria",
+"p": "Floragut B420",
 "tipo": "Video",
-"cod": "S33-R9",
+"cod": "V20-R8",
 "et": "mega",
 "sub": false,
-"desc": "¿Para qué sirve el complejo b activo?\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "Cómo tomar bien un probiótico\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué querés saber de los probióticos?",
+"img": "semanas/V20-R8.jpg"
+},
+{
+"t": "¿Qué es la histamina? — Gabriel Lapman · Flor de la V",
+"p": "Daozima",
+"tipo": "Video",
+"cod": "M867",
+"et": "drive",
+"sub": false,
+"desc": "¿Qué es la histamina?\nEl Dr. Gabriel Lapman habla de Daozima.\nDaozima aporta DAO, la enzima que ayuda a procesar la histamina de los alimentos.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #nutrisuple",
+"com": "¿Ya conocías la histamina?"
+}
+]
+},
+{
+"fecha": "2026-12-16",
+"nombre": "Jueves 16 de diciembre",
+"fl-ig": [
+{
+"t": "¿Te duele la cabeza después de comer? — Daozima · Dr. Gabriel Lapman",
+"p": "Daozima",
+"tipo": "Video",
+"cod": "V3-R5",
+"et": "mega",
+"sub": false,
+"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nConseguí Daozima en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #farmaland",
+"com": "¿Ya conocías la histamina?",
+"img": "semanas/V3-R5.jpg"
+},
+{
+"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "S34-R5",
+"et": "mega",
+"sub": false,
+"desc": "¿Tomás vitaminas b y seguís cansado?\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #farmaland",
+"com": "¿Café o vitaminas?"
+},
+{
+"t": "¿Por qué no todos envejecemos igual? — Telomerina NMN · Dr. Gabriel Lapman",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "S7-R4",
+"et": "mega",
+"sub": false,
+"desc": "¿Por qué no todos envejecemos igual?\nEl Dr. Gabriel Lapman habla de Telomerina.\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Qué querés saber de Telomerina?"
+}
+],
+"fl-tt": [
+{
+"t": "¿Te duele la cabeza después de comer? — Daozima · Dr. Gabriel Lapman",
+"p": "Daozima",
+"tipo": "Video",
+"cod": "V3-R5",
+"et": "mega",
+"sub": false,
+"desc": "¿Te duele la cabeza después de comer?\nEl Dr. Gabriel Lapman habla de Daozima.\nEs la enzima DAO en cápsula. Se toma 15 minutos antes de comidas con mucha histamina.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#daozima #histamina #dao #bienestar #farmaland",
+"com": "¿Ya conocías la histamina?",
+"img": "semanas/V3-R5.jpg"
+},
+{
+"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "S34-R5",
+"et": "mega",
+"sub": false,
+"desc": "¿Tomás vitaminas b y seguís cansado?\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #farmaland",
+"com": "¿Café o vitaminas?"
+},
+{
+"t": "¿Por qué no todos envejecemos igual? — Telomerina NMN · Dr. Gabriel Lapman",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "S7-R4",
+"et": "mega",
+"sub": false,
+"desc": "¿Por qué no todos envejecemos igual?\nEl Dr. Gabriel Lapman habla de Telomerina.\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Qué querés saber de Telomerina?"
+}
+],
+"ns-ig": [
+{
+"t": "Cómo bajar de peso después de los 40 — Delfina Zimerman · Primicias Ya",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "V13-R8",
+"et": "mega",
+"sub": false,
+"desc": "Cómo bajar de peso después de los 40\nDelfina Zimerman habla de Metasitol RI en Primicias Ya.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nConseguí Metasitol RI en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #nutrisuple",
+"com": "¿Qué te cuesta más: comer bien o moverte?",
+"img": "semanas/V13-R8.jpg"
+},
+{
+"t": "¿Te levantás cansada aunque duermas bien? — Karina Ramírez · Desayuno Americano",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "M868",
+"et": "drive",
+"sub": false,
+"desc": "¿Te levantás cansada aunque duermas bien?\nKarina Ramírez habla de Vitamet en Desayuno Americano.\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿A qué hora te baja la energía?"
+"com": "¿Ya tomás complejo B?"
+},
+{
+"t": "¿Por qué se te hincha la panza a la tarde? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "V23-R8",
+"et": "mega",
+"sub": false,
+"desc": "¿Por qué se te hincha la panza a la tarde?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué querés saber de los probióticos?",
+"img": "semanas/V23-R8.jpg"
+}
+],
+"ns-tt": [
+{
+"t": "Cómo bajar de peso después de los 40 — Delfina Zimerman · Primicias Ya",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "V13-R8",
+"et": "mega",
+"sub": false,
+"desc": "Cómo bajar de peso después de los 40\nDelfina Zimerman habla de Metasitol RI en Primicias Ya.\nMetasitol RI: inositoles + cromo + selenio + serrapeptasa, en cápsulas.\nAyuda a tu cuerpo a responder mejor a la insulina y a los picos de azúcar.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #nutrisuple",
+"com": "¿Qué te cuesta más: comer bien o moverte?",
+"img": "semanas/V13-R8.jpg"
+},
+{
+"t": "¿Te levantás cansada aunque duermas bien? — Karina Ramírez · Desayuno Americano",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "M868",
+"et": "drive",
+"sub": false,
+"desc": "¿Te levantás cansada aunque duermas bien?\nKarina Ramírez habla de Vitamet en Desayuno Americano.\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Ya tomás complejo B?"
+},
+{
+"t": "¿Por qué se te hincha la panza a la tarde? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "V23-R8",
+"et": "mega",
+"sub": false,
+"desc": "¿Por qué se te hincha la panza a la tarde?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué querés saber de los probióticos?",
+"img": "semanas/V23-R8.jpg"
 }
 ]
 },
@@ -2003,7 +2005,7 @@ window.SEMANAS = [
 "nombre": "Jueves 17 de diciembre",
 "fl-ig": [
 {
-"t": "¿Sos friolenta y se te cae el pelo? — Sele200 · Dr. Carlos Graschinsky (ADN Buena Salud, 22 mil likes)",
+"t": "¿Sos friolenta y se te cae el pelo? — Sele200 · Dr. Carlos Graschinsky",
 "p": "Sele200",
 "tipo": "Video",
 "cod": "S31",
@@ -2042,7 +2044,7 @@ window.SEMANAS = [
 ],
 "fl-tt": [
 {
-"t": "¿Sos friolenta y se te cae el pelo? — Sele200 · Dr. Carlos Graschinsky (ADN Buena Salud, 22 mil likes)",
+"t": "¿Sos friolenta y se te cae el pelo? — Sele200 · Dr. Carlos Graschinsky",
 "p": "Sele200",
 "tipo": "Video",
 "cod": "S31",
@@ -2081,6 +2083,18 @@ window.SEMANAS = [
 ],
 "ns-ig": [
 {
+"t": "¿Cómo dejar las inyecciones sin efecto rebote? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "N11",
+"et": "propio",
+"sub": false,
+"desc": "La alternativa natural a las inyecciones GLP-1 y su efecto rebote.\nEl Dr. Gabriel Lapman explica qué suplementos te pueden acompañar, siempre junto con alimentación, ejercicio y descanso:\n• Floragut B420: probiótico de uso diario que ayuda a la saciedad y a cuidar tu microbiota.\n• Metasitol RI: myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa. Ayuda a tu cuerpo a responder mejor a la insulina. Se toma 1 cápsula antes del almuerzo y otra antes de la cena.\nNo dejes ni cambies ningún tratamiento sin hablar con tu médico.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué te gustaría saber de Floragut B420 o Metasitol RI?",
+"img": "semanas/N11.jpg"
+},
+{
 "t": "¿Migraña después del vino o el chocolate? — Daozima · Dr. Gabriel Lapman",
 "p": "Daozima",
 "tipo": "Video",
@@ -2102,21 +2116,21 @@ window.SEMANAS = [
 "desc": "¿Qué le pone Capristo a la pizza, a la pasta y al postre?\nSatial. Se espolvorea sobre la comida y tiene faseolamina, que ayuda a reducir la absorción de los hidratos. Venta libre en farmacias.\nConseguí Satial en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
 "com": "¿Pizza o pasta?"
-},
-{
-"t": "¿Creatina para la memoria? — Gabriel Lapman · Con Carmen",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "V42",
-"et": "mega",
-"sub": false,
-"desc": "¿Creatina para la memoria?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL en Con Carmen.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Vos ya tomás creatina?",
-"img": "semanas/V42.jpg"
 }
 ],
 "ns-tt": [
+{
+"t": "¿Cómo dejar las inyecciones sin efecto rebote? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "N11",
+"et": "propio",
+"sub": false,
+"desc": "La alternativa natural a las inyecciones GLP-1 y su efecto rebote.\nEl Dr. Gabriel Lapman explica qué suplementos te pueden acompañar, siempre junto con alimentación, ejercicio y descanso:\n• Floragut B420: probiótico de uso diario que ayuda a la saciedad y a cuidar tu microbiota.\n• Metasitol RI: myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa. Ayuda a tu cuerpo a responder mejor a la insulina. Se toma 1 cápsula antes del almuerzo y otra antes de la cena.\nNo dejes ni cambies ningún tratamiento sin hablar con tu médico.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué te gustaría saber de Floragut B420 o Metasitol RI?",
+"img": "semanas/N11.jpg"
+},
 {
 "t": "¿Migraña después del vino o el chocolate? — Daozima · Dr. Gabriel Lapman",
 "p": "Daozima",
@@ -2139,18 +2153,6 @@ window.SEMANAS = [
 "desc": "¿Qué le pone Capristo a la pizza, a la pasta y al postre?\nSatial. Se espolvorea sobre la comida y tiene faseolamina, que ayuda a reducir la absorción de los hidratos. Venta libre en farmacias.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
 "com": "¿Pizza o pasta?"
-},
-{
-"t": "¿Creatina para la memoria? — Gabriel Lapman · Con Carmen",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "V42",
-"et": "mega",
-"sub": false,
-"desc": "¿Creatina para la memoria?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL en Con Carmen.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Vos ya tomás creatina?",
-"img": "semanas/V42.jpg"
 }
 ]
 },
@@ -2158,18 +2160,6 @@ window.SEMANAS = [
 "fecha": "2026-12-18",
 "nombre": "Viernes 18 de diciembre",
 "fl-ig": [
-{
-"t": "El secreto de Moria para envejecer bien — Telomerina",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "S4",
-"et": "mega",
-"sub": false,
-"desc": "Moria y el secreto para envejecer bien.\nTelomerina NAD+ ayuda a reponer el NAD+, la molécula de energía de las células que baja con los años. Ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Cómo querés sentirte con los años?",
-"img": "semanas/S4.jpg"
-},
 {
 "t": "¿Se puede llegar a los 100? — Telomerina · Delfi Zimerman y Moria",
 "p": "Telomerina",
@@ -2192,21 +2182,21 @@ window.SEMANAS = [
 "desc": "¿Comés pescado seguido?\nSi no, el Dr. Gabriel Lapman cuenta una opción.\nCapskrill: omega 3 de krill antártico (EPA y DHA unido a fosfolípidos) con astaxantina. Ayuda a la salud cardiovascular y cerebral.\nConseguí Capskrill en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#capskrill #omega3 #krill #corazon #farmaland",
 "com": "¿Cuántas veces por semana comés pescado?"
+},
+{
+"t": "Cómo cuidar tu piel después de los 40 — Goodskin · Delfi Zimerman",
+"p": "Goodskin",
+"tipo": "Video",
+"cod": "V35",
+"et": "mega",
+"sub": false,
+"desc": "Cómo cuidar tu piel después de los 40\nDelfina Zimerman habla de Goodskin.\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
+"com": "¿Cuál es tu paso favorito de la rutina de piel?",
+"img": "semanas/V35.jpg"
 }
 ],
 "fl-tt": [
-{
-"t": "El secreto de Moria para envejecer bien — Telomerina",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "S4",
-"et": "mega",
-"sub": false,
-"desc": "Moria y el secreto para envejecer bien.\nTelomerina NAD+ ayuda a reponer el NAD+, la molécula de energía de las células que baja con los años. Ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Cómo querés sentirte con los años?",
-"img": "semanas/S4.jpg"
-},
 {
 "t": "¿Se puede llegar a los 100? — Telomerina · Delfi Zimerman y Moria",
 "p": "Telomerina",
@@ -2229,9 +2219,33 @@ window.SEMANAS = [
 "desc": "¿Comés pescado seguido?\nSi no, el Dr. Gabriel Lapman cuenta una opción.\nCapskrill: omega 3 de krill antártico (EPA y DHA unido a fosfolípidos) con astaxantina. Ayuda a la salud cardiovascular y cerebral.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#capskrill #omega3 #krill #corazon #farmaland",
 "com": "¿Cuántas veces por semana comés pescado?"
+},
+{
+"t": "Cómo cuidar tu piel después de los 40 — Goodskin · Delfi Zimerman",
+"p": "Goodskin",
+"tipo": "Video",
+"cod": "V35",
+"et": "mega",
+"sub": false,
+"desc": "Cómo cuidar tu piel después de los 40\nDelfina Zimerman habla de Goodskin.\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
+"com": "¿Cuál es tu paso favorito de la rutina de piel?",
+"img": "semanas/V35.jpg"
 }
 ],
 "ns-ig": [
+{
+"t": "¿Creatina para la memoria? — Creatina HCL · Dr. Gabriel Lapman",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "V42",
+"et": "mega",
+"sub": false,
+"desc": "¿Creatina para la memoria?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Vos ya tomás creatina?",
+"img": "semanas/V42.jpg"
+},
 {
 "t": "¿Por qué tomar un probiótico todos los días? — Floragut B420 · Dr. Gabriel Lapman",
 "p": "Floragut B420",
@@ -2255,21 +2269,21 @@ window.SEMANAS = [
 "tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
 "com": "¿Cuál es tu sabor favorito?",
 "img": "semanas/A3.jpg"
-},
-{
-"t": "Delfi en Lape con Creatina HCL AMPK - Qué dice la evidencia",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "V8",
-"et": "mega",
-"sub": false,
-"desc": "¿Qué dice la evidencia sobre la creatina? Delfina Zimerman lo cuenta en Lape Club.\nAMPK Creatina HCL ayuda a la fuerza y la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Qué duda tenés sobre la creatina?",
-"img": "semanas/V8.jpg"
 }
 ],
 "ns-tt": [
+{
+"t": "¿Creatina para la memoria? — Creatina HCL · Dr. Gabriel Lapman",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "V42",
+"et": "mega",
+"sub": false,
+"desc": "¿Creatina para la memoria?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Vos ya tomás creatina?",
+"img": "semanas/V42.jpg"
+},
 {
 "t": "¿Por qué tomar un probiótico todos los días? — Floragut B420 · Dr. Gabriel Lapman",
 "p": "Floragut B420",
@@ -2293,18 +2307,6 @@ window.SEMANAS = [
 "tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
 "com": "¿Cuál es tu sabor favorito?",
 "img": "semanas/A3.jpg"
-},
-{
-"t": "Delfi en Lape con Creatina HCL AMPK - Qué dice la evidencia",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "V8",
-"et": "mega",
-"sub": false,
-"desc": "¿Qué dice la evidencia sobre la creatina? Delfina Zimerman lo cuenta en Lape Club.\nAMPK Creatina HCL ayuda a la fuerza y la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Qué duda tenés sobre la creatina?",
-"img": "semanas/V8.jpg"
 }
 ]
 }
