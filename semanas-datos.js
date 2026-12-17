@@ -825,7 +825,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Creatina para el cerebro?\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Vos ya tomás creatina?"
+"com": "¿Vos ya tomás creatina?",
+"vid": "semanas/L22.mp4",
+"img": "semanas/L22.jpg"
 },
 {
 "t": "¿Cómo cuidar tu peso desde el intestino? — Floragut B420",
@@ -836,7 +838,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Cómo cuidar tu peso desde el intestino?\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nConseguí Floragut B420 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Ya tomaste probióticos alguna vez?"
+"com": "¿Ya tomaste probióticos alguna vez?",
+"vid": "semanas/L3.mp4",
+"img": "semanas/L3.jpg"
 },
 {
 "t": "¿Se puede envejecer de otra manera? — Telomerina",
@@ -847,7 +851,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Se puede envejecer de otra manera?\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Ya conocías el NAD+?"
+"com": "¿Ya conocías el NAD+?",
+"vid": "semanas/L51.mp4",
+"img": "semanas/L51.jpg"
 }
 ],
 "fl-tt": [
@@ -860,7 +866,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Creatina para el cerebro?\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Vos ya tomás creatina?"
+"com": "¿Vos ya tomás creatina?",
+"vid": "semanas/L22.mp4",
+"img": "semanas/L22.jpg"
 },
 {
 "t": "¿Cómo cuidar tu peso desde el intestino? — Floragut B420",
@@ -871,7 +879,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Cómo cuidar tu peso desde el intestino?\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Ya tomaste probióticos alguna vez?"
+"com": "¿Ya tomaste probióticos alguna vez?",
+"vid": "semanas/L3.mp4",
+"img": "semanas/L3.jpg"
 },
 {
 "t": "¿Se puede envejecer de otra manera? — Telomerina",
@@ -882,7 +892,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Se puede envejecer de otra manera?\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Ya conocías el NAD+?"
+"com": "¿Ya conocías el NAD+?",
+"vid": "semanas/L51.mp4",
+"img": "semanas/L51.jpg"
 }
 ],
 "ns-ig": [
@@ -895,7 +907,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿El intestino influye en tu peso?\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué comida te cae más pesada?"
+"com": "¿Qué comida te cae más pesada?",
+"vid": "semanas/L1.mp4",
+"img": "semanas/L1.jpg"
 },
 {
 "t": "¿Qué creatina se absorbe más rápido? — Creatina HCL",
@@ -906,7 +920,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Qué creatina se absorbe más rápido?\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Polvo o cápsulas?"
+"com": "¿Polvo o cápsulas?",
+"vid": "semanas/L23.mp4",
+"img": "semanas/L23.jpg"
 },
 {
 "t": "¿Por qué el selenio cuida tu tiroides? — Sele200 · Dr. Carlos Graschinsky",
@@ -917,7 +933,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Por qué el selenio cuida tu tiroides?\nEl Dr. Carlos Graschinsky habla de Sele200.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nConseguí Sele200 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#sele200 #selenio #minerales #bienestar #nutrisuple",
-"com": "¿Ya conocías el selenio?"
+"com": "¿Ya conocías el selenio?",
+"vid": "semanas/L163.mp4",
+"img": "semanas/L163.jpg"
 }
 ],
 "ns-tt": [
@@ -930,7 +948,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿El intestino influye en tu peso?\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué comida te cae más pesada?"
+"com": "¿Qué comida te cae más pesada?",
+"vid": "semanas/L1.mp4",
+"img": "semanas/L1.jpg"
 },
 {
 "t": "¿Qué creatina se absorbe más rápido? — Creatina HCL",
@@ -941,7 +961,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Qué creatina se absorbe más rápido?\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Polvo o cápsulas?"
+"com": "¿Polvo o cápsulas?",
+"vid": "semanas/L23.mp4",
+"img": "semanas/L23.jpg"
 },
 {
 "t": "¿Por qué el selenio cuida tu tiroides? — Sele200 · Dr. Carlos Graschinsky",
@@ -952,7 +974,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Por qué el selenio cuida tu tiroides?\nEl Dr. Carlos Graschinsky habla de Sele200.\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#sele200 #selenio #minerales #bienestar #nutrisuple",
-"com": "¿Ya conocías el selenio?"
+"com": "¿Ya conocías el selenio?",
+"vid": "semanas/L163.mp4",
+"img": "semanas/L163.jpg"
 }
 ]
 },
@@ -969,7 +993,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Para qué sirve floragut b420?\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Qué querés saber de los probióticos?"
+"com": "¿Qué querés saber de los probióticos?",
+"vid": "semanas/L4.mp4",
+"img": "semanas/L4.jpg"
 },
 {
 "t": "¿Pasaste los 60 y querés cuidar tu piel? — Goodskin",
@@ -980,7 +1006,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Pasaste los 60 y querés cuidar tu piel?\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Cuál es tu paso favorito de la rutina de piel?"
+"com": "¿Cuál es tu paso favorito de la rutina de piel?",
+"vid": "semanas/L80.mp4",
+"img": "semanas/L80.jpg"
 },
 {
 "t": "¿La creatina es solo para levantar pesas? — Creatina HCL · Lic. Andrea Purita",
@@ -991,7 +1019,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿La creatina es solo para levantar pesas?\nLa nutricionista Andrea Purita habla de AMPK Creatina HCL.\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Cuántas veces por semana entrenás?"
+"com": "¿Cuántas veces por semana entrenás?",
+"vid": "semanas/L25.mp4",
+"img": "semanas/L25.jpg"
 }
 ],
 "fl-tt": [
@@ -1004,7 +1034,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Para qué sirve floragut b420?\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Qué querés saber de los probióticos?"
+"com": "¿Qué querés saber de los probióticos?",
+"vid": "semanas/L4.mp4",
+"img": "semanas/L4.jpg"
 },
 {
 "t": "¿Pasaste los 60 y querés cuidar tu piel? — Goodskin",
@@ -1015,7 +1047,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Pasaste los 60 y querés cuidar tu piel?\nColágeno marino bebible: se toma directo del stick o en un vasito de agua. Ayuda a la elasticidad de la piel.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
-"com": "¿Cuál es tu paso favorito de la rutina de piel?"
+"com": "¿Cuál es tu paso favorito de la rutina de piel?",
+"vid": "semanas/L80.mp4",
+"img": "semanas/L80.jpg"
 },
 {
 "t": "¿La creatina es solo para levantar pesas? — Creatina HCL · Lic. Andrea Purita",
@@ -1026,7 +1060,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿La creatina es solo para levantar pesas?\nLa nutricionista Andrea Purita habla de AMPK Creatina HCL.\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Cuántas veces por semana entrenás?"
+"com": "¿Cuántas veces por semana entrenás?",
+"vid": "semanas/L25.mp4",
+"img": "semanas/L25.jpg"
 }
 ],
 "ns-ig": [
@@ -1039,7 +1075,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Un probiótico puede ayudar a bajar grasa?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Ya tomaste probióticos alguna vez?"
+"com": "¿Ya tomaste probióticos alguna vez?",
+"vid": "semanas/L2.mp4",
+"img": "semanas/L2.jpg"
 },
 {
 "t": "¿La creatina es solo para el gym? — AMPK Creatina HCL · Dr. Gabriel Lapman",
@@ -1062,7 +1100,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Cómo levantar tu estado de ánimo?\n¿Qué es Activament? Aporta 5-HTP (L-5-hidroxitriptófano), el precursor de la serotonina, la molécula que tu cuerpo usa para el ánimo y el descanso.\nConseguí Activament 5-HTP en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#activament #5htp #serotonina #bienestar #nutrisuple",
-"com": "¿Cómo dormiste anoche?"
+"com": "¿Cómo dormiste anoche?",
+"vid": "semanas/L52.mp4",
+"img": "semanas/L52.jpg"
 }
 ],
 "ns-tt": [
@@ -1075,7 +1115,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Un probiótico puede ayudar a bajar grasa?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Ya tomaste probióticos alguna vez?"
+"com": "¿Ya tomaste probióticos alguna vez?",
+"vid": "semanas/L2.mp4",
+"img": "semanas/L2.jpg"
 },
 {
 "t": "¿La creatina es solo para el gym? — AMPK Creatina HCL · Dr. Gabriel Lapman",
@@ -1098,7 +1140,9 @@ window.SEMANAS = [
 "sub": false,
 "desc": "¿Cómo levantar tu estado de ánimo?\n¿Qué es Activament? Aporta 5-HTP (L-5-hidroxitriptófano), el precursor de la serotonina, la molécula que tu cuerpo usa para el ánimo y el descanso.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#activament #5htp #serotonina #bienestar #nutrisuple",
-"com": "¿Cómo dormiste anoche?"
+"com": "¿Cómo dormiste anoche?",
+"vid": "semanas/L52.mp4",
+"img": "semanas/L52.jpg"
 }
 ]
 }
