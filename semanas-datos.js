@@ -425,6 +425,7 @@ window.SEMANAS = [
 "desc": "¿En la menopausia te cuesta bajar la panza o tenés más antojos?\nCon los cambios hormonales puede aparecer resistencia a la insulina.\nMetasitol RI combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa. Ayuda a tu cuerpo a responder mejor a la insulina.\nConseguí Metasitol RI en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Te pasa más desde la menopausia?",
+"vid": "semanas/S1.mp4",
 "img": "semanas/S1.jpg"
 },
 {
@@ -451,6 +452,7 @@ window.SEMANAS = [
 "desc": "¿En la menopausia te cuesta bajar la panza o tenés más antojos?\nCon los cambios hormonales puede aparecer resistencia a la insulina.\nMetasitol RI combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa. Ayuda a tu cuerpo a responder mejor a la insulina.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Te pasa más desde la menopausia?",
+"vid": "semanas/S1.mp4",
 "img": "semanas/S1.jpg"
 }
 ],
@@ -464,7 +466,9 @@ window.SEMANAS = [
 "sub": true,
 "desc": "¿La creatina te cae mal? No es tu culpa.\nEl Dr. Milton Dan explica por qué la creatina monohidrato puede dar hinchazón o malestar, y qué alternativa hay.\nAMPK Creatina HCL es creatina clorhidrato: más soluble y mejor tolerada, en cápsulas de 750 mg.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Te pasó alguna vez?"
+"com": "¿Te pasó alguna vez?",
+"vid": "semanas/S26.mp4",
+"img": "semanas/S26.jpg"
 },
 {
 "t": "La que toman Moria y Graciela Alfano — Telomerina NMN",
@@ -490,6 +494,7 @@ window.SEMANAS = [
 "desc": "¿En la menopausia te cuesta bajar la panza o tenés más antojos?\nCon los cambios hormonales puede aparecer resistencia a la insulina.\nMetasitol RI combina myo-inositol y D-chiro-inositol (40:1) con cromo, selenio y serrapeptasa. Ayuda a tu cuerpo a responder mejor a la insulina.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#metasitol #metabolismo #insulina #bienestar #farmaland",
 "com": "¿Te pasa más desde la menopausia?",
+"vid": "semanas/S1.mp4",
 "img": "semanas/S1.jpg"
 }
 ]
@@ -676,6 +681,7 @@ window.SEMANAS = [
 "desc": "Moria y el secreto para envejecer bien.\nTelomerina NAD+ ayuda a reponer el NAD+, la molécula de energía de las células que baja con los años. Ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
 "com": "¿Cómo querés sentirte con los años?",
+"vid": "semanas/S4.mp4",
 "img": "semanas/S4.jpg"
 },
 {
@@ -688,6 +694,7 @@ window.SEMANAS = [
 "desc": "¿Conocés el omega 3 del krill?\nEl Dr. Gabriel Lapman explica qué tiene de distinto.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nConseguí Capskrill en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#capskrill #omega3 #krill #corazon #farmaland",
 "com": "¿Ya conocías el krill?",
+"vid": "semanas/S2.mp4",
 "img": "semanas/S2.jpg"
 },
 {
@@ -714,6 +721,7 @@ window.SEMANAS = [
 "desc": "Moria y el secreto para envejecer bien.\nTelomerina NAD+ ayuda a reponer el NAD+, la molécula de energía de las células que baja con los años. Ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#telomerina #nad #energia #longevidad #farmaland",
 "com": "¿Cómo querés sentirte con los años?",
+"vid": "semanas/S4.mp4",
 "img": "semanas/S4.jpg"
 },
 {
@@ -726,6 +734,7 @@ window.SEMANAS = [
 "desc": "¿Conocés el omega 3 del krill?\nEl Dr. Gabriel Lapman explica qué tiene de distinto.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#capskrill #omega3 #krill #corazon #farmaland",
 "com": "¿Ya conocías el krill?",
+"vid": "semanas/S2.mp4",
 "img": "semanas/S2.jpg"
 },
 {
@@ -751,7 +760,9 @@ window.SEMANAS = [
 "sub": true,
 "desc": "¿Tomás vitaminas B y seguís cansado?\nEl Dr. Gabriel Lapman explica por qué Vitamet no es un complejo B común: trae las vitaminas activas, que el cuerpo aprovecha mejor.\nAyuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Te pasó alguna vez?"
+"com": "¿Te pasó alguna vez?",
+"vid": "semanas/S34.mp4",
+"img": "semanas/S34.jpg"
 },
 {
 "t": "¿Cómo no perder músculo después de los 40? — AMPK Creatina HCL · Dr. Gabriel Lapman",
@@ -760,9 +771,11 @@ window.SEMANAS = [
 "cod": "S35",
 "et": "mega",
 "sub": true,
-"desc": "¿Cómo no perder músculo después de los 40?\nEl Dr. Gabriel Lapman explica que el músculo es el órgano de la longevidad: ejercicio de fuerza, proteína de calidad y AMPK Creatina HCL.\nAyuda a la fuerza, a la memoria y a cuidar el músculo. En cápsulas de 750 mg, sin dosis de carga. No genera retención de líquidos ni malestar estomacal.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cómo no perder músculo después de los 40?\nEl Dr. Gabriel Lapman explica que el músculo es el órgano de la longevidad: ejercicio de fuerza, proteína de calidad y AMPK Creatina HCL.\nAyuda a la fuerza, a la memoria y a cuidar el músculo. En cápsulas de 750 mg, sin dosis de carga.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Vos ya entrenás fuerza?"
+"com": "¿Vos ya entrenás fuerza?",
+"vid": "semanas/S35.mp4",
+"img": "semanas/S35.jpg"
 }
 ],
 "ns-tt": [
@@ -775,7 +788,9 @@ window.SEMANAS = [
 "sub": true,
 "desc": "¿Tomás vitaminas B y seguís cansado?\nEl Dr. Gabriel Lapman explica por qué Vitamet no es un complejo B común: trae las vitaminas activas, que el cuerpo aprovecha mejor.\nAyuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Te pasó alguna vez?"
+"com": "¿Te pasó alguna vez?",
+"vid": "semanas/S34.mp4",
+"img": "semanas/S34.jpg"
 },
 {
 "t": "¿Cómo no perder músculo después de los 40? — AMPK Creatina HCL · Dr. Gabriel Lapman",
@@ -784,9 +799,11 @@ window.SEMANAS = [
 "cod": "S35",
 "et": "mega",
 "sub": true,
-"desc": "¿Cómo no perder músculo después de los 40?\nEl Dr. Gabriel Lapman explica que el músculo es el órgano de la longevidad: ejercicio de fuerza, proteína de calidad y AMPK Creatina HCL.\nAyuda a la fuerza, a la memoria y a cuidar el músculo. En cápsulas de 750 mg, sin dosis de carga. No genera retención de líquidos ni malestar estomacal.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"desc": "¿Cómo no perder músculo después de los 40?\nEl Dr. Gabriel Lapman explica que el músculo es el órgano de la longevidad: ejercicio de fuerza, proteína de calidad y AMPK Creatina HCL.\nAyuda a la fuerza, a la memoria y a cuidar el músculo. En cápsulas de 750 mg, sin dosis de carga.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Vos ya entrenás fuerza?"
+"com": "¿Vos ya entrenás fuerza?",
+"vid": "semanas/S35.mp4",
+"img": "semanas/S35.jpg"
 }
 ]
 },
@@ -1090,7 +1107,9 @@ window.SEMANAS = [
 "sub": true,
 "desc": "¿Por qué la creatina HCL?\nGuillermo Andino conversa con el Dr. Gabriel Lapman sobre las formas de creatina.\nAMPK Creatina HCL es creatina clorhidrato, 7 veces más concentrada: ayuda a la fuerza, el rendimiento, la recuperación, la memoria y la concentración. Sin fase de carga, una cápsula de 750 mg.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Ya conocías la creatina HCL?"
+"com": "¿Ya conocías la creatina HCL?",
+"vid": "semanas/S19.mp4",
+"img": "semanas/S19.jpg"
 },
 {
 "t": "¿Te cae pesada la comida a partir de los 40? — Digecaps · Dr. Milton Dan",
@@ -1129,7 +1148,9 @@ window.SEMANAS = [
 "sub": true,
 "desc": "¿Por qué la creatina HCL?\nGuillermo Andino conversa con el Dr. Gabriel Lapman sobre las formas de creatina.\nAMPK Creatina HCL es creatina clorhidrato, 7 veces más concentrada: ayuda a la fuerza, el rendimiento, la recuperación, la memoria y la concentración. Sin fase de carga, una cápsula de 750 mg.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿Ya conocías la creatina HCL?"
+"com": "¿Ya conocías la creatina HCL?",
+"vid": "semanas/S19.mp4",
+"img": "semanas/S19.jpg"
 },
 {
 "t": "¿Te cae pesada la comida a partir de los 40? — Digecaps · Dr. Milton Dan",
@@ -1253,7 +1274,9 @@ window.SEMANAS = [
 "sub": true,
 "desc": "¿Cansado y sin energía?\nEl Dr. Gabriel Lapman explica qué te puede estar faltando.\nVitamet es un complejo B con vitaminas activas (B2, B6, B9 y B12). Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Te pasa seguido?"
+"com": "¿Te pasa seguido?",
+"vid": "semanas/S32.mp4",
+"img": "semanas/S32.jpg"
 },
 {
 "t": "¿El intestino influye en tu peso? — Floragut B420",
@@ -1292,7 +1315,9 @@ window.SEMANAS = [
 "sub": true,
 "desc": "¿Cansado y sin energía?\nEl Dr. Gabriel Lapman explica qué te puede estar faltando.\nVitamet es un complejo B con vitaminas activas (B2, B6, B9 y B12). Ayuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Te pasa seguido?"
+"com": "¿Te pasa seguido?",
+"vid": "semanas/S32.mp4",
+"img": "semanas/S32.jpg"
 },
 {
 "t": "¿Sabías que 8 de cada 10 migrañas vienen de la comida? — Daozima",
@@ -1325,28 +1350,6 @@ window.SEMANAS = [
 "com": "¿Cuál es tu sabor favorito?",
 "vid": "semanas/X1.mp4",
 "img": "semanas/X1.jpg"
-},
-{
-"t": "¿La creatina te hincha? probá la hcl en cápsulas — AMPK Creatina HCL · Dr. Gabriel Lapman",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "S36",
-"et": "mega",
-"sub": false,
-"desc": "¿La creatina te hincha?\nEl Dr. Gabriel Lapman cuenta la diferencia: la monohidratada es como una carreta y la HCL, un avión supersónico.\nAMPK Creatina HCL en cápsulas: 2 antes de entrenar o a la mañana. No genera retención de líquidos ni malestar estomacal.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Polvo o cápsulas?"
-},
-{
-"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
-"p": "Vitamet",
-"tipo": "Video",
-"cod": "S34",
-"et": "mega",
-"sub": false,
-"desc": "¿Tomás vitaminas b y seguís cansado?\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #farmaland",
-"com": "¿Ya tomás complejo B?"
 }
 ],
 "fl-tt": [
@@ -1362,28 +1365,6 @@ window.SEMANAS = [
 "com": "¿Cuál es tu sabor favorito?",
 "vid": "semanas/X1.mp4",
 "img": "semanas/X1.jpg"
-},
-{
-"t": "¿La creatina te hincha? probá la hcl en cápsulas — AMPK Creatina HCL · Dr. Gabriel Lapman",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "S36",
-"et": "mega",
-"sub": false,
-"desc": "¿La creatina te hincha?\nEl Dr. Gabriel Lapman cuenta la diferencia: la monohidratada es como una carreta y la HCL, un avión supersónico.\nAMPK Creatina HCL en cápsulas: 2 antes de entrenar o a la mañana. No genera retención de líquidos ni malestar estomacal.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Polvo o cápsulas?"
-},
-{
-"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
-"p": "Vitamet",
-"tipo": "Video",
-"cod": "S34",
-"et": "mega",
-"sub": false,
-"desc": "¿Tomás vitaminas B y seguís cansado?\nEl Dr. Gabriel Lapman explica por qué Vitamet no es un complejo B común: trae las vitaminas activas, que el cuerpo aprovecha mejor.\nAyuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
-"com": "¿Te pasó alguna vez?"
 }
 ],
 "ns-ig": [
@@ -1466,349 +1447,55 @@ window.SEMANAS = [
 "com": "¿Ya conocías las enzimas digestivas?",
 "vid": "semanas/X4.mp4",
 "img": "semanas/X4.jpg"
-},
-{
-"t": "¿El intestino influye en tu peso? — Floragut B420",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "L1",
-"et": "mega",
-"sub": false,
-"desc": "¿El intestino influye en tu peso?\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Ya tomaste probióticos alguna vez?",
-"vid": "semanas/L1.mp4",
-"img": "semanas/L1.jpg"
 }
 ]
 },
 {
 "fecha": "2026-12-24",
 "nombre": "Jueves 24 de diciembre",
-"fl-ig": [
-{
-"t": "¿La creatina es solo para levantar pesas? — Creatina HCL · Lic. Andrea Purita",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "L25",
-"et": "mega",
-"sub": false,
-"desc": "¿La creatina es solo para levantar pesas?\nLa nutricionista Andrea Purita habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Qué duda tenés sobre la creatina?",
-"vid": "semanas/L25.mp4",
-"img": "semanas/L25.jpg"
-},
-{
-"t": "¿A qué hora conviene tomar magnesio? — Quelat · Dr. Milton Dan",
-"p": "Quelat",
-"tipo": "Video",
-"cod": "L185",
-"et": "mega",
-"sub": false,
-"desc": "¿A qué hora conviene tomar magnesio?\nQuelat son minerales quelatados, una forma que el cuerpo absorbe mejor.\nConseguí Quelat en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#quelat #magnesio #minerales #bienestar #farmaland",
-"com": "¿Qué mineral tomás vos?",
-"vid": "semanas/L185.mp4",
-"img": "semanas/L185.jpg"
-},
-{
-"t": "¿Qué omega 3 toma el doctor? — Menacor · Dr. Gabriel Lapman",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "L149",
-"et": "mega",
-"sub": false,
-"desc": "¿Qué omega 3 toma el doctor?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Cuántas veces por semana comés pescado?",
-"vid": "semanas/L149.mp4",
-"img": "semanas/L149.jpg"
-}
-],
-"fl-tt": [
-{
-"t": "¿La creatina es solo para levantar pesas? — Creatina HCL · Lic. Andrea Purita",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "L25",
-"et": "mega",
-"sub": false,
-"desc": "¿La creatina es solo para levantar pesas?\nLa nutricionista Andrea Purita habla de AMPK Creatina HCL.\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Qué duda tenés sobre la creatina?",
-"vid": "semanas/L25.mp4",
-"img": "semanas/L25.jpg"
-},
-{
-"t": "¿A qué hora conviene tomar magnesio? — Quelat · Dr. Milton Dan",
-"p": "Quelat",
-"tipo": "Video",
-"cod": "L185",
-"et": "mega",
-"sub": false,
-"desc": "¿A qué hora conviene tomar magnesio?\nQuelat son minerales quelatados, una forma que el cuerpo absorbe mejor.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#quelat #magnesio #minerales #bienestar #farmaland",
-"com": "¿Qué mineral tomás vos?",
-"vid": "semanas/L185.mp4",
-"img": "semanas/L185.jpg"
-},
-{
-"t": "¿Qué omega 3 toma el doctor? — Menacor · Dr. Gabriel Lapman",
-"p": "Menacor",
-"tipo": "Video",
-"cod": "L149",
-"et": "mega",
-"sub": false,
-"desc": "¿Qué omega 3 toma el doctor?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
-"com": "¿Cuántas veces por semana comés pescado?",
-"vid": "semanas/L149.mp4",
-"img": "semanas/L149.jpg"
-}
-],
+"fl-ig": [],
+"fl-tt": [],
 "ns-ig": [
 {
-"t": "¿Un probiótico puede ayudar a bajar grasa? — Floragut B420 · Dr. Gabriel Lapman",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "L2",
-"et": "mega",
-"sub": false,
-"desc": "¿Un probiótico puede ayudar a bajar grasa?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué comida te cae más pesada?",
-"vid": "semanas/L2.mp4",
-"img": "semanas/L2.jpg"
-},
-{
-"t": "¿La creatina es solo para el gym? — AMPK Creatina HCL · Dr. Gabriel Lapman",
+"t": "¿Cómo seguir activo después de los 50? — Creatina HCL",
 "p": "Creatina HCL",
 "tipo": "Video",
-"cod": "S9",
+"cod": "L47",
 "et": "mega",
-"sub": false,
-"desc": "¿La creatina es solo para el gym?\nEl Dr. Gabriel Lapman explica por qué también se estudia para la fuerza, la energía y la memoria con los años.\nAMPK Creatina HCL es creatina clorhidrato en cápsulas de 750 mg: concentrada y sin fase de carga.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"sub": true,
+"desc": "¿Cómo seguir activo después de los 50?\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿La tomás para entrenar o para el día a día?",
-"img": "semanas/S9.jpg"
+"com": "¿Qué duda tenés sobre la creatina?",
+"vid": "semanas/L47.mp4",
+"img": "semanas/L47.jpg"
 },
 {
-"t": "¿Tu omega 3 te sirve de verdad? — Capskrill · Dr. Gabriel Lapman",
-"p": "Capskrill",
+"t": "La mamá de Wanda y su rutina en el gym — AMPK Protein y Creatina HCL · Nora",
+"p": "AMPK Protein",
 "tipo": "Video",
-"cod": "S2",
+"cod": "X5",
 "et": "mega",
-"sub": false,
-"desc": "¿Tu omega 3 te sirve de verdad?\nEl Dr. Gabriel Lapman habla de Capskrill.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nConseguí Capskrill en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#capskrill #omega3 #krill #corazon #nutrisuple",
-"com": "¿Comés pescado seguido?",
-"img": "semanas/S2.jpg"
+"sub": true,
+"desc": "La mamá de Wanda y su rutina en el gym\nNora habla de AMPK Protein.\nProteína vegana de arveja. Después de entrenar, ayuda al músculo.\nConseguí AMPK Protein en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#ampkprotein #proteinavegana #proteina #entrenamiento #nutrisuple",
+"com": "¿La tomás con agua o con leche?",
+"vid": "semanas/X5.mp4",
+"img": "semanas/X5.jpg"
 }
 ],
 "ns-tt": [
 {
-"t": "¿Un probiótico puede ayudar a bajar grasa? — Floragut B420 · Dr. Gabriel Lapman",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "L2",
-"et": "mega",
-"sub": false,
-"desc": "¿Un probiótico puede ayudar a bajar grasa?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
-"com": "¿Qué comida te cae más pesada?",
-"vid": "semanas/L2.mp4",
-"img": "semanas/L2.jpg"
-},
-{
-"t": "¿La creatina es solo para el gym? — AMPK Creatina HCL · Dr. Gabriel Lapman",
+"t": "¿Cómo seguir activo después de los 50? — Creatina HCL",
 "p": "Creatina HCL",
 "tipo": "Video",
-"cod": "S9",
+"cod": "L47",
 "et": "mega",
-"sub": false,
-"desc": "¿La creatina es solo para el gym?\nEl Dr. Gabriel Lapman explica por qué también se estudia para la fuerza, la energía y la memoria con los años.\nAMPK Creatina HCL es creatina clorhidrato en cápsulas de 750 mg: concentrada y sin fase de carga.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"sub": true,
+"desc": "¿Cómo seguir activo después de los 50?\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
-"com": "¿La tomás para entrenar o para el día a día?",
-"img": "semanas/S9.jpg"
-},
-{
-"t": "¿Tu omega 3 te sirve de verdad? — Capskrill · Dr. Gabriel Lapman",
-"p": "Capskrill",
-"tipo": "Video",
-"cod": "S2",
-"et": "mega",
-"sub": false,
-"desc": "¿Conocés el omega 3 del krill?\nEl Dr. Gabriel Lapman explica qué tiene de distinto.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#capskrill #omega3 #krill #corazon #farmaland",
-"com": "¿Ya conocías el krill?",
-"img": "semanas/S2.jpg"
-}
-]
-},
-{
-"fecha": "2026-12-25",
-"nombre": "Viernes 25 de diciembre",
-"fl-ig": [
-{
-"t": "¿Más fuerza y más energía después de los 40? — Creatina HCL",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "L26",
-"et": "mega",
-"sub": false,
-"desc": "¿Más fuerza y más energía después de los 40?\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Polvo o cápsulas?",
-"vid": "semanas/L26.mp4",
-"img": "semanas/L26.jpg"
-},
-{
-"t": "¿Ya probaste floragut b420? — Floragut B420",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "L6",
-"et": "mega",
-"sub": false,
-"desc": "¿Ya probaste floragut b420?\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Qué querés saber de los probióticos?",
-"vid": "semanas/L6.mp4",
-"img": "semanas/L6.jpg"
-},
-{
-"t": "¿Cuál es la molécula de la longevidad? — Telomerina",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "L54",
-"et": "mega",
-"sub": false,
-"desc": "¿Cuál es la molécula de la longevidad?\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Ya conocías el NAD+?",
-"vid": "semanas/L54.mp4",
-"img": "semanas/L54.jpg"
-}
-],
-"fl-tt": [
-{
-"t": "¿Más fuerza y más energía después de los 40? — Creatina HCL",
-"p": "Creatina HCL",
-"tipo": "Video",
-"cod": "L26",
-"et": "mega",
-"sub": false,
-"desc": "¿Más fuerza y más energía después de los 40?\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
-"com": "¿Polvo o cápsulas?",
-"vid": "semanas/L26.mp4",
-"img": "semanas/L26.jpg"
-},
-{
-"t": "¿Ya probaste floragut b420? — Floragut B420",
-"p": "Floragut B420",
-"tipo": "Video",
-"cod": "L6",
-"et": "mega",
-"sub": false,
-"desc": "¿Ya probaste floragut b420?\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#floragut #probioticos #microbiota #digestion #farmaland",
-"com": "¿Qué querés saber de los probióticos?",
-"vid": "semanas/L6.mp4",
-"img": "semanas/L6.jpg"
-},
-{
-"t": "¿Cuál es la molécula de la longevidad? — Telomerina",
-"p": "Telomerina",
-"tipo": "Video",
-"cod": "L54",
-"et": "mega",
-"sub": false,
-"desc": "¿Cuál es la molécula de la longevidad?\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#telomerina #nad #energia #longevidad #farmaland",
-"com": "¿Ya conocías el NAD+?",
-"vid": "semanas/L54.mp4",
-"img": "semanas/L54.jpg"
-}
-],
-"ns-ig": [
-{
-"t": "¿Cómo levantar tu estado de ánimo? — Activament · Dr. Milton Dan",
-"p": "Activament",
-"tipo": "Video",
-"cod": "L52",
-"et": "mega",
-"sub": false,
-"desc": "¿Cómo levantar tu estado de ánimo?\n¿Qué es Activament? Aporta 5-HTP (L-5-hidroxitriptófano), el precursor de la serotonina, la molécula que tu cuerpo usa para el ánimo y el descanso.\nConseguí Activament 5-HTP en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#activament #5htp #serotonina #bienestar #nutrisuple",
-"com": "¿Cómo dormiste anoche?",
-"vid": "semanas/L52.mp4",
-"img": "semanas/L52.jpg"
-},
-{
-"t": "¿Cansancio, frío y piel seca? — Sele200",
-"p": "Sele200",
-"tipo": "Video",
-"cod": "L164",
-"et": "mega",
-"sub": false,
-"desc": "¿Cansancio, frío y piel seca?\nAporta selenio, un mineral que ayuda al funcionamiento normal de la tiroides.\nConseguí Sele200 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #nutrisuple",
-"com": "¿Qué querés saber de este mineral?",
-"vid": "semanas/L164.mp4",
-"img": "semanas/L164.jpg"
-},
-{
-"t": "¿Se puede comer lo que te gusta y cuidarte? — Satial · Lic. Andrea Purita",
-"p": "Satial",
-"tipo": "Video",
-"cod": "S3",
-"et": "mega",
-"sub": false,
-"desc": "¿Se puede comer lo que te gusta y cuidarte?\nLa nutricionista Andrea Purita lo explica.\nSatial es un polvo que se espolvorea sobre la comida: faseolamina (extracto de poroto blanco) y proteína vegetal. Ayuda a disminuir la absorción de los carbohidratos de las harinas.\nConseguí Satial en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
-"com": "¿Pizza o pasta?",
-"img": "semanas/S3.jpg"
-}
-],
-"ns-tt": [
-{
-"t": "¿Cómo levantar tu estado de ánimo? — Activament · Dr. Milton Dan",
-"p": "Activament",
-"tipo": "Video",
-"cod": "L52",
-"et": "mega",
-"sub": false,
-"desc": "¿Cómo levantar tu estado de ánimo?\n¿Qué es Activament? Aporta 5-HTP (L-5-hidroxitriptófano), el precursor de la serotonina, la molécula que tu cuerpo usa para el ánimo y el descanso.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#activament #5htp #serotonina #bienestar #nutrisuple",
-"com": "¿Cómo dormiste anoche?",
-"vid": "semanas/L52.mp4",
-"img": "semanas/L52.jpg"
-},
-{
-"t": "¿Cansancio, frío y piel seca? — Sele200",
-"p": "Sele200",
-"tipo": "Video",
-"cod": "L164",
-"et": "mega",
-"sub": false,
-"desc": "¿Cansancio, frío y piel seca?\nAporta selenio, un mineral que ayuda al funcionamiento normal de la tiroides.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#sele200 #selenio #minerales #bienestar #nutrisuple",
-"com": "¿Qué querés saber de este mineral?",
-"vid": "semanas/L164.mp4",
-"img": "semanas/L164.jpg"
-},
-{
-"t": "¿Se puede comer lo que te gusta y cuidarte? — Satial · Lic. Andrea Purita",
-"p": "Satial",
-"tipo": "Video",
-"cod": "S3",
-"et": "mega",
-"sub": false,
-"desc": "¿Se puede comer lo que te gusta y cuidarte?\nLa nutricionista Andrea Purita lo explica.\nSatial es un polvo que se espolvorea sobre la comida: faseolamina (extracto de poroto blanco) y proteína vegetal. Ayuda a disminuir la absorción de los carbohidratos de las harinas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
-"tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
-"com": "¿Pizza o pasta?",
-"img": "semanas/S3.jpg"
+"com": "¿Qué duda tenés sobre la creatina?",
+"vid": "semanas/L47.mp4",
+"img": "semanas/L47.jpg"
 }
 ]
 }
@@ -1882,6 +1569,959 @@ window.SEMANAS = [
 "pantalla": "",
 "desc": "Las proteínas AMPK, juntas.\nProteína vegana, 0 g de azúcar.\nConseguilo en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
 "tags": "#ampk #proteina #proteinavegana #entrenamiento #nutrisuple"
+}
+]
+},
+{
+"lunes": "2026-12-28",
+"dias": [
+{
+"fecha": "2026-12-28",
+"nombre": "Lunes 28 de diciembre",
+"fl-ig": [
+{
+"t": "¿La creatina te hincha? probá la hcl en cápsulas — AMPK Creatina HCL · Dr. Gabriel Lapman",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "S36",
+"et": "mega",
+"sub": false,
+"desc": "¿La creatina te hincha?\nEl Dr. Gabriel Lapman cuenta la diferencia: la monohidratada es como una carreta y la HCL, un avión supersónico.\nAMPK Creatina HCL en cápsulas: 2 antes de entrenar o a la mañana.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
+"com": "¿Polvo o cápsulas?",
+"vid": "semanas/S36.mp4",
+"img": "semanas/S36.jpg"
+},
+{
+"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "S34",
+"et": "mega",
+"sub": false,
+"desc": "¿Tomás vitaminas b y seguís cansado?\nEl Dr. Gabriel Lapman habla de Vitamet.\nVitamet es un complejo B con vitaminas activas. Ayuda a la energía y a tener menos cansancio.\nConseguí Vitamet en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #farmaland",
+"com": "¿Ya tomás complejo B?",
+"vid": "semanas/S34.mp4",
+"img": "semanas/S34.jpg"
+},
+{
+"t": "¿A qué hora conviene tomar magnesio? — Quelat · Dr. Milton Dan",
+"p": "Quelat",
+"tipo": "Video",
+"cod": "L185",
+"et": "mega",
+"sub": false,
+"desc": "¿A qué hora conviene tomar magnesio?\nQuelat son minerales quelatados, una forma que el cuerpo absorbe mejor.\nConseguí Quelat en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#quelat #magnesio #minerales #bienestar #farmaland",
+"com": "¿Qué mineral tomás vos?",
+"vid": "semanas/L185.mp4",
+"img": "semanas/L185.jpg"
+}
+],
+"fl-tt": [
+{
+"t": "¿La creatina te hincha? probá la hcl en cápsulas — AMPK Creatina HCL · Dr. Gabriel Lapman",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "S36",
+"et": "mega",
+"sub": false,
+"desc": "¿La creatina te hincha?\nEl Dr. Gabriel Lapman cuenta la diferencia: la monohidratada es como una carreta y la HCL, un avión supersónico.\nAMPK Creatina HCL en cápsulas: 2 antes de entrenar o a la mañana.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
+"com": "¿Polvo o cápsulas?",
+"vid": "semanas/S36.mp4",
+"img": "semanas/S36.jpg"
+},
+{
+"t": "¿Tomás vitaminas b y seguís cansado? — Vitamet · Dr. Gabriel Lapman",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "S34",
+"et": "mega",
+"sub": false,
+"desc": "¿Tomás vitaminas B y seguís cansado?\nEl Dr. Gabriel Lapman explica por qué Vitamet no es un complejo B común: trae las vitaminas activas, que el cuerpo aprovecha mejor.\nAyuda a la energía y a tener menos cansancio.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Te pasó alguna vez?",
+"vid": "semanas/S34.mp4",
+"img": "semanas/S34.jpg"
+},
+{
+"t": "¿A qué hora conviene tomar magnesio? — Quelat · Dr. Milton Dan",
+"p": "Quelat",
+"tipo": "Video",
+"cod": "L185",
+"et": "mega",
+"sub": false,
+"desc": "¿A qué hora conviene tomar magnesio?\nQuelat son minerales quelatados, una forma que el cuerpo absorbe mejor.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#quelat #magnesio #minerales #bienestar #farmaland",
+"com": "¿Qué mineral tomás vos?",
+"vid": "semanas/L185.mp4",
+"img": "semanas/L185.jpg"
+}
+],
+"ns-ig": [
+{
+"t": "¿Tu omega 3 te sirve de verdad? — Capskrill · Dr. Gabriel Lapman",
+"p": "Capskrill",
+"tipo": "Video",
+"cod": "S2",
+"et": "mega",
+"sub": false,
+"desc": "¿Tu omega 3 te sirve de verdad?\nEl Dr. Gabriel Lapman habla de Capskrill.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nConseguí Capskrill en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#capskrill #omega3 #krill #corazon #nutrisuple",
+"com": "¿Comés pescado seguido?",
+"vid": "semanas/S2.mp4",
+"img": "semanas/S2.jpg"
+},
+{
+"t": "¿Cómo levantar tu estado de ánimo? — Activament · Dr. Milton Dan",
+"p": "Activament",
+"tipo": "Video",
+"cod": "L52",
+"et": "mega",
+"sub": false,
+"desc": "¿Cómo levantar tu estado de ánimo?\n¿Qué es Activament? Aporta 5-HTP (L-5-hidroxitriptófano), el precursor de la serotonina, la molécula que tu cuerpo usa para el ánimo y el descanso.\nConseguí Activament 5-HTP en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#activament #5htp #serotonina #bienestar #nutrisuple",
+"com": "¿Cómo dormiste anoche?",
+"vid": "semanas/L52.mp4",
+"img": "semanas/L52.jpg"
+},
+{
+"t": "¿Cansancio, frío y piel seca? — Sele200",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "L164",
+"et": "mega",
+"sub": false,
+"desc": "¿Cansancio, frío y piel seca?\nAporta selenio, un mineral que ayuda al funcionamiento normal de la tiroides.\nConseguí Sele200 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #nutrisuple",
+"com": "¿Qué querés saber de este mineral?",
+"vid": "semanas/L164.mp4",
+"img": "semanas/L164.jpg"
+}
+],
+"ns-tt": [
+{
+"t": "¿Tu omega 3 te sirve de verdad? — Capskrill · Dr. Gabriel Lapman",
+"p": "Capskrill",
+"tipo": "Video",
+"cod": "S2",
+"et": "mega",
+"sub": false,
+"desc": "¿Conocés el omega 3 del krill?\nEl Dr. Gabriel Lapman explica qué tiene de distinto.\nCapskrill es aceite de krill antártico: omega 3 (EPA y DHA) unido a fosfolípidos, más astaxantina, un antioxidante natural. Ayuda a la salud del corazón y del cerebro.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#capskrill #omega3 #krill #corazon #farmaland",
+"com": "¿Ya conocías el krill?",
+"vid": "semanas/S2.mp4",
+"img": "semanas/S2.jpg"
+},
+{
+"t": "¿Cómo levantar tu estado de ánimo? — Activament · Dr. Milton Dan",
+"p": "Activament",
+"tipo": "Video",
+"cod": "L52",
+"et": "mega",
+"sub": false,
+"desc": "¿Cómo levantar tu estado de ánimo?\n¿Qué es Activament? Aporta 5-HTP (L-5-hidroxitriptófano), el precursor de la serotonina, la molécula que tu cuerpo usa para el ánimo y el descanso.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#activament #5htp #serotonina #bienestar #nutrisuple",
+"com": "¿Cómo dormiste anoche?",
+"vid": "semanas/L52.mp4",
+"img": "semanas/L52.jpg"
+},
+{
+"t": "¿Cansancio, frío y piel seca? — Sele200",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "L164",
+"et": "mega",
+"sub": false,
+"desc": "¿Cansancio, frío y piel seca?\nAporta selenio, un mineral que ayuda al funcionamiento normal de la tiroides.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #nutrisuple",
+"com": "¿Qué querés saber de este mineral?",
+"vid": "semanas/L164.mp4",
+"img": "semanas/L164.jpg"
+},
+{
+"t": "¿El intestino influye en tu peso? — Floragut B420",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "L1",
+"et": "mega",
+"sub": false,
+"desc": "¿El intestino influye en tu peso?\nEs un probiótico que ayuda a cuidar tu microbiota todos los días.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Ya tomaste probióticos alguna vez?",
+"vid": "semanas/L1.mp4",
+"img": "semanas/L1.jpg"
+}
+]
+},
+{
+"fecha": "2026-12-29",
+"nombre": "Martes 29 de diciembre",
+"fl-ig": [
+{
+"t": "¿La creatina es solo para levantar pesas? — Creatina HCL · Lic. Andrea Purita",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "L25",
+"et": "mega",
+"sub": false,
+"desc": "¿La creatina es solo para levantar pesas?\nLa nutricionista Andrea Purita habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
+"com": "¿Polvo o cápsulas?",
+"vid": "semanas/L25.mp4",
+"img": "semanas/L25.jpg"
+},
+{
+"t": "¿Qué omega 3 toma el doctor? — Menacor · Dr. Gabriel Lapman",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "L149",
+"et": "mega",
+"sub": false,
+"desc": "¿Qué omega 3 toma el doctor?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Cuántas veces por semana comés pescado?",
+"vid": "semanas/L149.mp4",
+"img": "semanas/L149.jpg"
+},
+{
+"t": "¿Cuál es la molécula de la longevidad? — Telomerina",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "L54",
+"et": "mega",
+"sub": false,
+"desc": "¿Cuál es la molécula de la longevidad?\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Ya conocías el NAD+?",
+"vid": "semanas/L54.mp4",
+"img": "semanas/L54.jpg"
+}
+],
+"fl-tt": [
+{
+"t": "¿La creatina es solo para levantar pesas? — Creatina HCL · Lic. Andrea Purita",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "L25",
+"et": "mega",
+"sub": false,
+"desc": "¿La creatina es solo para levantar pesas?\nLa nutricionista Andrea Purita habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
+"com": "¿Polvo o cápsulas?",
+"vid": "semanas/L25.mp4",
+"img": "semanas/L25.jpg"
+},
+{
+"t": "¿Qué omega 3 toma el doctor? — Menacor · Dr. Gabriel Lapman",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "L149",
+"et": "mega",
+"sub": false,
+"desc": "¿Qué omega 3 toma el doctor?\nEl Dr. Gabriel Lapman habla de Menacor Omega 3.\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Cuántas veces por semana comés pescado?",
+"vid": "semanas/L149.mp4",
+"img": "semanas/L149.jpg"
+},
+{
+"t": "¿Cuál es la molécula de la longevidad? — Telomerina",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "L54",
+"et": "mega",
+"sub": false,
+"desc": "¿Cuál es la molécula de la longevidad?\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Ya conocías el NAD+?",
+"vid": "semanas/L54.mp4",
+"img": "semanas/L54.jpg"
+}
+],
+"ns-ig": [
+{
+"t": "¿Se puede comer lo que te gusta y cuidarte? — Satial · Lic. Andrea Purita",
+"p": "Satial",
+"tipo": "Video",
+"cod": "S3",
+"et": "mega",
+"sub": false,
+"desc": "¿Se puede comer lo que te gusta y cuidarte?\nLa nutricionista Andrea Purita lo explica.\nSatial es un polvo que se espolvorea sobre la comida: faseolamina (extracto de poroto blanco) y proteína vegetal. Ayuda a disminuir la absorción de los carbohidratos de las harinas.\nConseguí Satial en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
+"com": "¿Pizza o pasta?",
+"vid": "semanas/S3.mp4",
+"img": "semanas/S3.jpg"
+},
+{
+"t": "¿Qué recomienda el endocrinólogo para el peso? — Metasitol RI",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "L87",
+"et": "mega",
+"sub": false,
+"desc": "¿Qué recomienda el endocrinólogo para el peso?\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nConseguí Metasitol RI en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #nutrisuple",
+"com": "¿Qué querés saber de Metasitol RI?",
+"vid": "semanas/L87.mp4",
+"img": "semanas/L87.jpg"
+},
+{
+"t": "¿La creatina es solo para los que entrenan? — Creatina HCL",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "L28",
+"et": "mega",
+"sub": false,
+"desc": "¿La creatina es solo para los que entrenan?\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Cuántas veces por semana entrenás?",
+"vid": "semanas/L28.mp4",
+"img": "semanas/L28.jpg"
+}
+],
+"ns-tt": [
+{
+"t": "¿Se puede comer lo que te gusta y cuidarte? — Satial · Lic. Andrea Purita",
+"p": "Satial",
+"tipo": "Video",
+"cod": "S3",
+"et": "mega",
+"sub": false,
+"desc": "¿Se puede comer lo que te gusta y cuidarte?\nLa nutricionista Andrea Purita lo explica.\nSatial es un polvo que se espolvorea sobre la comida: faseolamina (extracto de poroto blanco) y proteína vegetal. Ayuda a disminuir la absorción de los carbohidratos de las harinas.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#satial #comidarica #carbohidratos #bienestar #nutrisuple",
+"com": "¿Pizza o pasta?",
+"vid": "semanas/S3.mp4",
+"img": "semanas/S3.jpg"
+},
+{
+"t": "¿Qué recomienda el endocrinólogo para el peso? — Metasitol RI",
+"p": "Metasitol RI",
+"tipo": "Video",
+"cod": "L87",
+"et": "mega",
+"sub": false,
+"desc": "¿Qué recomienda el endocrinólogo para el peso?\nMetasitol RI tiene inositoles (myo y D-chiro, en proporción 40:1), cromo picolinato y selenio.\nSe toman 2 cápsulas por día, con las comidas. Ayuda a tu metabolismo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#metasitol #metabolismo #insulina #bienestar #nutrisuple",
+"com": "¿Qué querés saber de Metasitol RI?",
+"vid": "semanas/L87.mp4",
+"img": "semanas/L87.jpg"
+},
+{
+"t": "¿La creatina es solo para los que entrenan? — Creatina HCL",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "L28",
+"et": "mega",
+"sub": false,
+"desc": "¿La creatina es solo para los que entrenan?\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple",
+"com": "¿Cuántas veces por semana entrenás?",
+"vid": "semanas/L28.mp4",
+"img": "semanas/L28.jpg"
+}
+]
+},
+{
+"fecha": "2026-12-30",
+"nombre": "Miércoles 30 de diciembre",
+"fl-ig": [
+{
+"t": "¿Más fuerza y más energía después de los 40? — Creatina HCL",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "L26",
+"et": "mega",
+"sub": false,
+"desc": "¿Más fuerza y más energía después de los 40?\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
+"com": "¿Qué duda tenés sobre la creatina?",
+"vid": "semanas/L26.mp4",
+"img": "semanas/L26.jpg"
+},
+{
+"t": "¿Para qué sirve el selenio? — Sele200",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "L166",
+"et": "mega",
+"sub": false,
+"desc": "¿Para qué sirve el selenio?\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nConseguí Sele200 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
+"com": "¿Qué querés saber de este mineral?",
+"vid": "semanas/L166.mp4",
+"img": "semanas/L166.jpg"
+},
+{
+"t": "¿Qué es el nad+ y por qué te da energía? — Telomerina · Dr. Milton Dan",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "L55",
+"et": "mega",
+"sub": false,
+"desc": "¿Qué es el nad+ y por qué te da energía?\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Qué hábito te ayuda a tener más energía?",
+"vid": "semanas/L55.mp4",
+"img": "semanas/L55.jpg"
+},
+{
+"t": "Goodskin: cómo se toma",
+"p": "Goodskin",
+"tipo": "Foto",
+"cod": "M44",
+"et": "drive",
+"sub": false,
+"desc": "¿Cómo se toma Goodskin? Directo del stick o en un vasito de agua.\nAyuda a la elasticidad de la piel.\nConseguí Goodskin en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#goodskin #colageno #colagenomarino #piel #farmaland",
+"com": "¿Stick directo o con agua?",
+"img": "semanas/M44.jpg"
+}
+],
+"fl-tt": [
+{
+"t": "¿Más fuerza y más energía después de los 40? — Creatina HCL",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "L26",
+"et": "mega",
+"sub": false,
+"desc": "¿Más fuerza y más energía después de los 40?\nAMPK Creatina HCL ayuda a la fuerza y a la recuperación.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
+"com": "¿Qué duda tenés sobre la creatina?",
+"vid": "semanas/L26.mp4",
+"img": "semanas/L26.jpg"
+},
+{
+"t": "¿Para qué sirve el selenio? — Sele200",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "L166",
+"et": "mega",
+"sub": false,
+"desc": "¿Para qué sirve el selenio?\nSele200 aporta selenio, un mineral que ayuda a proteger las células.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #farmaland",
+"com": "¿Qué querés saber de este mineral?",
+"vid": "semanas/L166.mp4",
+"img": "semanas/L166.jpg"
+},
+{
+"t": "¿Qué es el nad+ y por qué te da energía? — Telomerina · Dr. Milton Dan",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "L55",
+"et": "mega",
+"sub": false,
+"desc": "¿Qué es el nad+ y por qué te da energía?\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿Qué hábito te ayuda a tener más energía?",
+"vid": "semanas/L55.mp4",
+"img": "semanas/L55.jpg"
+}
+],
+"ns-ig": [
+{
+"t": "¿Para qué sirve el omega 3? — Menacor",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "L150",
+"et": "mega",
+"sub": false,
+"desc": "¿Para qué sirve el omega 3?\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nConseguí Menacor Omega 3 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #nutrisuple",
+"com": "¿Ya tomás omega 3?",
+"vid": "semanas/L150.mp4",
+"img": "semanas/L150.jpg"
+},
+{
+"t": "¿Cómo absorber mejor el zinc? — Quelat · Dr. Milton Dan",
+"p": "Quelat",
+"tipo": "Video",
+"cod": "L186",
+"et": "mega",
+"sub": false,
+"desc": "¿Cómo absorber mejor el zinc?\nQuelat Magnesio es bisglicinato de magnesio, una forma de buena absorción.\nConseguí Quelat en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#quelat #magnesio #minerales #bienestar #nutrisuple",
+"com": "¿Ya conocías los minerales quelatados?",
+"vid": "semanas/L186.mp4",
+"img": "semanas/L186.jpg"
+},
+{
+"t": "¿Fatiga crónica sin explicación? — Sele200",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "L165",
+"et": "mega",
+"sub": false,
+"desc": "¿Fatiga crónica sin explicación?\nAporta selenio, un mineral que ayuda al funcionamiento normal de la tiroides.\nConseguí Sele200 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #nutrisuple",
+"com": "¿Ya conocías el selenio?",
+"vid": "semanas/L165.mp4",
+"img": "semanas/L165.jpg"
+}
+],
+"ns-tt": [
+{
+"t": "¿Para qué sirve el omega 3? — Menacor",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "L150",
+"et": "mega",
+"sub": false,
+"desc": "¿Para qué sirve el omega 3?\nCon EPA 600 mg y DHA 600 mg: ayuda al corazón y a la memoria.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #nutrisuple",
+"com": "¿Ya tomás omega 3?",
+"vid": "semanas/L150.mp4",
+"img": "semanas/L150.jpg"
+},
+{
+"t": "¿Cómo absorber mejor el zinc? — Quelat · Dr. Milton Dan",
+"p": "Quelat",
+"tipo": "Video",
+"cod": "L186",
+"et": "mega",
+"sub": false,
+"desc": "¿Cómo absorber mejor el zinc?\nQuelat Magnesio es bisglicinato de magnesio, una forma de buena absorción.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#quelat #magnesio #minerales #bienestar #nutrisuple",
+"com": "¿Ya conocías los minerales quelatados?",
+"vid": "semanas/L186.mp4",
+"img": "semanas/L186.jpg"
+},
+{
+"t": "¿Fatiga crónica sin explicación? — Sele200",
+"p": "Sele200",
+"tipo": "Video",
+"cod": "L165",
+"et": "mega",
+"sub": false,
+"desc": "¿Fatiga crónica sin explicación?\nAporta selenio, un mineral que ayuda al funcionamiento normal de la tiroides.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#sele200 #selenio #minerales #bienestar #nutrisuple",
+"com": "¿Ya conocías el selenio?",
+"vid": "semanas/L165.mp4",
+"img": "semanas/L165.jpg"
+}
+]
+},
+{
+"fecha": "2026-12-31",
+"nombre": "Jueves 31 de diciembre",
+"fl-ig": [
+{
+"t": "¿Qué creatina toma maxi lópez? — Creatina HCL · Dr. Gabriel Lapman",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "L27",
+"et": "mega",
+"sub": false,
+"desc": "¿Qué creatina toma maxi lópez?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
+"com": "¿Vos ya tomás creatina?",
+"vid": "semanas/L27.mp4",
+"img": "semanas/L27.jpg"
+},
+{
+"t": "¿Todos los magnesios son iguales? — Quelat · Dr. Milton Dan",
+"p": "Quelat",
+"tipo": "Video",
+"cod": "L187",
+"et": "mega",
+"sub": false,
+"desc": "¿Todos los magnesios son iguales?\nQuelat son minerales quelatados, una forma que el cuerpo absorbe mejor.\nConseguí Quelat en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#quelat #magnesio #minerales #bienestar #farmaland",
+"com": "¿Ya conocías los minerales quelatados?",
+"vid": "semanas/L187.mp4",
+"img": "semanas/L187.jpg"
+},
+{
+"t": "¿Menos grasa y más músculo con un probiótico? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "L8",
+"et": "mega",
+"sub": false,
+"desc": "¿Menos grasa y más músculo con un probiótico?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nConseguí Floragut B420 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #farmaland",
+"com": "¿Qué comida te cae más pesada?",
+"vid": "semanas/L8.mp4",
+"img": "semanas/L8.jpg"
+},
+{
+"t": "Satial Food",
+"p": "Satial",
+"tipo": "Foto",
+"cod": "M47",
+"et": "drive",
+"sub": false,
+"desc": "Satial Food se espolvorea sobre la comida.\nAyuda a disminuir la absorción de los carbohidratos del almidón.\nConseguí Satial en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#satial #comidarica #carbohidratos #bienestar #farmaland",
+"com": "¿Pizza o pasta?",
+"img": "semanas/M47.jpg"
+}
+],
+"fl-tt": [
+{
+"t": "¿Qué creatina toma maxi lópez? — Creatina HCL · Dr. Gabriel Lapman",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "L27",
+"et": "mega",
+"sub": false,
+"desc": "¿Qué creatina toma maxi lópez?\nEl Dr. Gabriel Lapman habla de AMPK Creatina HCL.\nAyuda a la fuerza, y también a la memoria y la atención.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
+"com": "¿Vos ya tomás creatina?",
+"vid": "semanas/L27.mp4",
+"img": "semanas/L27.jpg"
+},
+{
+"t": "¿Todos los magnesios son iguales? — Quelat · Dr. Milton Dan",
+"p": "Quelat",
+"tipo": "Video",
+"cod": "L187",
+"et": "mega",
+"sub": false,
+"desc": "¿Todos los magnesios son iguales?\nQuelat son minerales quelatados, una forma que el cuerpo absorbe mejor.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#quelat #magnesio #minerales #bienestar #farmaland",
+"com": "¿Ya conocías los minerales quelatados?",
+"vid": "semanas/L187.mp4",
+"img": "semanas/L187.jpg"
+},
+{
+"t": "¿Menos grasa y más músculo con un probiótico? — Floragut B420 · Dr. Gabriel Lapman",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "L8",
+"et": "mega",
+"sub": false,
+"desc": "¿Menos grasa y más músculo con un probiótico?\nEl Dr. Gabriel Lapman habla de Floragut B420.\nSe toma 1 cápsula por día, con el estómago vacío. Ayuda a tu bienestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #farmaland",
+"com": "¿Qué comida te cae más pesada?",
+"vid": "semanas/L8.mp4",
+"img": "semanas/L8.jpg"
+}
+],
+"ns-ig": [
+{
+"t": "¿Cómo acompañar tu metabolismo desde adentro? — Floragut B420",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "L7",
+"et": "mega",
+"sub": false,
+"desc": "¿Cómo acompañar tu metabolismo desde adentro?\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nConseguí Floragut B420 en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué querés saber de los probióticos?",
+"vid": "semanas/L7.mp4",
+"img": "semanas/L7.jpg"
+},
+{
+"t": "¿Ya conocés vitamet? — Vitamet · Dr. Gabriel Lapman",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "L97",
+"et": "mega",
+"sub": false,
+"desc": "¿Ya conocés vitamet?\nEl Dr. Gabriel Lapman habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nConseguí Vitamet en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Café o vitaminas?",
+"vid": "semanas/L97.mp4",
+"img": "semanas/L97.jpg"
+},
+{
+"t": "¿Cómo subir tu nad+ después de los 40? — Telomerina · Dr. Milton Dan",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "L56",
+"et": "mega",
+"sub": false,
+"desc": "¿Cómo subir tu nad+ después de los 40?\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nConseguí Telomerina en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #nutrisuple",
+"com": "¿Qué querés saber de Telomerina?",
+"vid": "semanas/L56.mp4",
+"img": "semanas/L56.jpg"
+}
+],
+"ns-tt": [
+{
+"t": "¿Cómo acompañar tu metabolismo desde adentro? — Floragut B420",
+"p": "Floragut B420",
+"tipo": "Video",
+"cod": "L7",
+"et": "mega",
+"sub": false,
+"desc": "¿Cómo acompañar tu metabolismo desde adentro?\nFloragut B420 es un probiótico de uso diario que ayuda a reducir la hinchazón y el malestar digestivo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#floragut #probioticos #microbiota #digestion #nutrisuple",
+"com": "¿Qué querés saber de los probióticos?",
+"vid": "semanas/L7.mp4",
+"img": "semanas/L7.jpg"
+},
+{
+"t": "¿Ya conocés vitamet? — Vitamet · Dr. Gabriel Lapman",
+"p": "Vitamet",
+"tipo": "Video",
+"cod": "L97",
+"et": "mega",
+"sub": false,
+"desc": "¿Ya conocés vitamet?\nEl Dr. Gabriel Lapman habla de Vitamet.\nSus vitaminas B ayudan a la energía y a la concentración.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#vitamet #complejob #energia #vitaminas #nutrisuple",
+"com": "¿Café o vitaminas?",
+"vid": "semanas/L97.mp4",
+"img": "semanas/L97.jpg"
+},
+{
+"t": "¿Cómo subir tu nad+ después de los 40? — Telomerina · Dr. Milton Dan",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "L56",
+"et": "mega",
+"sub": false,
+"desc": "¿Cómo subir tu nad+ después de los 40?\nEl NAD+ es una molécula de energía de las células que baja con los años. Telomerina ayuda a reponerlo.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #nutrisuple",
+"com": "¿Qué querés saber de Telomerina?",
+"vid": "semanas/L56.mp4",
+"img": "semanas/L56.jpg"
+}
+]
+},
+{
+"fecha": "2027-01-01",
+"nombre": "Viernes 1 de enero",
+"fl-ig": [
+{
+"t": "¿El secreto de Moria para tener energía a los 80? — Telomerina · Moria Casán",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "L58",
+"et": "mega",
+"sub": false,
+"desc": "¿El secreto de Moria para tener energía a los 80?\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nConseguí Telomerina en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿En qué momento del día te quedás sin energía?",
+"vid": "semanas/L58.mp4",
+"img": "semanas/L58.jpg"
+},
+{
+"t": "¿Creatina sin malestar estomacal? — Creatina HCL",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "L29",
+"et": "mega",
+"sub": false,
+"desc": "¿Creatina sin malestar estomacal?\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
+"com": "¿Cuántas veces por semana entrenás?",
+"vid": "semanas/L29.mp4",
+"img": "semanas/L29.jpg"
+},
+{
+"t": "¿Colesterol alto y no tolerás las estatinas? — Menacor · Dr. Milton Dan",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "L151",
+"et": "mega",
+"sub": false,
+"desc": "¿Colesterol alto y no tolerás las estatinas?\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nConseguí Menacor Omega 3 en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Qué hábito hacés por tu corazón?",
+"vid": "semanas/L151.mp4",
+"img": "semanas/L151.jpg"
+}
+],
+"fl-tt": [
+{
+"t": "¿El secreto de Moria para tener energía a los 80? — Telomerina · Moria Casán",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "L58",
+"et": "mega",
+"sub": false,
+"desc": "¿El secreto de Moria para tener energía a los 80?\nTelomerina ayuda a la energía y a un envejecimiento saludable.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #farmaland",
+"com": "¿En qué momento del día te quedás sin energía?",
+"vid": "semanas/L58.mp4",
+"img": "semanas/L58.jpg"
+},
+{
+"t": "¿Creatina sin malestar estomacal? — Creatina HCL",
+"p": "Creatina HCL",
+"tipo": "Video",
+"cod": "L29",
+"et": "mega",
+"sub": false,
+"desc": "¿Creatina sin malestar estomacal?\nViene en cápsulas y se toma todos los días, también los que no entrenás.\nNo genera retención de líquidos ni malestar estomacal.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #farmaland",
+"com": "¿Cuántas veces por semana entrenás?",
+"vid": "semanas/L29.mp4",
+"img": "semanas/L29.jpg"
+},
+{
+"t": "¿Colesterol alto y no tolerás las estatinas? — Menacor · Dr. Milton Dan",
+"p": "Menacor",
+"tipo": "Video",
+"cod": "L151",
+"et": "mega",
+"sub": false,
+"desc": "¿Colesterol alto y no tolerás las estatinas?\nMenacor tiene 1400 mg de omega 3. Ayuda al corazón, la memoria y las articulaciones.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#menacor #omega3 #corazon #bienestar #farmaland",
+"com": "¿Qué hábito hacés por tu corazón?",
+"vid": "semanas/L151.mp4",
+"img": "semanas/L151.jpg"
+}
+],
+"ns-ig": [
+{
+"t": "¿Se puede revertir el envejecimiento celular? — Telomerina · Dr. Milton Dan",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "L57",
+"et": "mega",
+"sub": false,
+"desc": "¿Se puede revertir el envejecimiento celular?\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nConseguí Telomerina en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #nutrisuple",
+"com": "¿Qué hábito te ayuda a tener más energía?",
+"vid": "semanas/L57.mp4",
+"img": "semanas/L57.jpg"
+},
+{
+"t": "¿2 porciones de pizza y terminás hinchada? — Digecaps · Dr. Gabriel Lapman",
+"p": "Digecaps",
+"tipo": "Video",
+"cod": "S20",
+"et": "mega",
+"sub": false,
+"desc": "¿Dos porciones de pizza y terminás hinchada y pesada?\nEl Dr. Gabriel Lapman explica qué contiene Digecaps.\nDigecaps son enzimas digestivas que ayudan a digerir mejor las harinas, las grasas y las proteínas, para disfrutar de las comidas sin pesadez.\nConseguí Digecaps en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #nutrisuple",
+"com": "¿Qué comida te cae más pesada?",
+"vid": "semanas/S20.mp4",
+"img": "semanas/S20.jpg"
+},
+{
+"t": "¿Calores de la menopausia? — Quelat · Dr. Milton Dan",
+"p": "Quelat",
+"tipo": "Video",
+"cod": "L188",
+"et": "mega",
+"sub": false,
+"desc": "¿Calores de la menopausia?\nQuelat Magnesio es bisglicinato de magnesio, una forma de buena absorción.\nConseguí Quelat en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#quelat #magnesio #minerales #bienestar #nutrisuple",
+"com": "¿Qué mineral tomás vos?",
+"vid": "semanas/L188.mp4",
+"img": "semanas/L188.jpg"
+}
+],
+"ns-tt": [
+{
+"t": "¿Se puede revertir el envejecimiento celular? — Telomerina · Dr. Milton Dan",
+"p": "Telomerina",
+"tipo": "Video",
+"cod": "L57",
+"et": "mega",
+"sub": false,
+"desc": "¿Se puede revertir el envejecimiento celular?\nAyuda a tu energía celular. Pensada sobre todo a partir de los 35 o 40 años.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#telomerina #nad #energia #longevidad #nutrisuple",
+"com": "¿Qué hábito te ayuda a tener más energía?",
+"vid": "semanas/L57.mp4",
+"img": "semanas/L57.jpg"
+},
+{
+"t": "¿2 porciones de pizza y terminás hinchada? — Digecaps · Dr. Gabriel Lapman",
+"p": "Digecaps",
+"tipo": "Video",
+"cod": "S20",
+"et": "mega",
+"sub": false,
+"desc": "¿Dos porciones de pizza y terminás hinchada y pesada?\nEl Dr. Gabriel Lapman explica qué contiene Digecaps.\nDigecaps son enzimas digestivas que ayudan a digerir mejor las harinas, las grasas y las proteínas, para disfrutar de las comidas sin pesadez.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#digecaps #digestion #enzimasdigestivas #bienestar #nutrisuple",
+"com": "¿Qué comida te cae más pesada?",
+"vid": "semanas/S20.mp4",
+"img": "semanas/S20.jpg"
+},
+{
+"t": "¿Calores de la menopausia? — Quelat · Dr. Milton Dan",
+"p": "Quelat",
+"tipo": "Video",
+"cod": "L188",
+"et": "mega",
+"sub": false,
+"desc": "¿Calores de la menopausia?\nQuelat Magnesio es bisglicinato de magnesio, una forma de buena absorción.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#quelat #magnesio #minerales #bienestar #nutrisuple",
+"com": "¿Qué mineral tomás vos?",
+"vid": "semanas/L188.mp4",
+"img": "semanas/L188.jpg"
+}
+]
+}
+],
+"grabar": [
+{
+"fecha": "2026-12-28",
+"nombre": "Lunes 28 de diciembre",
+"cod": "G10",
+"cuenta": "Nutrisuple",
+"p": "Creatina HCL",
+"tipo": "Video",
+"t": "Sin fase de carga",
+"tomas": [
+"Calendario o agenda sobre fondo liso claro (pared o cartulina), como el reel de referencia; la mano tacha el día de hoy.",
+"La mano toma 1 cápsula del frasco.",
+"Cápsula al vaso, cámara lenta.",
+"Texto final sobre el frasco."
+],
+"pantalla": "SIN FASE DE CARGA: EMPEZÁS HOY",
+"desc": "Con AMPK Creatina HCL no hace falta fase de carga: empezás hoy con tu dosis de todos los días.\nNo genera retención de líquidos ni malestar estomacal.\nConseguí AMPK Creatina HCL en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#creatina #creatinahcl #ampk #entrenamiento #nutrisuple"
+},
+{
+"fecha": "2026-12-29",
+"nombre": "Martes 29 de diciembre",
+"cod": "H3",
+"cuenta": "Farmaland",
+"p": "Goodskin",
+"tipo": "Video",
+"t": "Goodskin cae en el vaso",
+"tomas": [
+"Vaso de vidrio con hielo sobre fondo liso claro (pared o cartulina), como el reel de referencia.",
+"La mano abre un stick de Goodskin y lo vuelca en el vaso: cámara lenta.",
+"Revuelve con una cucharita.",
+"Cierre: la caja de Goodskin al lado del vaso."
+],
+"pantalla": "GOODSKIN: ABRÍS Y LISTO",
+"desc": "Goodskin, el colágeno bebible: abrís el stick y listo. Ayuda a la piel, el pelo y las uñas.\nConseguilo en Farmaland.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#goodskin #colageno #colagenobebible #piel #farmaland"
+},
+{
+"fecha": "2026-12-30",
+"nombre": "Miércoles 30 de diciembre",
+"cod": "G11",
+"cuenta": "Nutrisuple",
+"p": "AMPK Protein",
+"tipo": "Video",
+"t": "Bowl de yogur",
+"tomas": [
+"Bowl con yogur sobre fondo liso claro (pared o cartulina), como el reel de referencia.",
+"La mano espolvorea un scoop y mezcla.",
+"Suma frutas y granola.",
+"Toma desde arriba."
+],
+"pantalla": "TU YOGUR CON MÁS PROTEÍNA",
+"desc": "Sumale proteína a tu yogur: un scoop de AMPK Protein, frutas y granola.\n17 g de proteína por porción.\nConseguilo en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#ampkprotein #proteina #recetasaludable #desayuno #nutrisuple"
+},
+{
+"fecha": "2027-01-01",
+"nombre": "Viernes 1 de enero",
+"cod": "G12",
+"cuenta": "Nutrisuple",
+"p": "Batido AMPK",
+"tipo": "Foto",
+"t": "Botella con hielo",
+"tomas": [
+"Mano sosteniendo la botella sobre un vaso con hielo, sobre fondo liso claro (pared o cartulina), como el reel de referencia."
+],
+"pantalla": "",
+"desc": "Batido AMPK: 20 g de proteína, listo para tomar.\nConseguilo en Nutrisuple.\nSuplemento dietario. Suplementa dietas insuficientes. Consulte a su médico y/o farmacéutico.",
+"tags": "#ampk #batidoproteico #proteina #rutina #nutrisuple"
 }
 ]
 }
